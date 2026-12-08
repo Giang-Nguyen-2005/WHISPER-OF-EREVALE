@@ -1,0 +1,492 @@
+fileFormatVersion: 2
+guid: 012e201157b727e43a7450871002c350
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1517558117604252144
+    second: EclipseArchon_CastMuzzle_0
+  - first:
+      213: 2582275115508470889
+    second: EclipseArchon_CastMuzzle_1
+  - first:
+      213: 2969476069437099622
+    second: EclipseArchon_CastMuzzle_2
+  - first:
+      213: 1951204779530112965
+    second: EclipseArchon_CastMuzzle_3
+  - first:
+      213: 5455100897797829638
+    second: EclipseArchon_CastMuzzle_4
+  - first:
+      213: -1074767323760457264
+    second: EclipseArchon_CastMuzzle_5
+  - first:
+      213: 5097966845427648128
+    second: EclipseArchon_CastMuzzle_6
+  - first:
+      213: 7819121976715065112
+    second: EclipseArchon_CastMuzzle_7
+  - first:
+      213: 8878162954910963681
+    second: EclipseArchon_CastMuzzle_8
+  - first:
+      213: -6661582036522123874
+    second: EclipseArchon_CastMuzzle_9
+  - first:
+      213: 4063760432827449219
+    second: EclipseArchon_CastMuzzle_10
+  - first:
+      213: 8406862195060799264
+    second: EclipseArchon_CastMuzzle_11
+  - first:
+      213: 8934502870629124022
+    second: EclipseArchon_CastMuzzle_12
+  - first:
+      213: -325674221660079255
+    second: EclipseArchon_CastMuzzle_13
+  - first:
+      213: -6421738101296043481
+    second: EclipseArchon_CastMuzzle_14
+  - first:
+      213: 5449739302148476744
+    second: EclipseArchon_CastMuzzle_15
+  - first:
+      213: 205830369876432907
+    second: EclipseArchon_CastMuzzle_16
+  - first:
+      213: 8411464746801662375
+    second: EclipseArchon_CastMuzzle_17
+  - first:
+      213: 6108561342607557155
+    second: EclipseArchon_CastMuzzle_18
+  - first:
+      213: 3839550764275238213
+    second: EclipseArchon_CastMuzzle_19
+  - first:
+      213: 8796688571775395027
+    second: EclipseArchon_CastMuzzle_20
+  - first:
+      213: 2963943750996313333
+    second: EclipseArchon_CastMuzzle_21
+  - first:
+      213: -4403607074203097289
+    second: EclipseArchon_CastMuzzle_22
+  - first:
+      213: -5166933694695816629
+    second: EclipseArchon_CastMuzzle_23
+  - first:
+      213: 4617424445604929916
+    second: EclipseArchon_CastMuzzle_24
+  - first:
+      213: 848653169886676254
+    second: EclipseArchon_CastMuzzle_25
+  - first:
+      213: -3716826805693310378
+    second: EclipseArchon_CastMuzzle_26
+  - first:
+      213: -962309123574125151
+    second: EclipseArchon_CastMuzzle_27
+  - first:
+      213: -3286133244449023151
+    second: EclipseArchon_CastMuzzle_28
+  - first:
+      213: 7875048178395597482
+    second: EclipseArchon_CastMuzzle_29
+  - first:
+      213: -9114161966407927291
+    second: EclipseArchon_CastMuzzle_30
+  - first:
+      213: 7027827578953953319
+    second: EclipseArchon_CastMuzzle_31
+  - first:
+      213: 1983573266725708954
+    second: EclipseArchon_CastMuzzle_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EclipseArchon_CastMuzzle_0_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c8c1a62d540ede43b9351c1ae3489ad
+      internalID: 1998750329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_CastMuzzle_0_01
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99051839ec112c144a8b8ccc2591a24e
+      internalID: 87894269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_CastMuzzle_0_02
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 740075bdff50b0c4b963ed9bcecd928b
+      internalID: -2130011729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_CastMuzzle_0_03
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9280ad1dd4a39a14297617f0630ce40f
+      internalID: -383777708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_CastMuzzle_0_04
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77cfb51a377d4be44a7e2cfde4ed549a
+      internalID: -1872940222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_CastMuzzle_0_05
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fccc928f531094747b5a3498a08957c0
+      internalID: 1236092927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_CastMuzzle_0_06
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25a82199d6aee5249ab7954dfb816117
+      internalID: 893065909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_CastMuzzle_0_07
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 554c411a23e4a6a409568b0c88ced40f
+      internalID: 1018816163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_CastMuzzle_0_08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72f1d0b43a271c842a737fd121b398d0
+      internalID: 657072256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_CastMuzzle_0_09
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0322c9024fbc69f4c9eb751b44b72832
+      internalID: 1800142924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_CastMuzzle_0_10
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4326937ab6472e499274d106f1ed8d2
+      internalID: 933024503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_CastMuzzle_0_11
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04c8ea3cc6860a144a6f9f4d40343e79
+      internalID: -1906707524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5081777c82bc9204880ad64340a30d87
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EclipseArchon_CastMuzzle_0_00: 1998750329
+      EclipseArchon_CastMuzzle_0_01: 87894269
+      EclipseArchon_CastMuzzle_0_02: -2130011729
+      EclipseArchon_CastMuzzle_0_03: -383777708
+      EclipseArchon_CastMuzzle_0_04: -1872940222
+      EclipseArchon_CastMuzzle_0_05: 1236092927
+      EclipseArchon_CastMuzzle_0_06: 893065909
+      EclipseArchon_CastMuzzle_0_07: 1018816163
+      EclipseArchon_CastMuzzle_0_08: 657072256
+      EclipseArchon_CastMuzzle_0_09: 1800142924
+      EclipseArchon_CastMuzzle_0_10: 933024503
+      EclipseArchon_CastMuzzle_0_11: -1906707524
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

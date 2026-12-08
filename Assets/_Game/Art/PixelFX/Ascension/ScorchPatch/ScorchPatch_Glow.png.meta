@@ -1,0 +1,815 @@
+fileFormatVersion: 2
+guid: a9e67802ea92ceb4c89cc7dba13787c1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5370621547378934756
+    second: ScorchPatch_Glow_0
+  - first:
+      213: -1242983673730552334
+    second: ScorchPatch_Glow_1
+  - first:
+      213: 1682229092596376746
+    second: ScorchPatch_Glow_2
+  - first:
+      213: 9011964222850028046
+    second: ScorchPatch_Glow_3
+  - first:
+      213: -8310322359805756050
+    second: ScorchPatch_Glow_4
+  - first:
+      213: 6806580507837849499
+    second: ScorchPatch_Glow_5
+  - first:
+      213: 5768905240291742860
+    second: ScorchPatch_Glow_6
+  - first:
+      213: 8437195493552879529
+    second: ScorchPatch_Glow_7
+  - first:
+      213: 6164705375063483029
+    second: ScorchPatch_Glow_8
+  - first:
+      213: 4837440269078626047
+    second: ScorchPatch_Glow_9
+  - first:
+      213: -5919706154310739452
+    second: ScorchPatch_Glow_10
+  - first:
+      213: -1277706435988568955
+    second: ScorchPatch_Glow_11
+  - first:
+      213: -4034349228916407825
+    second: ScorchPatch_Glow_12
+  - first:
+      213: 4171250884355809313
+    second: ScorchPatch_Glow_13
+  - first:
+      213: 1964941972109112754
+    second: ScorchPatch_Glow_14
+  - first:
+      213: 4647530772646539514
+    second: ScorchPatch_Glow_15
+  - first:
+      213: -6005256200144736235
+    second: ScorchPatch_Glow_16
+  - first:
+      213: 4655772361828130575
+    second: ScorchPatch_Glow_17
+  - first:
+      213: 3298361280110843401
+    second: ScorchPatch_Glow_18
+  - first:
+      213: 5744282103613904501
+    second: ScorchPatch_Glow_19
+  - first:
+      213: 9080093176409452256
+    second: ScorchPatch_Glow_20
+  - first:
+      213: -8806905347025477524
+    second: ScorchPatch_Glow_21
+  - first:
+      213: -2170774417887175233
+    second: ScorchPatch_Glow_22
+  - first:
+      213: -9088857152947794647
+    second: ScorchPatch_Glow_23
+  - first:
+      213: -6316693060165760206
+    second: ScorchPatch_Glow_24
+  - first:
+      213: 2540338579108923282
+    second: ScorchPatch_Glow_25
+  - first:
+      213: 4653068703020642252
+    second: ScorchPatch_Glow_26
+  - first:
+      213: -4286106988433569360
+    second: ScorchPatch_Glow_27
+  - first:
+      213: 3631423686783844813
+    second: ScorchPatch_Glow_28
+  - first:
+      213: 2207818097335556106
+    second: ScorchPatch_Glow_29
+  - first:
+      213: -6225744764290993675
+    second: ScorchPatch_Glow_30
+  - first:
+      213: 4897551295735825015
+    second: ScorchPatch_Glow_31
+  - first:
+      213: 7306978769159060649
+    second: ScorchPatch_Glow_32
+  - first:
+      213: 4099509334861181658
+    second: ScorchPatch_Glow_33
+  - first:
+      213: -4470642491261003269
+    second: ScorchPatch_Glow_34
+  - first:
+      213: 6446139775257228884
+    second: ScorchPatch_Glow_35
+  - first:
+      213: 3282253381480333241
+    second: ScorchPatch_Glow_36
+  - first:
+      213: 2242108852212759427
+    second: ScorchPatch_Glow_37
+  - first:
+      213: 3937030630497858386
+    second: ScorchPatch_Glow_38
+  - first:
+      213: -4150669951422786630
+    second: ScorchPatch_Glow_39
+  - first:
+      213: 1780514195005943730
+    second: ScorchPatch_Glow_40
+  - first:
+      213: -8797798467279521862
+    second: ScorchPatch_Glow_41
+  - first:
+      213: 1409765959113749348
+    second: ScorchPatch_Glow_42
+  - first:
+      213: -3348814146019239858
+    second: ScorchPatch_Glow_43
+  - first:
+      213: 8603932618631744704
+    second: ScorchPatch_Glow_44
+  - first:
+      213: 4415515443473115544
+    second: ScorchPatch_Glow_45
+  - first:
+      213: -2176831928784433756
+    second: ScorchPatch_Glow_46
+  - first:
+      213: 4403263472335848385
+    second: ScorchPatch_Glow_47
+  - first:
+      213: -185458960669695908
+    second: ScorchPatch_Glow_48
+  - first:
+      213: 844789910196329178
+    second: ScorchPatch_Glow_49
+  - first:
+      213: 2724679008430609279
+    second: ScorchPatch_Glow_50
+  - first:
+      213: -5809883528249647113
+    second: ScorchPatch_Glow_51
+  - first:
+      213: -9112101196522707218
+    second: ScorchPatch_Glow_52
+  - first:
+      213: -2169349144742464135
+    second: ScorchPatch_Glow_53
+  - first:
+      213: 1225495286288112873
+    second: ScorchPatch_Glow_54
+  - first:
+      213: -6570020510897442645
+    second: ScorchPatch_Glow_55
+  - first:
+      213: -2695020778316045507
+    second: ScorchPatch_Glow_56
+  - first:
+      213: 2547812772192480960
+    second: ScorchPatch_Glow_57
+  - first:
+      213: 600652512796379122
+    second: ScorchPatch_Glow_58
+  - first:
+      213: -1380938936524734079
+    second: ScorchPatch_Glow_59
+  - first:
+      213: 9138852194585668600
+    second: ScorchPatch_Glow_60
+  - first:
+      213: -6394177394756587160
+    second: ScorchPatch_Glow_61
+  - first:
+      213: -2807964288727124221
+    second: ScorchPatch_Glow_62
+  - first:
+      213: -566378406759116928
+    second: ScorchPatch_Glow_63
+  - first:
+      213: -3845143509246001330
+    second: ScorchPatch_Glow_64
+  - first:
+      213: -4309736538567591612
+    second: ScorchPatch_Glow_65
+  - first:
+      213: 8587746020721598168
+    second: ScorchPatch_Glow_66
+  - first:
+      213: -2550846123216021129
+    second: ScorchPatch_Glow_67
+  - first:
+      213: -4480942987554065654
+    second: ScorchPatch_Glow_68
+  - first:
+      213: 5558698991735287620
+    second: ScorchPatch_Glow_69
+  - first:
+      213: 6416449154764429935
+    second: ScorchPatch_Glow_70
+  - first:
+      213: -6573594906697601322
+    second: ScorchPatch_Glow_71
+  - first:
+      213: 2849309056078139913
+    second: ScorchPatch_Glow_72
+  - first:
+      213: 3974201065612992982
+    second: ScorchPatch_Glow_73
+  - first:
+      213: -6405048102580242268
+    second: ScorchPatch_Glow_74
+  - first:
+      213: 369867717952400933
+    second: ScorchPatch_Glow_75
+  - first:
+      213: 7099496822199177068
+    second: ScorchPatch_Glow_76
+  - first:
+      213: 3223622623670377422
+    second: ScorchPatch_Glow_77
+  - first:
+      213: -8596631492937256158
+    second: ScorchPatch_Glow_78
+  - first:
+      213: -8669400777388229583
+    second: ScorchPatch_Glow_79
+  - first:
+      213: -3098423117657334925
+    second: ScorchPatch_Glow_80
+  - first:
+      213: -5593618903314995586
+    second: ScorchPatch_Glow_81
+  - first:
+      213: -8769774797640361833
+    second: ScorchPatch_Glow_82
+  - first:
+      213: -4522295354520535077
+    second: ScorchPatch_Glow_83
+  - first:
+      213: 2107448541200334110
+    second: ScorchPatch_Glow_84
+  - first:
+      213: 5176359824415040948
+    second: ScorchPatch_Glow_85
+  - first:
+      213: 4927693078175318425
+    second: ScorchPatch_Glow_86
+  - first:
+      213: -1283270256673974070
+    second: ScorchPatch_Glow_87
+  - first:
+      213: 8674961141945763941
+    second: ScorchPatch_Glow_88
+  - first:
+      213: 8132618614354249588
+    second: ScorchPatch_Glow_89
+  - first:
+      213: 5968638669615948529
+    second: ScorchPatch_Glow_90
+  - first:
+      213: -320075804575618821
+    second: ScorchPatch_Glow_91
+  - first:
+      213: 6699594305260991802
+    second: ScorchPatch_Glow_92
+  - first:
+      213: -5539884776636026975
+    second: ScorchPatch_Glow_93
+  - first:
+      213: -4341386668487076397
+    second: ScorchPatch_Glow_94
+  - first:
+      213: 3709243411624777256
+    second: ScorchPatch_Glow_95
+  - first:
+      213: 1911438075604684338
+    second: ScorchPatch_Glow_96
+  - first:
+      213: -5234577775601348402
+    second: ScorchPatch_Glow_97
+  - first:
+      213: -292432142076680574
+    second: ScorchPatch_Glow_98
+  - first:
+      213: -2190051954819760740
+    second: ScorchPatch_Glow_99
+  - first:
+      213: -2500221948662639014
+    second: ScorchPatch_Glow_100
+  - first:
+      213: -6101698146335662775
+    second: ScorchPatch_Glow_101
+  - first:
+      213: 6759966234868288238
+    second: ScorchPatch_Glow_102
+  - first:
+      213: 2325848724676419790
+    second: ScorchPatch_Glow_103
+  - first:
+      213: 4649837558643923488
+    second: ScorchPatch_Glow_104
+  - first:
+      213: 6740314548267881985
+    second: ScorchPatch_Glow_105
+  - first:
+      213: -6962750389192813327
+    second: ScorchPatch_Glow_106
+  - first:
+      213: 2463968042194645942
+    second: ScorchPatch_Glow_107
+  - first:
+      213: 2446423749594486261
+    second: ScorchPatch_Glow_108
+  - first:
+      213: 7498757327764867835
+    second: ScorchPatch_Glow_109
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ScorchPatch_Glow_10
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 160
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a5d99dd9af8dda0800000000000000
+      internalID: -5919706154310739452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScorchPatch_Glow_11
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 160
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584cbab14cca44ee0800000000000000
+      internalID: -1277706435988568955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScorchPatch_Glow_12
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 160
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1019e40cc1308c0800000000000000
+      internalID: -4034349228916407825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScorchPatch_Glow_13
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 160
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120ef0f349243e930800000000000000
+      internalID: 4171250884355809313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScorchPatch_Glow_14
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 160
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b5b1db1050e44b10800000000000000
+      internalID: 1964941972109112754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScorchPatch_Glow_15
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 0
+        width: 160
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af03b423d985f7040800000000000000
+      internalID: 4647530772646539514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScorchPatch_Glow_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 160
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa86612d6d22622419b632004e11f01a
+      internalID: 1870051908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScorchPatch_Glow_01
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 128
+        width: 160
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ea9a6c06812e1c4f85e9d1c5b292b6e
+      internalID: -23545557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScorchPatch_Glow_02
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 160
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 347dbf0e3779e7147bfb25eecabb2a96
+      internalID: 996667323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScorchPatch_Glow_03
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 128
+        width: 160
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c2eade27d06a41469c58eb8f1fed7a7
+      internalID: -1255091322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScorchPatch_Glow_04
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 160
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17c4a7a9de703054a8409f7961477118
+      internalID: -1834168764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScorchPatch_Glow_05
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 128
+        width: 160
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e429b5b8647108c429bfd7121a70e46c
+      internalID: 1572949595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScorchPatch_Glow_06
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 128
+        width: 160
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efddeb8d87751cf41a041c6aa8508e6d
+      internalID: 1512904049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScorchPatch_Glow_07
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 128
+        width: 160
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65a15bc7caeb3394c8d512c24f8b4130
+      internalID: 939665658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScorchPatch_Glow_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 160
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 983eeecf922e9be47b47aaa9b42cbb60
+      internalID: 1664435860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScorchPatch_Glow_09
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 160
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f51ec35618f97b74f87da2dbe857afcf
+      internalID: 1189906927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0d9cd62d886f3934ab235ca2820da27d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ScorchPatch_Glow_00: 1870051908
+      ScorchPatch_Glow_01: -23545557
+      ScorchPatch_Glow_02: 996667323
+      ScorchPatch_Glow_03: -1255091322
+      ScorchPatch_Glow_04: -1834168764
+      ScorchPatch_Glow_05: 1572949595
+      ScorchPatch_Glow_06: 1512904049
+      ScorchPatch_Glow_07: 939665658
+      ScorchPatch_Glow_08: 1664435860
+      ScorchPatch_Glow_09: 1189906927
+      ScorchPatch_Glow_10: -5919706154310739452
+      ScorchPatch_Glow_11: -1277706435988568955
+      ScorchPatch_Glow_12: -4034349228916407825
+      ScorchPatch_Glow_13: 4171250884355809313
+      ScorchPatch_Glow_14: 1964941972109112754
+      ScorchPatch_Glow_15: 4647530772646539514
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -14,6 +14,12 @@ public class InGameHUD : MonoBehaviour
     [Header("Weapon UI")]
     [SerializeField] private Image weaponIconImage;
 
+    private PixelHudEffects effects;
+    private void Awake() {
+        effects = gameObject.AddComponent<PixelHudEffects>();
+        effects.Setup(healthSlider);
+    }
+
     private void OnEnable() {
         PlayerEvents.OnHealthChanged += UpdateHealth;
         PlayerEvents.OnAmmoChanged += UpdateAmmo;
@@ -29,6 +35,7 @@ public class InGameHUD : MonoBehaviour
     private void UpdateHealth(int current, int max) {
         healthSlider.maxValue = max;
         healthSlider.value = current;
+        effects.Health(current, max);
     }
 
     private void UpdateAmmo(int current, int max) {
@@ -45,5 +52,6 @@ public class InGameHUD : MonoBehaviour
         weaponIconImage.enabled = true;
         weaponIconImage.sprite = weapon.weaponIcon;
         ammoContainer.SetActive(weapon is GunWeapon);
+        if (weapon is GunWeapon gun) UpdateAmmo(gun.CurrentAmmo, gun.MagazineSize);
     }
 }

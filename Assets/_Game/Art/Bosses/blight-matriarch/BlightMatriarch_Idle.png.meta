@@ -1,0 +1,1781 @@
+fileFormatVersion: 2
+guid: 2e8507c7d3d42664694862677be699b9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2077365251987289503
+    second: BlightMatriarch_Idle_0
+  - first:
+      213: 7642717893521466511
+    second: BlightMatriarch_Idle_1
+  - first:
+      213: 6538675447724082538
+    second: BlightMatriarch_Idle_2
+  - first:
+      213: 4119053016906488468
+    second: BlightMatriarch_Idle_3
+  - first:
+      213: 6482424492735406089
+    second: BlightMatriarch_Idle_4
+  - first:
+      213: 6642456699876581250
+    second: BlightMatriarch_Idle_5
+  - first:
+      213: 6461921331417441401
+    second: BlightMatriarch_Idle_6
+  - first:
+      213: 6162504104053552016
+    second: BlightMatriarch_Idle_7
+  - first:
+      213: 6379020812557520147
+    second: BlightMatriarch_Idle_8
+  - first:
+      213: -4761208085474757559
+    second: BlightMatriarch_Idle_9
+  - first:
+      213: -3778869679678197219
+    second: BlightMatriarch_Idle_10
+  - first:
+      213: -7685746826733586321
+    second: BlightMatriarch_Idle_11
+  - first:
+      213: -227458635962357393
+    second: BlightMatriarch_Idle_12
+  - first:
+      213: 1290043119869274124
+    second: BlightMatriarch_Idle_13
+  - first:
+      213: -6734323968499872392
+    second: BlightMatriarch_Idle_14
+  - first:
+      213: 8381033506941597990
+    second: BlightMatriarch_Idle_15
+  - first:
+      213: 7135743646713405235
+    second: BlightMatriarch_Idle_16
+  - first:
+      213: -2121856849371106097
+    second: BlightMatriarch_Idle_17
+  - first:
+      213: -2637854724900037587
+    second: BlightMatriarch_Idle_18
+  - first:
+      213: -1105982972135578167
+    second: BlightMatriarch_Idle_19
+  - first:
+      213: 4992392883204189600
+    second: BlightMatriarch_Idle_20
+  - first:
+      213: 3843032543453583661
+    second: BlightMatriarch_Idle_21
+  - first:
+      213: 214667708286835177
+    second: BlightMatriarch_Idle_22
+  - first:
+      213: -8850272225850023333
+    second: BlightMatriarch_Idle_23
+  - first:
+      213: -1679967047106614455
+    second: BlightMatriarch_Idle_24
+  - first:
+      213: 3393855407112082740
+    second: BlightMatriarch_Idle_25
+  - first:
+      213: 4521755192475843700
+    second: BlightMatriarch_Idle_26
+  - first:
+      213: 1303793215624916517
+    second: BlightMatriarch_Idle_27
+  - first:
+      213: 4584196596716314903
+    second: BlightMatriarch_Idle_28
+  - first:
+      213: -5804019761702812185
+    second: BlightMatriarch_Idle_29
+  - first:
+      213: 7568257072547905703
+    second: BlightMatriarch_Idle_30
+  - first:
+      213: -3030684109381225901
+    second: BlightMatriarch_Idle_31
+  - first:
+      213: 5636372418808755970
+    second: BlightMatriarch_Idle_32
+  - first:
+      213: -1591097429078916453
+    second: BlightMatriarch_Idle_33
+  - first:
+      213: 6796884704396380137
+    second: BlightMatriarch_Idle_34
+  - first:
+      213: -1610577359842496850
+    second: BlightMatriarch_Idle_35
+  - first:
+      213: -566409084195417359
+    second: BlightMatriarch_Idle_36
+  - first:
+      213: 5366233129010127513
+    second: BlightMatriarch_Idle_37
+  - first:
+      213: -3345095210995888383
+    second: BlightMatriarch_Idle_38
+  - first:
+      213: -1262768933880888727
+    second: BlightMatriarch_Idle_39
+  - first:
+      213: 9030817131444297835
+    second: BlightMatriarch_Idle_40
+  - first:
+      213: 5016052657427099324
+    second: BlightMatriarch_Idle_41
+  - first:
+      213: 862172228675899468
+    second: BlightMatriarch_Idle_42
+  - first:
+      213: 1884900717537043708
+    second: BlightMatriarch_Idle_43
+  - first:
+      213: -8607488431636927653
+    second: BlightMatriarch_Idle_44
+  - first:
+      213: 6634013922563613152
+    second: BlightMatriarch_Idle_45
+  - first:
+      213: 7644826085469135349
+    second: BlightMatriarch_Idle_46
+  - first:
+      213: -4097868312155889095
+    second: BlightMatriarch_Idle_47
+  - first:
+      213: -3612516023999208579
+    second: BlightMatriarch_Idle_48
+  - first:
+      213: -4939359034969812077
+    second: BlightMatriarch_Idle_49
+  - first:
+      213: -2759033447478537552
+    second: BlightMatriarch_Idle_50
+  - first:
+      213: 508225703597557456
+    second: BlightMatriarch_Idle_51
+  - first:
+      213: -6302454579366570664
+    second: BlightMatriarch_Idle_52
+  - first:
+      213: -3562732087959686859
+    second: BlightMatriarch_Idle_53
+  - first:
+      213: 431330661814402919
+    second: BlightMatriarch_Idle_54
+  - first:
+      213: -3689979187831096718
+    second: BlightMatriarch_Idle_55
+  - first:
+      213: 4672945828063951580
+    second: BlightMatriarch_Idle_56
+  - first:
+      213: 1253204452109097350
+    second: BlightMatriarch_Idle_57
+  - first:
+      213: -4081840646924061905
+    second: BlightMatriarch_Idle_58
+  - first:
+      213: -7509489838561733636
+    second: BlightMatriarch_Idle_59
+  - first:
+      213: -551184871670815733
+    second: BlightMatriarch_Idle_60
+  - first:
+      213: 532196927240680938
+    second: BlightMatriarch_Idle_61
+  - first:
+      213: 2012367030264340039
+    second: BlightMatriarch_Idle_62
+  - first:
+      213: 2395931453747185735
+    second: BlightMatriarch_Idle_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_0_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83f72c194b8cfb24d9abbe8d4c47e378
+      internalID: 1644193321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_0_01
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10b01b8f23c7ba74f86cdb86ba9b68bd
+      internalID: -1657035737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_0_02
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dff16dfd79c1b94d8a133368767a6a0
+      internalID: 293146148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_0_03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01c74dc9fc5c2f147807a68de819a103
+      internalID: -342049014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_0_04
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b487fba376ef2f46978897e31dcf7e3
+      internalID: -354357664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_0_05
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc9dc4911f8080a4b8850b5067573e0b
+      internalID: 1767900332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_0_06
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7845440f296de52498282b2f9b59cde2
+      internalID: -277521227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_0_07
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 108714a6e425cd843813fa005ca2a145
+      internalID: 1072437073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_0_08
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73d7bdb8bf638574d806be3571a3c01e
+      internalID: -384633906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_0_09
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d0e98645373da441a30f01c8e5044bc
+      internalID: 1623030080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_0_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce69c04630f2ca54bb0992bb524a648a
+      internalID: -1706386163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_0_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16a95722ea0c0e544966f66f3d260c32
+      internalID: 31877636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_0_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 029683eb16294d544a719a1f97ef1bcb
+      internalID: 500121388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_0_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da80f0b80e9675845baaded6322c2385
+      internalID: 1737952003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_0_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee48d4dfc8d41d043b0bb0a9d728e42b
+      internalID: 933357072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_0_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 594dee7ec60015d4abaeb0d744b70e8a
+      internalID: -1901293373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_1_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95d8c97f0226ba441bb9a4c3df308cf1
+      internalID: 432515181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_1_01
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6bf9af2574876d40aeeaeb69b83487b
+      internalID: -1584058529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_1_02
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff731448c0460fa489aaab04c38fb438
+      internalID: 705905107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_1_03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eed156247b2cde54b9605b0a58394b04
+      internalID: -857260741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_1_04
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbd2c356d9d9d7a439f6f757d94f4a0d
+      internalID: 1222377288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_1_05
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0b7a1aa08657c64e8e4c129106201a8
+      internalID: -1624313723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_1_06
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bed91dd3660216c49bee423bbc81747e
+      internalID: -2041492201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_1_07
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 865ff9147f9ebef4cbdf2f117d2fcb88
+      internalID: -496313068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_1_08
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4e4bbcb3712b4d4fb5bae5b1bf66f41
+      internalID: -2004220259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_1_09
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f8bcc81498ecf144b06271bfe7d5f85
+      internalID: 1829548687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_1_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ca46948666ee3c429ee9a5c7e101c5c
+      internalID: 380750578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_1_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b8ec7c7114f6024186f96dcec47a552
+      internalID: -844045417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_1_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6e4a748dad8b4c40a703aba98d74237
+      internalID: 702340442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_1_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb1a1096c856ca74ca5535a3b50dbec8
+      internalID: 1997360871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_1_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51d251b795707cc4086bd878f45ede20
+      internalID: 2050184135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_1_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be661e989ae0e684e831e88811d7ce1c
+      internalID: -1762039919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_2_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c873f01166c17e43952c7181d1a46f2
+      internalID: 1576287479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_2_01
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e76a4e2a7ab0be343bba28c10cd42f6d
+      internalID: 1185647142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_2_02
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64574a0b6ca58bb46ae218a3c4274e54
+      internalID: 1048632314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_2_03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a19d4ceffbe7f734eba41c857a9b6c87
+      internalID: -629479188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_2_04
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b770376336f78b47a94b5960e8b0a10
+      internalID: -756310459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_2_05
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2318433c698ee38438b0e692cba1df16
+      internalID: -1601404385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_2_06
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63b6a0f056387f84782366200551de9f
+      internalID: -1798661528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_2_07
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15f25ccae2c5b3c4d88935f2521b76a6
+      internalID: 1721810039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_2_08
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 676a3c0091bed1e41aac335ad57c62fd
+      internalID: -1549241713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_2_09
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 424071ac33723034a9bd2f59754640c7
+      internalID: -1572775174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_2_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dae8848898a44e54a9c1eafa6842e949
+      internalID: 2097221652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_2_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e112a692ee2a0c43b9e0e0df5299dc9
+      internalID: 337260911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_2_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ec36a32b4fed5a44adbd637bf71f44c
+      internalID: -1022031174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_2_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dc116e442f565b4c93a965026928415
+      internalID: 1925043015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_2_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cb90c953d6a82143bcaea46665620ba
+      internalID: -577689267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_2_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbc3e6c8a97f8504eb9a076c5b581eb7
+      internalID: 2137946266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_3_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a05477f311c214419dd549cf8da240d
+      internalID: 429727675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_3_01
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4f439a1699e8424c80b5cb3f4132d58
+      internalID: 2045074105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_3_02
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32814501c60aa8d48834c141d63bb20e
+      internalID: -1925396458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_3_03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33e124021d6ae8b4fa2f64c6e251ff76
+      internalID: -433519485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_3_04
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cae06172c556d1849b523ed5eb262331
+      internalID: 44791611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_3_05
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2592422319372145addeeb508bb9e24
+      internalID: -21923592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_3_06
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98d7a68f8aabff14e8e28e3e932c435c
+      internalID: 1437727346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_3_07
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84691d7c967eb2844b0be918b9f1ec8e
+      internalID: -392461122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_3_08
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c2a40c57816a7941898f45d84d217f8
+      internalID: 739817543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_3_09
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57bf441a012db0143a4fb222491cec4f
+      internalID: -313905438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_3_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03a006b4700a11a4ba007fa7d8b9ef37
+      internalID: -1358213587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_3_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d68ec4f368baa11498c9955fe32ebd9d
+      internalID: 698625020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_3_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90a6464786a5c2840b4029bcc0ccca15
+      internalID: -73458759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_3_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 494ed1cbf73288347afc34bdfbcea83f
+      internalID: 1847594759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_3_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08abefa2b3bd30f4593b8ec90b99c208
+      internalID: 1004968658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlightMatriarch_Idle_3_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6387fb6e8df6b794f8a35db2d1025701
+      internalID: -791617104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 64e7c74902b9bb84bbc491d3f7d8f222
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BlightMatriarch_Idle_0_00: 1644193321
+      BlightMatriarch_Idle_0_01: -1657035737
+      BlightMatriarch_Idle_0_02: 293146148
+      BlightMatriarch_Idle_0_03: -342049014
+      BlightMatriarch_Idle_0_04: -354357664
+      BlightMatriarch_Idle_0_05: 1767900332
+      BlightMatriarch_Idle_0_06: -277521227
+      BlightMatriarch_Idle_0_07: 1072437073
+      BlightMatriarch_Idle_0_08: -384633906
+      BlightMatriarch_Idle_0_09: 1623030080
+      BlightMatriarch_Idle_0_10: -1706386163
+      BlightMatriarch_Idle_0_11: 31877636
+      BlightMatriarch_Idle_0_12: 500121388
+      BlightMatriarch_Idle_0_13: 1737952003
+      BlightMatriarch_Idle_0_14: 933357072
+      BlightMatriarch_Idle_0_15: -1901293373
+      BlightMatriarch_Idle_1_00: 432515181
+      BlightMatriarch_Idle_1_01: -1584058529
+      BlightMatriarch_Idle_1_02: 705905107
+      BlightMatriarch_Idle_1_03: -857260741
+      BlightMatriarch_Idle_1_04: 1222377288
+      BlightMatriarch_Idle_1_05: -1624313723
+      BlightMatriarch_Idle_1_06: -2041492201
+      BlightMatriarch_Idle_1_07: -496313068
+      BlightMatriarch_Idle_1_08: -2004220259
+      BlightMatriarch_Idle_1_09: 1829548687
+      BlightMatriarch_Idle_1_10: 380750578
+      BlightMatriarch_Idle_1_11: -844045417
+      BlightMatriarch_Idle_1_12: 702340442
+      BlightMatriarch_Idle_1_13: 1997360871
+      BlightMatriarch_Idle_1_14: 2050184135
+      BlightMatriarch_Idle_1_15: -1762039919
+      BlightMatriarch_Idle_2_00: 1576287479
+      BlightMatriarch_Idle_2_01: 1185647142
+      BlightMatriarch_Idle_2_02: 1048632314
+      BlightMatriarch_Idle_2_03: -629479188
+      BlightMatriarch_Idle_2_04: -756310459
+      BlightMatriarch_Idle_2_05: -1601404385
+      BlightMatriarch_Idle_2_06: -1798661528
+      BlightMatriarch_Idle_2_07: 1721810039
+      BlightMatriarch_Idle_2_08: -1549241713
+      BlightMatriarch_Idle_2_09: -1572775174
+      BlightMatriarch_Idle_2_10: 2097221652
+      BlightMatriarch_Idle_2_11: 337260911
+      BlightMatriarch_Idle_2_12: -1022031174
+      BlightMatriarch_Idle_2_13: 1925043015
+      BlightMatriarch_Idle_2_14: -577689267
+      BlightMatriarch_Idle_2_15: 2137946266
+      BlightMatriarch_Idle_3_00: 429727675
+      BlightMatriarch_Idle_3_01: 2045074105
+      BlightMatriarch_Idle_3_02: -1925396458
+      BlightMatriarch_Idle_3_03: -433519485
+      BlightMatriarch_Idle_3_04: 44791611
+      BlightMatriarch_Idle_3_05: -21923592
+      BlightMatriarch_Idle_3_06: 1437727346
+      BlightMatriarch_Idle_3_07: -392461122
+      BlightMatriarch_Idle_3_08: 739817543
+      BlightMatriarch_Idle_3_09: -313905438
+      BlightMatriarch_Idle_3_10: -1358213587
+      BlightMatriarch_Idle_3_11: 698625020
+      BlightMatriarch_Idle_3_12: -73458759
+      BlightMatriarch_Idle_3_13: 1847594759
+      BlightMatriarch_Idle_3_14: 1004968658
+      BlightMatriarch_Idle_3_15: -791617104
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

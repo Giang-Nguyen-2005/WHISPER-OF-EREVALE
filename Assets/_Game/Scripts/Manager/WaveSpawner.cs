@@ -1,6 +1,5 @@
 using System.Collections;
 using System.Collections.Generic;
-using Mono.Cecil.Cil;
 
 using Unity.VisualScripting;
 using UnityEngine;
@@ -56,7 +55,7 @@ public class WaveSpawner : MonoBehaviour
 
 
            GameObject enemy= ObjectPooler.Instance.GetFromPool(group.enemyTag, new Vector2(spawnX,spawnY), Quaternion.identity);
-            if(enemy.TryGetComponent(out EnemyBase enemyScript))
+            if(enemy != null && enemy.TryGetComponent(out EnemyBase enemyScript))
             {
                 enemyScript.SetTarget(player);
             }

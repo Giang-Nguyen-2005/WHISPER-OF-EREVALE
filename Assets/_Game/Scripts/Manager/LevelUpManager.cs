@@ -1,95 +1,106 @@
 using System.Collections.Generic;
-using NUnit.Framework.Interfaces;
-using Unity.VisualScripting;
 using UnityEngine;
 
 public class LevelUpManager : MonoBehaviour
 {
     public PlayerManager player;
-
     [Header("UI Reference")]
     [SerializeField] private GameObject levelUpPanel;
     [SerializeField] private UpgradeUI[] upgradeButtons;
-
     [Header("Data")]
     [SerializeField] private List<UpgradeData> allUpgrades;
-    private Dictionary<string, int> playerUpgradeLevels = new Dictionary<string, int>();
+    private readonly Dictionary<string, int> playerUpgradeLevels = new Dictionary<string, int>();
+    private readonly List<UpgradeData> offeredUpgrades = new List<UpgradeData>();
+    private GameManager game;
+    private int pendingChoices;
+    private int nextSelectionFrame;
+    public int PendingChoices => pendingChoices;
+    public bool IsShowingChoice { get; private set; }
 
-    void OnEnable()
+    private void OnEnable() => PlayerEvents.OnLevelUp += QueueChoice;
+    private void Start()
     {
-        PlayerEvents.OnLevelUp += ShowLevelUpUI;
+        game = GameManager.Instance;
+        if (game != null) game.StateChanged += OnRunStateChanged;
+        if (!IsShowingChoice) levelUpPanel.SetActive(false);
+        TryShowNextChoice();
     }
-    void OnDisable()
+    private void OnDisable()
     {
-        PlayerEvents.OnLevelUp -= ShowLevelUpUI;
+        PlayerEvents.OnLevelUp -= QueueChoice;
+        if (game != null) game.StateChanged -= OnRunStateChanged;
     }
-    private void ShowLevelUpUI(int currentLevel)
+
+    private void QueueChoice(int level)
     {
-        Time.timeScale = 0;
-        levelUpPanel.SetActive(true);
-
-        // Lấy danh sách các nâng cấp chưa Max Level
-        List<UpgradeData> availablePool = allUpgrades.FindAll(u =>
-            // 1. Loại bỏ những thẻ đã Max Level
-            (!playerUpgradeLevels.ContainsKey(u.upgradeID) || playerUpgradeLevels[u.upgradeID] < u.maxLevel)
-            &&
-            // 2. NẾU thẻ có yêu cầu Thẻ trước đó -> Phải kiểm tra xem người chơi đã có thẻ đó chưa!
-            (string.IsNullOrEmpty(u.requiredUpgradeID) || playerUpgradeLevels.ContainsKey(u.requiredUpgradeID))
-        );
-
-        List<UpgradeData> selectedUpgrades = GetRandomUpgradesFromPool(availablePool, upgradeButtons.Length);
-
+        if (GameManager.Instance != null && (GameManager.Instance.State == RunState.Ending || GameManager.Instance.State == RunState.Ended)) return;
+        pendingChoices++;
+        TryShowNextChoice();
+    }
+    private void OnRunStateChanged(RunState state)
+    {
+        if (state == RunState.Playing) TryShowNextChoice();
+        else if (state == RunState.Ending || state == RunState.Ended)
+        {
+            pendingChoices = 0;
+            IsShowingChoice = false;
+            offeredUpgrades.Clear();
+            levelUpPanel.SetActive(false);
+        }
+    }
+    private void TryShowNextChoice()
+    {
+        if (game == null) game = GameManager.Instance;
+        if (pendingChoices == 0 || IsShowingChoice || (game != null && game.State != RunState.Playing)) return;
+        var candidates = new List<UpgradeData>();
+        foreach (UpgradeData data in allUpgrades)
+        {
+            if (data == null || string.IsNullOrEmpty(data.upgradeID) || data.modifier == null || data.maxLevel < 1) continue;
+            if (GetUpgradeLevel(data.upgradeID) >= data.maxLevel) continue;
+            if (!string.IsNullOrEmpty(data.requiredUpgradeID) && GetUpgradeLevel(data.requiredUpgradeID) == 0) continue;
+            if (!candidates.Exists(u => u.upgradeID == data.upgradeID)) candidates.Add(data);
+        }
+        // Finite upgrade trees are allowed to run out. Never pause with no choices.
+        if (candidates.Count == 0 || upgradeButtons.Length == 0)
+        {
+            pendingChoices = 0;
+            levelUpPanel.SetActive(false);
+            return;
+        }
+        offeredUpgrades.Clear();
         for (int i = 0; i < upgradeButtons.Length; i++)
         {
-            if (i < selectedUpgrades.Count)
-            {
-                upgradeButtons[i].gameObject.SetActive(true);
-                // Gửi thêm thông tin Level tiếp theo để UI hiển thị
-                int nextLevel = GetNextLevel(selectedUpgrades[i]);
-                upgradeButtons[i].Setup(selectedUpgrades[i], this, nextLevel);
-            }
-            else upgradeButtons[i].gameObject.SetActive(false);
+            bool show = candidates.Count > 0;
+            upgradeButtons[i].gameObject.SetActive(show);
+            if (!show) continue;
+            int index = Random.Range(0, candidates.Count);
+            UpgradeData data = candidates[index];
+            candidates.RemoveAt(index);
+            offeredUpgrades.Add(data);
+            upgradeButtons[i].Setup(data, this, GetUpgradeLevel(data.upgradeID) + 1);
         }
-    }
-    private int GetNextLevel(UpgradeData data)
-    {
-        if (!playerUpgradeLevels.ContainsKey(data.upgradeID)) return 1;
-        return playerUpgradeLevels[data.upgradeID] + 1;
+        IsShowingChoice = true;
+        levelUpPanel.SetActive(true);
+        if (game != null) game.BeginUpgrade();
+        else Time.timeScale = 0f;
+        AudioManager.Instance?.PlaySFX(AudioManager.Instance.levelUpSFX);
     }
 
-    private List<UpgradeData> GetRandomUpgradesFromPool(List<UpgradeData> pool, int count)
-    {
-        List<UpgradeData> result = new List<UpgradeData>();
-        List<UpgradeData> tempPool = new List<UpgradeData>(pool);
-
-        for (int i = 0; i < count && tempPool.Count > 0; i++)
-        {
-            int index = Random.Range(0, tempPool.Count);
-            result.Add(tempPool[index]);
-            tempPool.RemoveAt(index);
-        }
-        return result;
-    }
+    public int GetUpgradeLevel(string id) => playerUpgradeLevels.TryGetValue(id, out int level) ? level : 0;
 
     public void SelectUpgrade(UpgradeData data)
     {
-        // Tăng cấp độ trong Dictionary
-        if (!playerUpgradeLevels.ContainsKey(data.upgradeID)) playerUpgradeLevels.Add(data.upgradeID, 1);
-        else playerUpgradeLevels[data.upgradeID]++;
-
-        ApplyUpgradeEffect(data);
-
+        if (!IsShowingChoice || Time.frameCount < nextSelectionFrame || !offeredUpgrades.Contains(data)) return;
+        if (game != null && game.State != RunState.Upgrading) return;
+        IsShowingChoice = false;
+        nextSelectionFrame = Time.frameCount + 1;
+        offeredUpgrades.Clear();
+        int level = GetUpgradeLevel(data.upgradeID) + 1;
+        playerUpgradeLevels[data.upgradeID] = level;
+        data.modifier.Apply(player, data.GetValueForLevel(level));
+        pendingChoices--;
         levelUpPanel.SetActive(false);
-        Time.timeScale = 1;
-    }
-
-    private void ApplyUpgradeEffect(UpgradeData data)
-    {
-        if (data.modifier != null)
-        {
-            int currentLv = playerUpgradeLevels[data.upgradeID];
-            float valueToApply = data.GetValueForLevel(currentLv);
-            data.modifier.Apply(player, valueToApply);
-        }
+        if (game != null) game.EndUpgrade();
+        else { Time.timeScale = 1f; TryShowNextChoice(); }
     }
 }

@@ -1,0 +1,930 @@
+fileFormatVersion: 2
+guid: 81f3159c2daffd544bf6475f830fda78
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4480487623017136801
+    second: GravityAmmoRelease_Glow_0
+  - first:
+      213: 5131117906358823013
+    second: GravityAmmoRelease_Glow_1
+  - first:
+      213: -5486354801343607984
+    second: GravityAmmoRelease_Glow_2
+  - first:
+      213: 690304261645767398
+    second: GravityAmmoRelease_Glow_3
+  - first:
+      213: 4264813079006244552
+    second: GravityAmmoRelease_Glow_4
+  - first:
+      213: -2235308824787329227
+    second: GravityAmmoRelease_Glow_5
+  - first:
+      213: -8964461301711440864
+    second: GravityAmmoRelease_Glow_6
+  - first:
+      213: 4948358469807555242
+    second: GravityAmmoRelease_Glow_7
+  - first:
+      213: 5610699001059025923
+    second: GravityAmmoRelease_Glow_8
+  - first:
+      213: -8077652714446967726
+    second: GravityAmmoRelease_Glow_9
+  - first:
+      213: -4385002283289653374
+    second: GravityAmmoRelease_Glow_10
+  - first:
+      213: -6141472548940728429
+    second: GravityAmmoRelease_Glow_11
+  - first:
+      213: -5638066317532685235
+    second: GravityAmmoRelease_Glow_12
+  - first:
+      213: -6498160171242362835
+    second: GravityAmmoRelease_Glow_13
+  - first:
+      213: 1897645295015562073
+    second: GravityAmmoRelease_Glow_14
+  - first:
+      213: 8798916054954640137
+    second: GravityAmmoRelease_Glow_15
+  - first:
+      213: 5259725600505266845
+    second: GravityAmmoRelease_Glow_16
+  - first:
+      213: 1314742209852707128
+    second: GravityAmmoRelease_Glow_17
+  - first:
+      213: -6447160734940386784
+    second: GravityAmmoRelease_Glow_18
+  - first:
+      213: -8403106861281516677
+    second: GravityAmmoRelease_Glow_19
+  - first:
+      213: -9115436855989808456
+    second: GravityAmmoRelease_Glow_20
+  - first:
+      213: -1106520568263721113
+    second: GravityAmmoRelease_Glow_21
+  - first:
+      213: 2257444423294118651
+    second: GravityAmmoRelease_Glow_22
+  - first:
+      213: -484334677620795353
+    second: GravityAmmoRelease_Glow_23
+  - first:
+      213: 6448838303001679779
+    second: GravityAmmoRelease_Glow_24
+  - first:
+      213: 4373452270647939145
+    second: GravityAmmoRelease_Glow_25
+  - first:
+      213: 5991655157633055581
+    second: GravityAmmoRelease_Glow_26
+  - first:
+      213: -5469050614524064564
+    second: GravityAmmoRelease_Glow_27
+  - first:
+      213: 933696049206033894
+    second: GravityAmmoRelease_Glow_28
+  - first:
+      213: 5634065523914701154
+    second: GravityAmmoRelease_Glow_29
+  - first:
+      213: 7886003425632685758
+    second: GravityAmmoRelease_Glow_30
+  - first:
+      213: -3029403368660681947
+    second: GravityAmmoRelease_Glow_31
+  - first:
+      213: -735272490321149250
+    second: GravityAmmoRelease_Glow_32
+  - first:
+      213: 3559123579569662587
+    second: GravityAmmoRelease_Glow_33
+  - first:
+      213: -720778037513028578
+    second: GravityAmmoRelease_Glow_34
+  - first:
+      213: -8911396850027879209
+    second: GravityAmmoRelease_Glow_35
+  - first:
+      213: -3119232615813035132
+    second: GravityAmmoRelease_Glow_36
+  - first:
+      213: -7749747806166182775
+    second: GravityAmmoRelease_Glow_37
+  - first:
+      213: -7824773603293345736
+    second: GravityAmmoRelease_Glow_38
+  - first:
+      213: 440663960569024966
+    second: GravityAmmoRelease_Glow_39
+  - first:
+      213: -5978957660474717318
+    second: GravityAmmoRelease_Glow_40
+  - first:
+      213: -8434269222475118243
+    second: GravityAmmoRelease_Glow_41
+  - first:
+      213: 3779080225186828455
+    second: GravityAmmoRelease_Glow_42
+  - first:
+      213: -7871660935092327964
+    second: GravityAmmoRelease_Glow_43
+  - first:
+      213: -3184028745428302234
+    second: GravityAmmoRelease_Glow_44
+  - first:
+      213: 4495763454646481470
+    second: GravityAmmoRelease_Glow_45
+  - first:
+      213: 8192568013916345970
+    second: GravityAmmoRelease_Glow_46
+  - first:
+      213: -8412272492707858593
+    second: GravityAmmoRelease_Glow_47
+  - first:
+      213: -5847800515985623558
+    second: GravityAmmoRelease_Glow_48
+  - first:
+      213: -4598875365789870954
+    second: GravityAmmoRelease_Glow_49
+  - first:
+      213: -8530437055255374177
+    second: GravityAmmoRelease_Glow_50
+  - first:
+      213: -8795119653537282284
+    second: GravityAmmoRelease_Glow_51
+  - first:
+      213: -3577191520490160241
+    second: GravityAmmoRelease_Glow_52
+  - first:
+      213: 3181151973038370956
+    second: GravityAmmoRelease_Glow_53
+  - first:
+      213: 4813510568892455187
+    second: GravityAmmoRelease_Glow_54
+  - first:
+      213: -3648996714049016248
+    second: GravityAmmoRelease_Glow_55
+  - first:
+      213: 6461948203546532133
+    second: GravityAmmoRelease_Glow_56
+  - first:
+      213: -1298646128113833538
+    second: GravityAmmoRelease_Glow_57
+  - first:
+      213: 5418655487142104197
+    second: GravityAmmoRelease_Glow_58
+  - first:
+      213: 3739779757897259051
+    second: GravityAmmoRelease_Glow_59
+  - first:
+      213: -4700415063084291334
+    second: GravityAmmoRelease_Glow_60
+  - first:
+      213: 6202439561828448685
+    second: GravityAmmoRelease_Glow_61
+  - first:
+      213: 845231499904190222
+    second: GravityAmmoRelease_Glow_62
+  - first:
+      213: -8920737097798007718
+    second: GravityAmmoRelease_Glow_63
+  - first:
+      213: 117567358761057121
+    second: GravityAmmoRelease_Glow_64
+  - first:
+      213: 4111975139333818073
+    second: GravityAmmoRelease_Glow_65
+  - first:
+      213: 9101089545159015151
+    second: GravityAmmoRelease_Glow_66
+  - first:
+      213: 6320374430931565255
+    second: GravityAmmoRelease_Glow_67
+  - first:
+      213: -488907669657538675
+    second: GravityAmmoRelease_Glow_68
+  - first:
+      213: 7748372156350604985
+    second: GravityAmmoRelease_Glow_69
+  - first:
+      213: -2872687432588100663
+    second: GravityAmmoRelease_Glow_70
+  - first:
+      213: 1122067758608015202
+    second: GravityAmmoRelease_Glow_71
+  - first:
+      213: -7170394997532932131
+    second: GravityAmmoRelease_Glow_72
+  - first:
+      213: 3841205642907509104
+    second: GravityAmmoRelease_Glow_73
+  - first:
+      213: 7879017439792387314
+    second: GravityAmmoRelease_Glow_74
+  - first:
+      213: 7022028843403461853
+    second: GravityAmmoRelease_Glow_75
+  - first:
+      213: -1222893485405296198
+    second: GravityAmmoRelease_Glow_76
+  - first:
+      213: -7095308855029226177
+    second: GravityAmmoRelease_Glow_77
+  - first:
+      213: -1121024640752194726
+    second: GravityAmmoRelease_Glow_78
+  - first:
+      213: -2409085839349037063
+    second: GravityAmmoRelease_Glow_79
+  - first:
+      213: -3749092858509263584
+    second: GravityAmmoRelease_Glow_80
+  - first:
+      213: -380876929850659776
+    second: GravityAmmoRelease_Glow_81
+  - first:
+      213: 8423677814008810402
+    second: GravityAmmoRelease_Glow_82
+  - first:
+      213: 651446230239246278
+    second: GravityAmmoRelease_Glow_83
+  - first:
+      213: -151038218869903784
+    second: GravityAmmoRelease_Glow_84
+  - first:
+      213: -6465016691290165999
+    second: GravityAmmoRelease_Glow_85
+  - first:
+      213: 4170673664853022481
+    second: GravityAmmoRelease_Glow_86
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GravityAmmoRelease_Glow_10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28f4e35f7a75523c0800000000000000
+      internalID: -4385002283289653374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoRelease_Glow_11
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3973392714b15caa0800000000000000
+      internalID: -6141472548940728429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoRelease_Glow_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c9e535e8091c1b0800000000000000
+      internalID: -5638066317532685235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoRelease_Glow_13
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28e183c0c5e1d5a0800000000000000
+      internalID: -6498160171242362835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoRelease_Glow_14
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b0817775ac55a10800000000000000
+      internalID: 1897645295015562073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoRelease_Glow_15
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9038d0888870c1a70800000000000000
+      internalID: 8798916054954640137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoRelease_Glow_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d920522019c4ef840800000000000000
+      internalID: 5259725600505266845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoRelease_Glow_17
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8319b75f217ee3210800000000000000
+      internalID: 1314742209852707128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoRelease_Glow_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02a280858751786a0800000000000000
+      internalID: -6447160734940386784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoRelease_Glow_19
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73eaabc4da226b80800000000000000
+      internalID: -8403106861281516677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoRelease_Glow_20
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b25932a9767f7180800000000000000
+      internalID: -9115436855989808456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoRelease_Glow_21
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76f3affd769d4a0f0800000000000000
+      internalID: -1106520568263721113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoRelease_Glow_22
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfae1a61ebd045f10800000000000000
+      internalID: 2257444423294118651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoRelease_Glow_23
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72852044d2c4749f0800000000000000
+      internalID: -484334677620795353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoRelease_Glow_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81818a32dd368fe47acd49ef8404bf8b
+      internalID: -1207312250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoRelease_Glow_01
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 784ec4d30a639754abd2db56fc6c1420
+      internalID: -1040519794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoRelease_Glow_02
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca5d646052fbf3140a246fe55f9b433a
+      internalID: 1357476820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoRelease_Glow_03
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 384
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e12c21afd10bc1a4c8773bd8602d24c6
+      internalID: 1462380593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoRelease_Glow_04
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 384
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f885d185829fa2648b7861352369fdcf
+      internalID: -512416167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoRelease_Glow_05
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 384
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3677896e1120bd4c958a970c5afad79
+      internalID: 664989127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoRelease_Glow_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28563ee61b2314144a0c1a39f7d85065
+      internalID: 1881198192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoRelease_Glow_07
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5101fcad6ed76b04d845a927d0dd3dab
+      internalID: 506193731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoRelease_Glow_08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba6f2ab9b13b3714b80c0c9edc119202
+      internalID: 1309343022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoRelease_Glow_09
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e92d5da5ebcfc7349a38b01bd87830c7
+      internalID: -1588299984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 914807100bfb3cb47b19bf83e40f2ae4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GravityAmmoRelease_Glow_00: -1207312250
+      GravityAmmoRelease_Glow_01: -1040519794
+      GravityAmmoRelease_Glow_02: 1357476820
+      GravityAmmoRelease_Glow_03: 1462380593
+      GravityAmmoRelease_Glow_04: -512416167
+      GravityAmmoRelease_Glow_05: 664989127
+      GravityAmmoRelease_Glow_06: 1881198192
+      GravityAmmoRelease_Glow_07: 506193731
+      GravityAmmoRelease_Glow_08: 1309343022
+      GravityAmmoRelease_Glow_09: -1588299984
+      GravityAmmoRelease_Glow_10: -4385002283289653374
+      GravityAmmoRelease_Glow_11: -6141472548940728429
+      GravityAmmoRelease_Glow_12: -5638066317532685235
+      GravityAmmoRelease_Glow_13: -6498160171242362835
+      GravityAmmoRelease_Glow_14: 1897645295015562073
+      GravityAmmoRelease_Glow_15: 8798916054954640137
+      GravityAmmoRelease_Glow_16: 5259725600505266845
+      GravityAmmoRelease_Glow_17: 1314742209852707128
+      GravityAmmoRelease_Glow_18: -6447160734940386784
+      GravityAmmoRelease_Glow_19: -8403106861281516677
+      GravityAmmoRelease_Glow_20: -9115436855989808456
+      GravityAmmoRelease_Glow_21: -1106520568263721113
+      GravityAmmoRelease_Glow_22: 2257444423294118651
+      GravityAmmoRelease_Glow_23: -484334677620795353
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

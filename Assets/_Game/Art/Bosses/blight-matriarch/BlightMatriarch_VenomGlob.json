@@ -1,0 +1,154 @@
+{
+  "version": 2,
+  "name": "BlightMatriarch_VenomGlob",
+  "bossId": "blight-matriarch",
+  "role": "Lobbed toxic lime-acid projectile (+X) that splashes into AcidPuddle (P2 splits into radial ChitinSpines!)",
+  "image": "BlightMatriarch_VenomGlob.png",
+  "frameSize": {
+    "w": 24,
+    "h": 24
+  },
+  "sheet": {
+    "w": 192,
+    "h": 24,
+    "columns": 8,
+    "rows": 1,
+    "spacing": 0,
+    "border": 0
+  },
+  "frameCount": 8,
+  "fps": 16,
+  "duration": 0.5,
+  "durationMs": 500,
+  "loop": true,
+  "impactFrame": null,
+  "ppu": 32,
+  "pivot": {
+    "x": 12,
+    "y": 12
+  },
+  "pivotNormalized": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "pivotOrigin": "top-left",
+  "coordinateOrigin": "top-left",
+  "direction": "right",
+  "filterMode": "Point",
+  "alphaMode": "straight",
+  "terminalTransparent": false,
+  "frames": [
+    {
+      "index": 0,
+      "time": 0,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 12,
+        "y": 12
+      }
+    },
+    {
+      "index": 1,
+      "time": 0.0625,
+      "rect": {
+        "x": 24,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 12,
+        "y": 12
+      }
+    },
+    {
+      "index": 2,
+      "time": 0.125,
+      "rect": {
+        "x": 48,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 12,
+        "y": 12
+      }
+    },
+    {
+      "index": 3,
+      "time": 0.1875,
+      "rect": {
+        "x": 72,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 12,
+        "y": 12
+      }
+    },
+    {
+      "index": 4,
+      "time": 0.25,
+      "rect": {
+        "x": 96,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 12,
+        "y": 12
+      }
+    },
+    {
+      "index": 5,
+      "time": 0.3125,
+      "rect": {
+        "x": 120,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 12,
+        "y": 12
+      }
+    },
+    {
+      "index": 6,
+      "time": 0.375,
+      "rect": {
+        "x": 144,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 12,
+        "y": 12
+      }
+    },
+    {
+      "index": 7,
+      "time": 0.4375,
+      "rect": {
+        "x": 168,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 12,
+        "y": 12
+      }
+    }
+  ]
+}

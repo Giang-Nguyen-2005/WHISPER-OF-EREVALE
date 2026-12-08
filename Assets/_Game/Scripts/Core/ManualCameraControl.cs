@@ -26,10 +26,22 @@ public class ManualCameraControl : MonoBehaviour
     private void Awake() => Instance = this;
 
     void OnEnable() => PlayerEvents.OnPlayerHit += RequestShake;
-    void OnDisable() => PlayerEvents.OnPlayerHit -= RequestShake;
+    void OnDisable()
+    {
+        PlayerEvents.OnPlayerHit -= RequestShake;
+        StopShake();
+    }
     private void LateUpdate()
     {
+        if (!GameManager.AllowsGameplay || Time.timeScale <= 0f)
+        {
+            StopShake();
+            return;
+        }
         if (playerTransform == null) return;
+
+        // Do not feed last frame's shake back into the follow position.
+        Vector3 followPosition = transform.position - currentShakeOffset;
 
         Vector3 targetPos = playerTransform.position + offset;
 
@@ -48,15 +60,23 @@ public class ManualCameraControl : MonoBehaviour
         HandleShake();
 
         // SmoothDamp
-        Vector3 finalPos = Vector3.SmoothDamp(transform.position, targetPos, ref currentVelocity, smoothTime);
+        Vector3 finalPos = Vector3.SmoothDamp(followPosition, targetPos, ref currentVelocity, smoothTime);
         transform.position = finalPos + currentShakeOffset;
     }
     public void RequestShake(CameraShakeData data)
     {
-        if (data == null) return;
+        if (data == null || !GameManager.AllowsGameplay || Time.timeScale <= 0f) return;
         currentShake = data;
         shakeDuration = data.duration;
         shakeMagnitude = data.magnitude;
+    }
+
+    private void StopShake()
+    {
+        transform.position -= currentShakeOffset;
+        currentShakeOffset = Vector3.zero;
+        currentVelocity = Vector3.zero;
+        shakeDuration = 0f;
     }
 
     private void HandleShake()

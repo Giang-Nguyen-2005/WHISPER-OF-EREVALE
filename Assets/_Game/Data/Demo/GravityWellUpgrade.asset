@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 868b604f791b05140aa75b110cd36d56, type: 3}
+  m_Name: GravityWellUpgrade
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeID: gravity_well
+  upgradeName: Gravity Well
+  icon: {fileID: 1137029807, guid: e2e7817641b19134395412cf94562c93, type: 3}
+  modifier: {fileID: 11400000, guid: 0d2e74040ef610046bcbe7efc8530010, type: 2}
+  requiredUpgradeID: 
+  maxLevel: 5
+  valuesPerLevel:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  descriptionsPerLevel:
+  - 'Every 10s: pull enemies into a vortex for 2s, then collapse for 25 damage.'
+  - Gravity cooldown 10s > 8s.
+  - Vortex duration 2s > 3s. Gather enemies for spear and flame combos.
+  - Pull speed 1.5 > 2.3. Stronger control of the marked area.
+  - 'Singularity: collapse damage 25 > 65, with one final inward pull.'

@@ -1,0 +1,653 @@
+fileFormatVersion: 2
+guid: cff8e91abd116e048b7eb25338c57f14
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3859967543806285456
+    second: IceShatter_Core_0
+  - first:
+      213: 1045066043873331556
+    second: IceShatter_Core_1
+  - first:
+      213: 3876859837327780277
+    second: IceShatter_Core_2
+  - first:
+      213: -2625221571072095136
+    second: IceShatter_Core_3
+  - first:
+      213: -3713046294799640771
+    second: IceShatter_Core_4
+  - first:
+      213: 8853100572047709282
+    second: IceShatter_Core_5
+  - first:
+      213: 3857241734344893410
+    second: IceShatter_Core_6
+  - first:
+      213: -385684512554556827
+    second: IceShatter_Core_7
+  - first:
+      213: -7754551032515258483
+    second: IceShatter_Core_8
+  - first:
+      213: -1045063956806077308
+    second: IceShatter_Core_9
+  - first:
+      213: 4617040077194049181
+    second: IceShatter_Core_10
+  - first:
+      213: 1849678498391354903
+    second: IceShatter_Core_11
+  - first:
+      213: -1490839671259213300
+    second: IceShatter_Core_12
+  - first:
+      213: 261199451792427324
+    second: IceShatter_Core_13
+  - first:
+      213: -5405443765563719625
+    second: IceShatter_Core_14
+  - first:
+      213: 869694024366956555
+    second: IceShatter_Core_15
+  - first:
+      213: -8502269174918341768
+    second: IceShatter_Core_16
+  - first:
+      213: 6237068899347190165
+    second: IceShatter_Core_17
+  - first:
+      213: 6377810695125598057
+    second: IceShatter_Core_18
+  - first:
+      213: 8005206705961271000
+    second: IceShatter_Core_19
+  - first:
+      213: 6207109707498575678
+    second: IceShatter_Core_20
+  - first:
+      213: 2638741261619523294
+    second: IceShatter_Core_21
+  - first:
+      213: -7241053086269232420
+    second: IceShatter_Core_22
+  - first:
+      213: -2496900994581221034
+    second: IceShatter_Core_23
+  - first:
+      213: 7548693922935008787
+    second: IceShatter_Core_24
+  - first:
+      213: -4343296673415355546
+    second: IceShatter_Core_25
+  - first:
+      213: -7548480048852537826
+    second: IceShatter_Core_26
+  - first:
+      213: -1295507741503638732
+    second: IceShatter_Core_27
+  - first:
+      213: -6914093498814994853
+    second: IceShatter_Core_28
+  - first:
+      213: -5826025067049628290
+    second: IceShatter_Core_29
+  - first:
+      213: -5158158930151411721
+    second: IceShatter_Core_30
+  - first:
+      213: -5923515298846577017
+    second: IceShatter_Core_31
+  - first:
+      213: 2126743919656695829
+    second: IceShatter_Core_32
+  - first:
+      213: 5610946604377265105
+    second: IceShatter_Core_33
+  - first:
+      213: -8418765602800732896
+    second: IceShatter_Core_34
+  - first:
+      213: -314307600357379278
+    second: IceShatter_Core_35
+  - first:
+      213: -3104108565960089812
+    second: IceShatter_Core_36
+  - first:
+      213: -8967994851069911090
+    second: IceShatter_Core_37
+  - first:
+      213: -7930974658268706946
+    second: IceShatter_Core_38
+  - first:
+      213: 1798080174346499820
+    second: IceShatter_Core_39
+  - first:
+      213: 5893888000416877424
+    second: IceShatter_Core_40
+  - first:
+      213: -4088349306657004024
+    second: IceShatter_Core_41
+  - first:
+      213: 9025596761660344325
+    second: IceShatter_Core_42
+  - first:
+      213: -8039782085382447768
+    second: IceShatter_Core_43
+  - first:
+      213: 1118228124426229144
+    second: IceShatter_Core_44
+  - first:
+      213: -6017471992865914252
+    second: IceShatter_Core_45
+  - first:
+      213: 8367237246473944144
+    second: IceShatter_Core_46
+  - first:
+      213: 8028005024299146244
+    second: IceShatter_Core_47
+  - first:
+      213: 7103953756742873134
+    second: IceShatter_Core_48
+  - first:
+      213: -2744121438667052347
+    second: IceShatter_Core_49
+  - first:
+      213: 6503463696674162963
+    second: IceShatter_Core_50
+  - first:
+      213: -7295891373062170809
+    second: IceShatter_Core_51
+  - first:
+      213: 2349730947398398872
+    second: IceShatter_Core_52
+  - first:
+      213: -8024234253334820870
+    second: IceShatter_Core_53
+  - first:
+      213: -4693697830402737486
+    second: IceShatter_Core_54
+  - first:
+      213: 7195244808376608282
+    second: IceShatter_Core_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IceShatter_Core_10
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d96b4e2fc75031040800000000000000
+      internalID: 4617040077194049181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Core_11
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e6b455bc06ba910800000000000000
+      internalID: 1849678498391354903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Core_12
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02d881c7397f4be0800000000000000
+      internalID: -1490839671259213300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Core_13
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c394d9b7487ff9300800000000000000
+      internalID: 261199451792427324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Core_14
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7308934d8810cf4b0800000000000000
+      internalID: -5405443765563719625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Core_15
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b002ca97b16c11c00800000000000000
+      internalID: 869694024366956555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Core_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7caaec835710af459908a002ddb100b
+      internalID: -205038518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Core_01
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 649a20285954b1f49996e32ae76825c2
+      internalID: -1396451600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Core_02
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2755e84da0c6cb4fb4fb9390e9c5ec6
+      internalID: -2059648852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Core_03
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d3dc1544b6984c4cb8164e0e6d84020
+      internalID: 1809413518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Core_04
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae869d954d04e2a42963597fa7035f0f
+      internalID: 1876640582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Core_05
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b2496fa45709714295c05bdc887a07b
+      internalID: 1979353146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Core_06
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b70150697ed298c4787616238a8be588
+      internalID: 1456352219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Core_07
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a34791acdc21eaa4d9b9b7057c63cd42
+      internalID: 310455441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Core_08
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 159b460d11f4ed64aba0a6fbf0a2854b
+      internalID: 582919009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Core_09
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fc4229f959b08b4683978d67ef72f8e
+      internalID: 2021650957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 71e939bcd21fb904684af51529758c46
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IceShatter_Core_00: -205038518
+      IceShatter_Core_01: -1396451600
+      IceShatter_Core_02: -2059648852
+      IceShatter_Core_03: 1809413518
+      IceShatter_Core_04: 1876640582
+      IceShatter_Core_05: 1979353146
+      IceShatter_Core_06: 1456352219
+      IceShatter_Core_07: 310455441
+      IceShatter_Core_08: 582919009
+      IceShatter_Core_09: 2021650957
+      IceShatter_Core_10: 4617040077194049181
+      IceShatter_Core_11: 1849678498391354903
+      IceShatter_Core_12: -1490839671259213300
+      IceShatter_Core_13: 261199451792427324
+      IceShatter_Core_14: -5405443765563719625
+      IceShatter_Core_15: 869694024366956555
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

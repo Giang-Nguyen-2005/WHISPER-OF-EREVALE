@@ -1,0 +1,313 @@
+{
+  "version": 2,
+  "bossId": "eclipse-archon",
+  "bossName": "Eclipse Archon → Totality Seraph (Thiên Thần Toàn Thực)",
+  "phase2Transform": {
+    "hpThresholdRatio": 0.5,
+    "transformClip": "Phase2Transform",
+    "phase2FormName": "Totality Seraph — Thiên Thần Toàn Thực",
+    "newSkills": [
+      "EclipseBeam (Sweeping Black-Sun Laser)",
+      "SolarLance Cross-Volley",
+      "Totality Supernova (Double Spiral + 5 Meteors)"
+    ]
+  },
+  "cellSize": {
+    "w": 128,
+    "h": 128
+  },
+  "pivot": {
+    "x": 64,
+    "y": 108
+  },
+  "ppu": 32,
+  "directions": [
+    "South",
+    "North",
+    "East",
+    "West"
+  ],
+  "clips": {
+    "Idle": {
+      "image": "EclipseArchon_Idle.png",
+      "metadata": "EclipseArchon_Idle.json",
+      "frameCount": 16,
+      "fps": 16,
+      "duration": 1,
+      "loop": true,
+      "impactFrame": null,
+      "sheet": {
+        "w": 2048,
+        "h": 512,
+        "columns": 16,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "Phase 1: Floating eclipse mage | Phase 2 (<50% HP): 6-winged Totality Seraph hovering with Black-Sun corona",
+      "phase2Image": "EclipseArchon_Phase2_Idle.png"
+    },
+    "Float": {
+      "image": "EclipseArchon_Float.png",
+      "metadata": "EclipseArchon_Float.json",
+      "frameCount": 16,
+      "fps": 16,
+      "duration": 1,
+      "loop": true,
+      "impactFrame": null,
+      "sheet": {
+        "w": 2048,
+        "h": 512,
+        "columns": 16,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "Phase 1: Gliding robes | Phase 2: High-speed seraphic wing-glide across arena",
+      "phase2Image": "EclipseArchon_Phase2_Float.png"
+    },
+    "VolleyWindup": {
+      "image": "EclipseArchon_VolleyWindup.png",
+      "metadata": "EclipseArchon_VolleyWindup.json",
+      "frameCount": 18,
+      "fps": 30,
+      "duration": 0.6,
+      "loop": false,
+      "impactFrame": null,
+      "sheet": {
+        "w": 2304,
+        "h": 512,
+        "columns": 18,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "Phase 1: Staff orb fan aim | Phase 2: Twin astrolabe blades lock on to fire fast SolarLance cross-volley",
+      "phase2Image": "EclipseArchon_Phase2_VolleyWindup.png"
+    },
+    "VolleyCast": {
+      "image": "EclipseArchon_VolleyCast.png",
+      "metadata": "EclipseArchon_VolleyCast.json",
+      "frameCount": 16,
+      "fps": 30,
+      "duration": 0.5333333333333333,
+      "loop": false,
+      "impactFrame": 3,
+      "sheet": {
+        "w": 2048,
+        "h": 512,
+        "columns": 16,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "Phase 1: 5-orb fan (f3) | Phase 2: Twin intersecting SolarLance cross-streams (f3)",
+      "phase2Image": "EclipseArchon_Phase2_VolleyCast.png"
+    },
+    "BarrageWindup": {
+      "image": "EclipseArchon_BarrageWindup.png",
+      "metadata": "EclipseArchon_BarrageWindup.json",
+      "frameCount": 24,
+      "fps": 30,
+      "duration": 0.8,
+      "loop": false,
+      "impactFrame": null,
+      "sheet": {
+        "w": 3072,
+        "h": 512,
+        "columns": 24,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "Phase 1: Summon 5 orbs | Phase 2: Spreads all 6 seraph wings wide to charge TotalityBeam laser or Supernova",
+      "phase2Image": "EclipseArchon_Phase2_BarrageWindup.png"
+    },
+    "BarrageCast": {
+      "image": "EclipseArchon_BarrageCast.png",
+      "metadata": "EclipseArchon_BarrageCast.json",
+      "frameCount": 20,
+      "fps": 30,
+      "duration": 0.6666666666666666,
+      "loop": false,
+      "impactFrame": 4,
+      "sheet": {
+        "w": 2560,
+        "h": 512,
+        "columns": 20,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "Phase 1: Radial orb ring / 3 Meteors (f4) | Phase 2: Sweeping EclipseBeam laser or Double-Spiral + 5 Meteors (f4)",
+      "phase2Image": "EclipseArchon_Phase2_BarrageCast.png"
+    },
+    "Recovery": {
+      "image": "EclipseArchon_Recovery.png",
+      "metadata": "EclipseArchon_Recovery.json",
+      "frameCount": 16,
+      "fps": 30,
+      "duration": 0.5333333333333333,
+      "loop": false,
+      "impactFrame": null,
+      "sheet": {
+        "w": 2048,
+        "h": 512,
+        "columns": 16,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "Post-barrage exhaustion exposing radiant chest core (punish window), then restores cleanly to Idle",
+      "phase2Image": "EclipseArchon_Phase2_Recovery.png"
+    },
+    "Death": {
+      "image": "EclipseArchon_Death.png",
+      "metadata": "EclipseArchon_Death.json",
+      "frameCount": 24,
+      "fps": 30,
+      "duration": 0.8,
+      "loop": false,
+      "impactFrame": null,
+      "sheet": {
+        "w": 3072,
+        "h": 512,
+        "columns": 24,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "Eclipse halo & wings shatter into star-ash, vestments collapse cleanly onto the arena floor",
+      "phase2Image": "EclipseArchon_Phase2_Death.png"
+    },
+    "Phase2Transform": {
+      "image": "EclipseArchon_Phase2Transform.png",
+      "metadata": "EclipseArchon_Phase2Transform.json",
+      "frameCount": 24,
+      "fps": 30,
+      "duration": 0.8,
+      "loop": false,
+      "impactFrame": 12,
+      "sheet": {
+        "w": 3072,
+        "h": 512,
+        "columns": 24,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "50% HP Transformation: Hood & robes shatter in a Black-Sun Corona burst -> morphs into 6-Winged Totality Seraph (peak f12)"
+    }
+  },
+  "rangedVfx": {
+    "OrbProjectile": {
+      "image": "EclipseArchon_OrbProjectile.png",
+      "metadata": "EclipseArchon_OrbProjectile.json",
+      "frameSize": {
+        "w": 24,
+        "h": 24
+      },
+      "frameCount": 8,
+      "fps": 16,
+      "duration": 0.5,
+      "loop": true,
+      "impactFrame": null,
+      "pivot": {
+        "x": 12,
+        "y": 12
+      },
+      "role": "Phase 1 enemy crimson-gold eclipse orb projectile (+X)"
+    },
+    "OrbHit": {
+      "image": "EclipseArchon_OrbHit.png",
+      "metadata": "EclipseArchon_OrbHit.json",
+      "frameSize": {
+        "w": 32,
+        "h": 32
+      },
+      "frameCount": 10,
+      "fps": 30,
+      "duration": 0.3333333333333333,
+      "loop": false,
+      "impactFrame": 2,
+      "pivot": {
+        "x": 16,
+        "y": 16
+      },
+      "role": "Crisp crimson-gold star impact burst when enemy projectile hits"
+    },
+    "CastMuzzle": {
+      "image": "EclipseArchon_CastMuzzle.png",
+      "metadata": "EclipseArchon_CastMuzzle.json",
+      "frameSize": {
+        "w": 48,
+        "h": 48
+      },
+      "frameCount": 12,
+      "fps": 30,
+      "duration": 0.4,
+      "loop": false,
+      "impactFrame": 2,
+      "pivot": {
+        "x": 24,
+        "y": 24
+      },
+      "role": "Rotating eclipse sigil muzzle flash spawned at cast origin"
+    },
+    "MeteorZone": {
+      "image": "EclipseArchon_MeteorZone.png",
+      "metadata": "EclipseArchon_MeteorZone.json",
+      "frameSize": {
+        "w": 96,
+        "h": 96
+      },
+      "frameCount": 24,
+      "fps": 30,
+      "duration": 0.8,
+      "loop": false,
+      "impactFrame": 14,
+      "pivot": {
+        "x": 48,
+        "y": 58
+      },
+      "role": "Top-down ground AoE: f0-13 crimson warning ring -> f14 eclipse pillar strike -> f15-22 scorch fade"
+    },
+    "SolarLance": {
+      "image": "EclipseArchon_SolarLance.png",
+      "metadata": "EclipseArchon_SolarLance.json",
+      "frameSize": {
+        "w": 32,
+        "h": 16
+      },
+      "frameCount": 8,
+      "fps": 24,
+      "duration": 0.3333333333333333,
+      "loop": true,
+      "impactFrame": null,
+      "pivot": {
+        "x": 16,
+        "y": 8
+      },
+      "role": "Phase 2 Totality Seraph high-speed golden-crimson lance projectile (+X)"
+    },
+    "EclipseBeam": {
+      "image": "EclipseArchon_EclipseBeam.png",
+      "metadata": "EclipseArchon_EclipseBeam.json",
+      "frameSize": {
+        "w": 128,
+        "h": 32
+      },
+      "frameCount": 16,
+      "fps": 24,
+      "duration": 0.6666666666666666,
+      "loop": true,
+      "impactFrame": null,
+      "pivot": {
+        "x": 8,
+        "y": 16
+      },
+      "role": "Phase 2 Totality Seraph sweeping Black-Sun Corona laser beam (rotatable & stretchable along +X)"
+    }
+  },
+  "preview": "preview.html"
+}

@@ -1,0 +1,639 @@
+{
+  "biomeId": "AshenDesert",
+  "title": "Stage 4 \u00b7 Ashen Desert v2 (Hoang M\u1ea1c Tro C\u1ed5)",
+  "folder": "ashen_desert",
+  "stageIndex": 4,
+  "seed": 4423,
+  "macroCellTiles": 15,
+  "stampChancePercent": 56,
+  "microModulus": 280,
+  "weather": "dust",
+  "groundTint": [
+    0.92,
+    0.88,
+    0.84
+  ],
+  "propTint": [
+    0.96,
+    0.94,
+    0.9
+  ],
+  "terrainNames": [
+    "Cracked Canyon",
+    "Dusk Sand",
+    "Sunken Oasis"
+  ],
+  "noise": {
+    "t1Thresh": -0.28,
+    "t2Thresh": 0.23,
+    "t1Scale": 0.068,
+    "t2Scale": 0.084
+  },
+  "tilesets": {
+    "sheetA": "ashen_desert/tier1_on_tier0.png",
+    "sheetB": "ashen_desert/tier2_on_tier1.png",
+    "sheetBAnimFrames": [
+      "ashen_desert/tier2_on_tier1_f0.png",
+      "ashen_desert/tier2_on_tier1_f1.png",
+      "ashen_desert/tier2_on_tier1_f2.png",
+      "ashen_desert/tier2_on_tier1_f3.png"
+    ],
+    "sheetBAnimFps": 4,
+    "waterFx": {
+      "ripple": {
+        "file": "ashen_desert/oasis_water_idle.png",
+        "frameWidth": 32,
+        "frameHeight": 18,
+        "frameCount": 8,
+        "fps": 10,
+        "pivot": [
+          16,
+          10
+        ],
+        "ppu": 32
+      }
+    }
+  },
+  "spawnProps": [
+    {
+      "prop": "desert_lantern",
+      "wx": -5.5,
+      "wy": -2.5
+    },
+    {
+      "prop": "desert_lantern",
+      "wx": 5.5,
+      "wy": -2.5
+    },
+    {
+      "prop": "signpost",
+      "wx": -6.7,
+      "wy": -2.8
+    },
+    {
+      "prop": "clay_pot",
+      "wx": 6.4,
+      "wy": -2.3
+    }
+  ],
+  "props": {
+    "dead_tree_wide": {
+      "file": "ashen_desert/dead_tree_wide.png",
+      "w": 50,
+      "h": 71,
+      "pivot": [
+        25,
+        68
+      ],
+      "colliderRadiusPx": 7,
+      "shadow": [
+        28,
+        9
+      ]
+    },
+    "dead_tree_tall": {
+      "file": "ashen_desert/dead_tree_tall.png",
+      "w": 44,
+      "h": 77,
+      "pivot": [
+        22,
+        74
+      ],
+      "colliderRadiusPx": 6,
+      "shadow": [
+        24,
+        8
+      ]
+    },
+    "dead_tree_small": {
+      "file": "ashen_desert/dead_tree_small.png",
+      "w": 44,
+      "h": 62,
+      "pivot": [
+        22,
+        59
+      ],
+      "colliderRadiusPx": 5,
+      "shadow": [
+        22,
+        7
+      ]
+    },
+    "oasis_tree": {
+      "file": "ashen_desert/oasis_tree.png",
+      "w": 68,
+      "h": 85,
+      "pivot": [
+        34,
+        81
+      ],
+      "colliderRadiusPx": 8,
+      "shadow": [
+        38,
+        12
+      ]
+    },
+    "dry_bush": {
+      "file": "ashen_desert/dry_bush.png",
+      "w": 47,
+      "h": 30,
+      "pivot": [
+        23,
+        27
+      ],
+      "colliderRadiusPx": 0,
+      "shadow": [
+        32,
+        9
+      ]
+    },
+    "sandstone_crag": {
+      "file": "ashen_desert/sandstone_crag.png",
+      "w": 48,
+      "h": 47,
+      "pivot": [
+        24,
+        43
+      ],
+      "colliderRadiusPx": 11,
+      "shadow": [
+        40,
+        12
+      ]
+    },
+    "sandstone_wide": {
+      "file": "ashen_desert/sandstone_wide.png",
+      "w": 44,
+      "h": 27,
+      "pivot": [
+        22,
+        24
+      ],
+      "colliderRadiusPx": 8,
+      "shadow": [
+        34,
+        10
+      ]
+    },
+    "sandstone_small": {
+      "file": "ashen_desert/sandstone_small.png",
+      "w": 23,
+      "h": 14,
+      "pivot": [
+        11,
+        12
+      ],
+      "colliderRadiusPx": 0,
+      "shadow": [
+        18,
+        6
+      ]
+    },
+    "desert_pillar_tall": {
+      "file": "ashen_desert/desert_pillar_tall.png",
+      "w": 14,
+      "h": 38,
+      "pivot": [
+        7,
+        37
+      ],
+      "colliderRadiusPx": 5,
+      "shadow": [
+        14,
+        6
+      ]
+    },
+    "desert_pillar_short": {
+      "file": "ashen_desert/desert_pillar_short.png",
+      "w": 14,
+      "h": 31,
+      "pivot": [
+        7,
+        30
+      ],
+      "colliderRadiusPx": 5,
+      "shadow": [
+        14,
+        6
+      ]
+    },
+    "clay_pot": {
+      "file": "ashen_desert/clay_pot.png",
+      "w": 12,
+      "h": 16,
+      "pivot": [
+        6,
+        15
+      ],
+      "colliderRadiusPx": 0,
+      "shadow": [
+        10,
+        4
+      ]
+    },
+    "desert_chest": {
+      "file": "ashen_desert/desert_chest.png",
+      "w": 16,
+      "h": 16,
+      "pivot": [
+        8,
+        15
+      ],
+      "colliderRadiusPx": 0,
+      "shadow": [
+        14,
+        5
+      ]
+    },
+    "signpost": {
+      "file": "ashen_desert/signpost.png",
+      "w": 12,
+      "h": 16,
+      "pivot": [
+        6,
+        15
+      ],
+      "colliderRadiusPx": 3,
+      "shadow": [
+        8,
+        4
+      ]
+    },
+    "desert_lantern": {
+      "file": "ashen_desert/desert_lantern.png",
+      "w": 24,
+      "h": 32,
+      "pivot": [
+        12,
+        31
+      ],
+      "colliderRadiusPx": 4,
+      "shadow": [
+        12,
+        5
+      ],
+      "light": {
+        "offsetY": -22,
+        "radiusPx": 64,
+        "color": [
+          255,
+          185,
+          88
+        ],
+        "alpha": 0.46
+      }
+    }
+  },
+  "microProps": [
+    "sandstone_small",
+    "clay_pot"
+  ],
+  "stamps": [
+    {
+      "name": "buried_temple",
+      "terrain": "land",
+      "items": [
+        {
+          "prop": "desert_pillar_tall",
+          "dx": -1.7,
+          "dy": -0.3
+        },
+        {
+          "prop": "desert_pillar_short",
+          "dx": 1.6,
+          "dy": -0.2
+        },
+        {
+          "prop": "desert_lantern",
+          "dx": 0.0,
+          "dy": 0.3
+        },
+        {
+          "prop": "clay_pot",
+          "dx": 1.0,
+          "dy": 0.7
+        }
+      ]
+    },
+    {
+      "name": "sun_bleached_crag",
+      "terrain": "land",
+      "items": [
+        {
+          "prop": "sandstone_crag",
+          "dx": 0.0,
+          "dy": 0.0
+        },
+        {
+          "prop": "dead_tree_wide",
+          "dx": -2.0,
+          "dy": -0.3
+        },
+        {
+          "prop": "dry_bush",
+          "dx": 1.4,
+          "dy": 0.8
+        }
+      ]
+    },
+    {
+      "name": "caravan_waypost",
+      "terrain": "land",
+      "items": [
+        {
+          "prop": "desert_lantern",
+          "dx": 0.0,
+          "dy": 0.0
+        },
+        {
+          "prop": "signpost",
+          "dx": 1.3,
+          "dy": 0.3
+        },
+        {
+          "prop": "dead_tree_small",
+          "dx": -1.5,
+          "dy": -0.4
+        }
+      ]
+    },
+    {
+      "name": "oasis_grove",
+      "terrain": "tier2_edge",
+      "items": [
+        {
+          "prop": "oasis_tree",
+          "dx": 0.0,
+          "dy": 0.0
+        },
+        {
+          "prop": "clay_pot",
+          "dx": 1.4,
+          "dy": 0.8
+        }
+      ]
+    }
+  ],
+  "tilePixels": 16,
+  "pixelsPerUnit": 32,
+  "tilesPerChunkSide": 64,
+  "canonicalColumns": 8,
+  "maskLut": [
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    4,
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    4,
+    5,
+    6,
+    5,
+    6,
+    7,
+    8,
+    7,
+    9,
+    5,
+    6,
+    5,
+    6,
+    10,
+    11,
+    10,
+    12,
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    4,
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    4,
+    5,
+    6,
+    5,
+    6,
+    7,
+    8,
+    7,
+    9,
+    5,
+    6,
+    5,
+    6,
+    10,
+    11,
+    10,
+    12,
+    13,
+    14,
+    13,
+    14,
+    15,
+    16,
+    15,
+    17,
+    13,
+    14,
+    13,
+    14,
+    15,
+    16,
+    15,
+    17,
+    18,
+    19,
+    18,
+    19,
+    20,
+    21,
+    20,
+    22,
+    18,
+    19,
+    18,
+    19,
+    23,
+    24,
+    23,
+    25,
+    13,
+    14,
+    13,
+    14,
+    15,
+    16,
+    15,
+    17,
+    13,
+    14,
+    13,
+    14,
+    15,
+    16,
+    15,
+    17,
+    26,
+    27,
+    26,
+    27,
+    28,
+    29,
+    28,
+    30,
+    26,
+    27,
+    26,
+    27,
+    31,
+    32,
+    31,
+    33,
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    4,
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    4,
+    5,
+    6,
+    5,
+    6,
+    7,
+    8,
+    7,
+    9,
+    5,
+    6,
+    5,
+    6,
+    10,
+    11,
+    10,
+    12,
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    4,
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    4,
+    5,
+    6,
+    5,
+    6,
+    7,
+    8,
+    7,
+    9,
+    5,
+    6,
+    5,
+    6,
+    10,
+    11,
+    10,
+    12,
+    13,
+    34,
+    13,
+    34,
+    15,
+    35,
+    15,
+    36,
+    13,
+    34,
+    13,
+    34,
+    15,
+    35,
+    15,
+    36,
+    18,
+    37,
+    18,
+    37,
+    20,
+    38,
+    20,
+    39,
+    18,
+    37,
+    18,
+    37,
+    23,
+    40,
+    23,
+    41,
+    13,
+    34,
+    13,
+    34,
+    15,
+    35,
+    15,
+    36,
+    13,
+    34,
+    13,
+    34,
+    15,
+    35,
+    15,
+    36,
+    26,
+    42,
+    26,
+    42,
+    28,
+    43,
+    28,
+    44,
+    26,
+    42,
+    26,
+    42,
+    31,
+    45,
+    31,
+    46
+  ]
+}

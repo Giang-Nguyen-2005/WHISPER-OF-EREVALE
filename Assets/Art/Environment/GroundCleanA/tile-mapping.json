@@ -1,0 +1,2443 @@
+{
+  "version": 1,
+  "variant": "A — Clean",
+  "tileSize": 32,
+  "atlas": {
+    "file": "clean-a-atlas.png",
+    "width": 288,
+    "height": 256,
+    "columns": 9,
+    "rows": 8,
+    "pixelOrigin": "top-left"
+  },
+  "cornerBits": {
+    "NW": 1,
+    "NE": 2,
+    "SE": 4,
+    "SW": 8
+  },
+  "unsupported": [
+    "Grass-over-dirt and grass-over-dark-grass masks 5 and 10 (diagonally opposite Grass corners).",
+    "Direct dark-grass to dirt transitions.",
+    "Cells with Grass, Dark Grass and Dirt at the same junction.",
+    "Byte-identical edge matching across every artist-drawn transition variant."
+  ],
+  "source": {
+    "originalSheetSha256": "325b068faddaa881f344fabf4ef5f9789396807f17a31145d2056ff3a8606950",
+    "cleanStripSha256": "008bb0874aee0d60b5b7be3855200f926629f1d4941e28482fcf342e0cb4a4a7",
+    "flowerStripSha256": "4c7a5a56609522f250b2e613640ea8838cfe5014589c99ce61695085f62a6d5e",
+    "sampleMapSha256": "a5dafa879ddce6be4af8878222426e64c06f07e5d04f3d4e5488e2021db6680b"
+  },
+  "tiles": [
+    {
+      "id": "grass-fill-0",
+      "rect": {
+        "x": 1440,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "role": "fill",
+      "material": "grass",
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 1440,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 0,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 0,
+        "y": 224,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-fill-1",
+      "rect": {
+        "x": 1472,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "role": "variant",
+      "material": "grass",
+      "source": {
+        "file": "local/forgotten-memories-grass/clean.png",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 32,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 32,
+        "y": 224,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-fill-2",
+      "rect": {
+        "x": 1504,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "role": "variant",
+      "material": "grass",
+      "source": {
+        "file": "local/forgotten-memories-grass/clean.png",
+        "rect": {
+          "x": 32,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 64,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 64,
+        "y": 224,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-fill-3",
+      "rect": {
+        "x": 1472,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "role": "variant",
+      "material": "grass",
+      "source": {
+        "file": "local/forgotten-memories-grass/clean.png",
+        "rect": {
+          "x": 64,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 96,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 96,
+        "y": 224,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "dark-grass-fill-0",
+      "rect": {
+        "x": 1568,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "role": "fill",
+      "material": "dark-grass",
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 1568,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 128,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 128,
+        "y": 224,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "dark-grass-fill-1",
+      "rect": {
+        "x": 1600,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "role": "variant",
+      "material": "dark-grass",
+      "source": {
+        "file": "local/forgotten-memories-grass/clean.png",
+        "rect": {
+          "x": 96,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 160,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 160,
+        "y": 224,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "dark-grass-fill-2",
+      "rect": {
+        "x": 1632,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "role": "variant",
+      "material": "dark-grass",
+      "source": {
+        "file": "local/forgotten-memories-grass/clean.png",
+        "rect": {
+          "x": 128,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 192,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 192,
+        "y": 224,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "dark-grass-fill-3",
+      "rect": {
+        "x": 1600,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "role": "variant",
+      "material": "dark-grass",
+      "source": {
+        "file": "local/forgotten-memories-grass/clean.png",
+        "rect": {
+          "x": 160,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 224,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 224,
+        "y": 224,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "dirt-fill-0",
+      "rect": {
+        "x": 1312,
+        "y": 320,
+        "width": 32,
+        "height": 32
+      },
+      "role": "fill",
+      "material": "dirt",
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 1312,
+          "y": 320,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 256,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 256,
+        "y": 224,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "dirt-fill-1",
+      "rect": {
+        "x": 1376,
+        "y": 448,
+        "width": 32,
+        "height": 32
+      },
+      "role": "variant",
+      "material": "dirt",
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 1376,
+          "y": 448,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 0,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 0,
+        "y": 192,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "dirt-fill-2",
+      "rect": {
+        "x": 1344,
+        "y": 544,
+        "width": 32,
+        "height": 32
+      },
+      "role": "variant",
+      "material": "dirt",
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 1344,
+          "y": 544,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 32,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 32,
+        "y": 192,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "dirt-fill-3",
+      "rect": {
+        "x": 1376,
+        "y": 512,
+        "width": 32,
+        "height": 32
+      },
+      "role": "variant",
+      "material": "dirt",
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 1376,
+          "y": 512,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 64,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 64,
+        "y": 192,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-01-0",
+      "rect": {
+        "x": 128,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "role": "outer-corner",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 1,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 128,
+          "y": 96,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 96,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 96,
+        "y": 192,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-01-1",
+      "rect": {
+        "x": 288,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      },
+      "role": "outer-corner",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 1,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 288,
+          "y": 128,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 128,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 128,
+        "y": 192,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-02-0",
+      "rect": {
+        "x": 0,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "role": "outer-corner",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 2,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 0,
+          "y": 96,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 160,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 160,
+        "y": 192,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-02-1",
+      "rect": {
+        "x": 160,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      },
+      "role": "outer-corner",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 2,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 160,
+          "y": 128,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 192,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 192,
+        "y": 192,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-03-0",
+      "rect": {
+        "x": 64,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      },
+      "role": "edge",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 3,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 64,
+          "y": 128,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 224,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 224,
+        "y": 192,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-03-1",
+      "rect": {
+        "x": 224,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      },
+      "role": "edge",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 3,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 224,
+          "y": 128,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 256,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 256,
+        "y": 192,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-03-2",
+      "rect": {
+        "x": 256,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      },
+      "role": "edge",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 3,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 256,
+          "y": 128,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 0,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 0,
+        "y": 160,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-04-0",
+      "rect": {
+        "x": 32,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "role": "outer-corner",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 4,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 32,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 32,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 32,
+        "y": 160,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-04-1",
+      "rect": {
+        "x": 160,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "role": "outer-corner",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 4,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 160,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 64,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 64,
+        "y": 160,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-06-0",
+      "rect": {
+        "x": 0,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      },
+      "role": "edge",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 6,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 0,
+          "y": 64,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 96,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 96,
+        "y": 160,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-06-1",
+      "rect": {
+        "x": 160,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      },
+      "role": "edge",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 6,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 160,
+          "y": 64,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 128,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 128,
+        "y": 160,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-06-2",
+      "rect": {
+        "x": 160,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "role": "edge",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 6,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 160,
+          "y": 96,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 160,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 160,
+        "y": 160,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-07-0",
+      "rect": {
+        "x": 32,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "role": "inner-corner",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 7,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 32,
+          "y": 96,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 192,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 192,
+        "y": 160,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-07-1",
+      "rect": {
+        "x": 256,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      },
+      "role": "inner-corner",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 7,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 256,
+          "y": 32,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 224,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 224,
+        "y": 160,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-08-0",
+      "rect": {
+        "x": 96,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "role": "outer-corner",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 8,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 96,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 256,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 256,
+        "y": 160,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-08-1",
+      "rect": {
+        "x": 288,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "role": "outer-corner",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 8,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 288,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 0,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 0,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-09-0",
+      "rect": {
+        "x": 128,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      },
+      "role": "edge",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 9,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 128,
+          "y": 64,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 32,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 32,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-09-1",
+      "rect": {
+        "x": 288,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      },
+      "role": "edge",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 9,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 288,
+          "y": 64,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 64,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 64,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-09-2",
+      "rect": {
+        "x": 288,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "role": "edge",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 9,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 288,
+          "y": 96,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 96,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 96,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-11-0",
+      "rect": {
+        "x": 96,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "role": "inner-corner",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 11,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 96,
+          "y": 96,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 128,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 128,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-11-1",
+      "rect": {
+        "x": 192,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      },
+      "role": "inner-corner",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 11,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 192,
+          "y": 32,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 160,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 160,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-12-0",
+      "rect": {
+        "x": 64,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "role": "edge",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 12,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 64,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 192,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 192,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-12-1",
+      "rect": {
+        "x": 224,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "role": "edge",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 12,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 224,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 224,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 224,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-12-2",
+      "rect": {
+        "x": 256,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "role": "edge",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 12,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 256,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 256,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 256,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-13-0",
+      "rect": {
+        "x": 96,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      },
+      "role": "inner-corner",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 13,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 96,
+          "y": 32,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 0,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 0,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-13-1",
+      "rect": {
+        "x": 192,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "role": "inner-corner",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 13,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 192,
+          "y": 96,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 32,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 32,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-14-0",
+      "rect": {
+        "x": 32,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      },
+      "role": "inner-corner",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 14,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 32,
+          "y": 32,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 64,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 64,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dirt-14-1",
+      "rect": {
+        "x": 256,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "role": "inner-corner",
+      "material": "grass",
+      "over": "dirt",
+      "grassMask": 14,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 256,
+          "y": 96,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 96,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 96,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-01-0",
+      "rect": {
+        "x": 768,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "role": "outer-corner",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 1,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 768,
+          "y": 96,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 128,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 128,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-01-1",
+      "rect": {
+        "x": 928,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      },
+      "role": "outer-corner",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 1,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 928,
+          "y": 128,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 160,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 160,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-02-0",
+      "rect": {
+        "x": 640,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "role": "outer-corner",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 2,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 640,
+          "y": 96,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 192,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 192,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-02-1",
+      "rect": {
+        "x": 800,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      },
+      "role": "outer-corner",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 2,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 800,
+          "y": 128,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 224,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 224,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-03-0",
+      "rect": {
+        "x": 704,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      },
+      "role": "edge",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 3,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 704,
+          "y": 128,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 256,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 256,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-03-1",
+      "rect": {
+        "x": 864,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      },
+      "role": "edge",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 3,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 864,
+          "y": 128,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 0,
+        "y": 160,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 0,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-03-2",
+      "rect": {
+        "x": 896,
+        "y": 128,
+        "width": 32,
+        "height": 32
+      },
+      "role": "edge",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 3,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 896,
+          "y": 128,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 32,
+        "y": 160,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 32,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-04-0",
+      "rect": {
+        "x": 672,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "role": "outer-corner",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 4,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 672,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 64,
+        "y": 160,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 64,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-04-1",
+      "rect": {
+        "x": 800,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "role": "outer-corner",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 4,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 800,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 96,
+        "y": 160,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 96,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-06-0",
+      "rect": {
+        "x": 640,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      },
+      "role": "edge",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 6,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 640,
+          "y": 64,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 128,
+        "y": 160,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 128,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-06-1",
+      "rect": {
+        "x": 800,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      },
+      "role": "edge",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 6,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 800,
+          "y": 64,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 160,
+        "y": 160,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 160,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-06-2",
+      "rect": {
+        "x": 800,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "role": "edge",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 6,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 800,
+          "y": 96,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 192,
+        "y": 160,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 192,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-07-0",
+      "rect": {
+        "x": 672,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "role": "inner-corner",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 7,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 672,
+          "y": 96,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 224,
+        "y": 160,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 224,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-07-1",
+      "rect": {
+        "x": 896,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      },
+      "role": "inner-corner",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 7,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 896,
+          "y": 32,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 256,
+        "y": 160,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 256,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-08-0",
+      "rect": {
+        "x": 736,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "role": "outer-corner",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 8,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 736,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 0,
+        "y": 192,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 0,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-08-1",
+      "rect": {
+        "x": 928,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "role": "outer-corner",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 8,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 928,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 32,
+        "y": 192,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 32,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-09-0",
+      "rect": {
+        "x": 768,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      },
+      "role": "edge",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 9,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 768,
+          "y": 64,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 64,
+        "y": 192,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 64,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-09-1",
+      "rect": {
+        "x": 928,
+        "y": 64,
+        "width": 32,
+        "height": 32
+      },
+      "role": "edge",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 9,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 928,
+          "y": 64,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 96,
+        "y": 192,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 96,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-09-2",
+      "rect": {
+        "x": 928,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "role": "edge",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 9,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 928,
+          "y": 96,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 128,
+        "y": 192,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 128,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-11-0",
+      "rect": {
+        "x": 736,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "role": "inner-corner",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 11,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 736,
+          "y": 96,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 160,
+        "y": 192,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 160,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-11-1",
+      "rect": {
+        "x": 832,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      },
+      "role": "inner-corner",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 11,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 832,
+          "y": 32,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 192,
+        "y": 192,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 192,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-12-0",
+      "rect": {
+        "x": 704,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "role": "edge",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 12,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 704,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 224,
+        "y": 192,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 224,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-12-1",
+      "rect": {
+        "x": 864,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "role": "edge",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 12,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 864,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 256,
+        "y": 192,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 256,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-12-2",
+      "rect": {
+        "x": 896,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      },
+      "role": "edge",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 12,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 896,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 0,
+        "y": 224,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 0,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-13-0",
+      "rect": {
+        "x": 736,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      },
+      "role": "inner-corner",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 13,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 736,
+          "y": 32,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 32,
+        "y": 224,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 32,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-13-1",
+      "rect": {
+        "x": 832,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "role": "inner-corner",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 13,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 832,
+          "y": 96,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 64,
+        "y": 224,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 64,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-14-0",
+      "rect": {
+        "x": 672,
+        "y": 32,
+        "width": 32,
+        "height": 32
+      },
+      "role": "inner-corner",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 14,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 672,
+          "y": 32,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 96,
+        "y": 224,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 96,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-over-dark-grass-14-1",
+      "rect": {
+        "x": 896,
+        "y": 96,
+        "width": 32,
+        "height": 32
+      },
+      "role": "inner-corner",
+      "material": "grass",
+      "over": "dark-grass",
+      "grassMask": 14,
+      "source": {
+        "file": "references/ground/ForgottenMemories/TileSet.png",
+        "rect": {
+          "x": 896,
+          "y": 96,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 128,
+        "y": 224,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 128,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-flower-0",
+      "baseId": "grass-fill-0",
+      "material": "grass",
+      "role": "flower",
+      "source": {
+        "file": "local/forgotten-memories-grass/flowers.png",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 160,
+        "y": 224,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 160,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-flower-1",
+      "baseId": "grass-fill-1",
+      "material": "grass",
+      "role": "flower",
+      "source": {
+        "file": "local/forgotten-memories-grass/flowers.png",
+        "rect": {
+          "x": 32,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 192,
+        "y": 224,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 192,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-flower-2",
+      "baseId": "grass-fill-2",
+      "material": "grass",
+      "role": "flower",
+      "source": {
+        "file": "local/forgotten-memories-grass/flowers.png",
+        "rect": {
+          "x": 64,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 224,
+        "y": 224,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 224,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "id": "grass-flower-3",
+      "baseId": "grass-fill-3",
+      "material": "grass",
+      "role": "flower",
+      "source": {
+        "file": "local/forgotten-memories-grass/flowers.png",
+        "rect": {
+          "x": 96,
+          "y": 0,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "atlasRect": {
+        "x": 256,
+        "y": 224,
+        "width": 32,
+        "height": 32
+      },
+      "unityRect": {
+        "x": 256,
+        "y": 0,
+        "width": 32,
+        "height": 32
+      }
+    }
+  ],
+  "sample": {
+    "file": "sample-map.json",
+    "preview": "sample-preview.png",
+    "seed": "meadow-crossing",
+    "width": 40,
+    "height": 30
+  },
+  "validation": {
+    "sampleCells": 1200,
+    "sampleDistinctIds": 63,
+    "compatibleCornerEdges": 2330,
+    "authoredUnequalEdges": 506,
+    "authoredUnequalEdgePixels": 1639
+  }
+}

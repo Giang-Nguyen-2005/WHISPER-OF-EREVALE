@@ -1,0 +1,1292 @@
+{
+ "pack": "Pixel Winter Tileset Lite",
+ "tile": 16,
+ "autotile": "47-tile blob per terrain pair, plus fill variants",
+ "terrains": [
+  {
+   "name": "snow_on_grass",
+   "terrains": [
+    "Snow",
+    "Grass"
+   ],
+   "sheet": "tilesets/snow_on_grass.png",
+   "columns": 8,
+   "tiles": [
+    {
+     "index": 0,
+     "mask": 0,
+     "terrain": "A"
+    },
+    {
+     "index": 1,
+     "mask": 1,
+     "terrain": "A"
+    },
+    {
+     "index": 2,
+     "mask": 4,
+     "terrain": "A"
+    },
+    {
+     "index": 3,
+     "mask": 5,
+     "terrain": "A"
+    },
+    {
+     "index": 4,
+     "mask": 7,
+     "terrain": "A"
+    },
+    {
+     "index": 5,
+     "mask": 16,
+     "terrain": "A"
+    },
+    {
+     "index": 6,
+     "mask": 17,
+     "terrain": "A"
+    },
+    {
+     "index": 7,
+     "mask": 20,
+     "terrain": "A"
+    },
+    {
+     "index": 8,
+     "mask": 21,
+     "terrain": "A"
+    },
+    {
+     "index": 9,
+     "mask": 23,
+     "terrain": "A"
+    },
+    {
+     "index": 10,
+     "mask": 28,
+     "terrain": "A"
+    },
+    {
+     "index": 11,
+     "mask": 29,
+     "terrain": "A"
+    },
+    {
+     "index": 12,
+     "mask": 31,
+     "terrain": "A"
+    },
+    {
+     "index": 13,
+     "mask": 64,
+     "terrain": "A"
+    },
+    {
+     "index": 14,
+     "mask": 65,
+     "terrain": "A"
+    },
+    {
+     "index": 15,
+     "mask": 68,
+     "terrain": "A"
+    },
+    {
+     "index": 16,
+     "mask": 69,
+     "terrain": "A"
+    },
+    {
+     "index": 17,
+     "mask": 71,
+     "terrain": "A"
+    },
+    {
+     "index": 18,
+     "mask": 80,
+     "terrain": "A"
+    },
+    {
+     "index": 19,
+     "mask": 81,
+     "terrain": "A"
+    },
+    {
+     "index": 20,
+     "mask": 84,
+     "terrain": "A"
+    },
+    {
+     "index": 21,
+     "mask": 85,
+     "terrain": "A"
+    },
+    {
+     "index": 22,
+     "mask": 87,
+     "terrain": "A"
+    },
+    {
+     "index": 23,
+     "mask": 92,
+     "terrain": "A"
+    },
+    {
+     "index": 24,
+     "mask": 93,
+     "terrain": "A"
+    },
+    {
+     "index": 25,
+     "mask": 95,
+     "terrain": "A"
+    },
+    {
+     "index": 26,
+     "mask": 112,
+     "terrain": "A"
+    },
+    {
+     "index": 27,
+     "mask": 113,
+     "terrain": "A"
+    },
+    {
+     "index": 28,
+     "mask": 116,
+     "terrain": "A"
+    },
+    {
+     "index": 29,
+     "mask": 117,
+     "terrain": "A"
+    },
+    {
+     "index": 30,
+     "mask": 119,
+     "terrain": "A"
+    },
+    {
+     "index": 31,
+     "mask": 124,
+     "terrain": "A"
+    },
+    {
+     "index": 32,
+     "mask": 125,
+     "terrain": "A"
+    },
+    {
+     "index": 33,
+     "mask": 127,
+     "terrain": "A"
+    },
+    {
+     "index": 34,
+     "mask": 193,
+     "terrain": "A"
+    },
+    {
+     "index": 35,
+     "mask": 197,
+     "terrain": "A"
+    },
+    {
+     "index": 36,
+     "mask": 199,
+     "terrain": "A"
+    },
+    {
+     "index": 37,
+     "mask": 209,
+     "terrain": "A"
+    },
+    {
+     "index": 38,
+     "mask": 213,
+     "terrain": "A"
+    },
+    {
+     "index": 39,
+     "mask": 215,
+     "terrain": "A"
+    },
+    {
+     "index": 40,
+     "mask": 221,
+     "terrain": "A"
+    },
+    {
+     "index": 41,
+     "mask": 223,
+     "terrain": "A"
+    },
+    {
+     "index": 42,
+     "mask": 241,
+     "terrain": "A"
+    },
+    {
+     "index": 43,
+     "mask": 245,
+     "terrain": "A"
+    },
+    {
+     "index": 44,
+     "mask": 247,
+     "terrain": "A"
+    },
+    {
+     "index": 45,
+     "mask": 253,
+     "terrain": "A"
+    },
+    {
+     "index": 46,
+     "mask": 255,
+     "terrain": "A"
+    },
+    {
+     "index": 47,
+     "mask": 255,
+     "terrain": "A"
+    },
+    {
+     "index": 48,
+     "mask": 255,
+     "terrain": "A"
+    },
+    {
+     "index": 49,
+     "mask": 255,
+     "terrain": "A"
+    },
+    {
+     "index": 50,
+     "mask": -1,
+     "terrain": "B"
+    },
+    {
+     "index": 51,
+     "mask": -1,
+     "terrain": "B"
+    },
+    {
+     "index": 52,
+     "mask": -1,
+     "terrain": "B"
+    },
+    {
+     "index": 53,
+     "mask": -1,
+     "terrain": "B"
+    }
+   ],
+   "mask_bits": "N=1 NE=2 E=4 SE=8 S=16 SW=32 W=64 NW=128 (neighbours of the same terrain as the centre)",
+   "godot": "godot/snow_on_grass.tres",
+   "tiled": "tiled/snow_on_grass.tsx"
+  },
+  {
+   "name": "skating_rink_on_snow",
+   "terrains": [
+    "Skating rink",
+    "Snow"
+   ],
+   "sheet": "tilesets/skating_rink_on_snow.png",
+   "columns": 8,
+   "tiles": [
+    {
+     "index": 0,
+     "mask": 0,
+     "terrain": "A"
+    },
+    {
+     "index": 1,
+     "mask": 1,
+     "terrain": "A"
+    },
+    {
+     "index": 2,
+     "mask": 4,
+     "terrain": "A"
+    },
+    {
+     "index": 3,
+     "mask": 5,
+     "terrain": "A"
+    },
+    {
+     "index": 4,
+     "mask": 7,
+     "terrain": "A"
+    },
+    {
+     "index": 5,
+     "mask": 16,
+     "terrain": "A"
+    },
+    {
+     "index": 6,
+     "mask": 17,
+     "terrain": "A"
+    },
+    {
+     "index": 7,
+     "mask": 20,
+     "terrain": "A"
+    },
+    {
+     "index": 8,
+     "mask": 21,
+     "terrain": "A"
+    },
+    {
+     "index": 9,
+     "mask": 23,
+     "terrain": "A"
+    },
+    {
+     "index": 10,
+     "mask": 28,
+     "terrain": "A"
+    },
+    {
+     "index": 11,
+     "mask": 29,
+     "terrain": "A"
+    },
+    {
+     "index": 12,
+     "mask": 31,
+     "terrain": "A"
+    },
+    {
+     "index": 13,
+     "mask": 64,
+     "terrain": "A"
+    },
+    {
+     "index": 14,
+     "mask": 65,
+     "terrain": "A"
+    },
+    {
+     "index": 15,
+     "mask": 68,
+     "terrain": "A"
+    },
+    {
+     "index": 16,
+     "mask": 69,
+     "terrain": "A"
+    },
+    {
+     "index": 17,
+     "mask": 71,
+     "terrain": "A"
+    },
+    {
+     "index": 18,
+     "mask": 80,
+     "terrain": "A"
+    },
+    {
+     "index": 19,
+     "mask": 81,
+     "terrain": "A"
+    },
+    {
+     "index": 20,
+     "mask": 84,
+     "terrain": "A"
+    },
+    {
+     "index": 21,
+     "mask": 85,
+     "terrain": "A"
+    },
+    {
+     "index": 22,
+     "mask": 87,
+     "terrain": "A"
+    },
+    {
+     "index": 23,
+     "mask": 92,
+     "terrain": "A"
+    },
+    {
+     "index": 24,
+     "mask": 93,
+     "terrain": "A"
+    },
+    {
+     "index": 25,
+     "mask": 95,
+     "terrain": "A"
+    },
+    {
+     "index": 26,
+     "mask": 112,
+     "terrain": "A"
+    },
+    {
+     "index": 27,
+     "mask": 113,
+     "terrain": "A"
+    },
+    {
+     "index": 28,
+     "mask": 116,
+     "terrain": "A"
+    },
+    {
+     "index": 29,
+     "mask": 117,
+     "terrain": "A"
+    },
+    {
+     "index": 30,
+     "mask": 119,
+     "terrain": "A"
+    },
+    {
+     "index": 31,
+     "mask": 124,
+     "terrain": "A"
+    },
+    {
+     "index": 32,
+     "mask": 125,
+     "terrain": "A"
+    },
+    {
+     "index": 33,
+     "mask": 127,
+     "terrain": "A"
+    },
+    {
+     "index": 34,
+     "mask": 193,
+     "terrain": "A"
+    },
+    {
+     "index": 35,
+     "mask": 197,
+     "terrain": "A"
+    },
+    {
+     "index": 36,
+     "mask": 199,
+     "terrain": "A"
+    },
+    {
+     "index": 37,
+     "mask": 209,
+     "terrain": "A"
+    },
+    {
+     "index": 38,
+     "mask": 213,
+     "terrain": "A"
+    },
+    {
+     "index": 39,
+     "mask": 215,
+     "terrain": "A"
+    },
+    {
+     "index": 40,
+     "mask": 221,
+     "terrain": "A"
+    },
+    {
+     "index": 41,
+     "mask": 223,
+     "terrain": "A"
+    },
+    {
+     "index": 42,
+     "mask": 241,
+     "terrain": "A"
+    },
+    {
+     "index": 43,
+     "mask": 245,
+     "terrain": "A"
+    },
+    {
+     "index": 44,
+     "mask": 247,
+     "terrain": "A"
+    },
+    {
+     "index": 45,
+     "mask": 253,
+     "terrain": "A"
+    },
+    {
+     "index": 46,
+     "mask": 255,
+     "terrain": "A"
+    },
+    {
+     "index": 47,
+     "mask": 255,
+     "terrain": "A"
+    },
+    {
+     "index": 48,
+     "mask": 255,
+     "terrain": "A"
+    },
+    {
+     "index": 49,
+     "mask": 255,
+     "terrain": "A"
+    },
+    {
+     "index": 50,
+     "mask": -1,
+     "terrain": "B"
+    },
+    {
+     "index": 51,
+     "mask": -1,
+     "terrain": "B"
+    },
+    {
+     "index": 52,
+     "mask": -1,
+     "terrain": "B"
+    },
+    {
+     "index": 53,
+     "mask": -1,
+     "terrain": "B"
+    }
+   ],
+   "mask_bits": "N=1 NE=2 E=4 SE=8 S=16 SW=32 W=64 NW=128 (neighbours of the same terrain as the centre)",
+   "godot": "godot/skating_rink_on_snow.tres",
+   "tiled": "tiled/skating_rink_on_snow.tsx",
+   "new_in": "2.0"
+  }
+ ],
+ "props": [
+  {
+   "name": "pine_small",
+   "file": "props/pine_small.png",
+   "w": 16,
+   "h": 24,
+   "pivot": [
+    8,
+    23
+   ]
+  },
+  {
+   "name": "pine",
+   "file": "props/pine.png",
+   "w": 20,
+   "h": 32,
+   "pivot": [
+    10,
+    31
+   ]
+  },
+  {
+   "name": "bush_snow",
+   "file": "props/bush_snow.png",
+   "w": 16,
+   "h": 16,
+   "pivot": [
+    8,
+    15
+   ]
+  },
+  {
+   "name": "rock_snow",
+   "file": "props/rock_snow.png",
+   "w": 16,
+   "h": 16,
+   "pivot": [
+    8,
+    15
+   ]
+  },
+  {
+   "name": "snowman",
+   "file": "props/snowman.png",
+   "w": 16,
+   "h": 24,
+   "pivot": [
+    8,
+    23
+   ]
+  },
+  {
+   "name": "fence_h",
+   "file": "props/fence_h.png",
+   "w": 16,
+   "h": 16,
+   "pivot": [
+    8,
+    15
+   ]
+  },
+  {
+   "name": "fence_post",
+   "file": "props/fence_post.png",
+   "w": 16,
+   "h": 16,
+   "pivot": [
+    8,
+    15
+   ]
+  },
+  {
+   "name": "gift_red",
+   "file": "props/gift_red.png",
+   "w": 16,
+   "h": 16,
+   "pivot": [
+    8,
+    15
+   ]
+  },
+  {
+   "name": "firewood_stack",
+   "file": "props/firewood_stack.png",
+   "w": 24,
+   "h": 16,
+   "pivot": [
+    12,
+    15
+   ],
+   "category": "wood",
+   "new_in": "2.0"
+  },
+  {
+   "name": "sled_red",
+   "file": "props/sled_red.png",
+   "w": 28,
+   "h": 16,
+   "pivot": [
+    14,
+    15
+   ],
+   "category": "fun",
+   "new_in": "2.0"
+  },
+  {
+   "name": "snowman_top_hat",
+   "file": "props/snowman_top_hat.png",
+   "w": 20,
+   "h": 28,
+   "pivot": [
+    10,
+    27
+   ],
+   "category": "snowmen",
+   "new_in": "2.0"
+  },
+  {
+   "name": "lantern_double",
+   "file": "props/lantern_double.png",
+   "w": 24,
+   "h": 32,
+   "pivot": [
+    12,
+    31
+   ],
+   "category": "lights",
+   "new_in": "2.0"
+  },
+  {
+   "name": "bench_snowy",
+   "file": "props/bench_snowy.png",
+   "w": 24,
+   "h": 16,
+   "pivot": [
+    12,
+    15
+   ],
+   "category": "village",
+   "new_in": "2.0"
+  },
+  {
+   "name": "hot_chocolate_stand",
+   "file": "props/hot_chocolate_stand.png",
+   "w": 40,
+   "h": 40,
+   "pivot": [
+    20,
+    39
+   ],
+   "category": "village",
+   "new_in": "2.0"
+  },
+  {
+   "name": "ice_fishing_hole_rod",
+   "file": "props/ice_fishing_hole_rod.png",
+   "w": 16,
+   "h": 16,
+   "pivot": [
+    8,
+    15
+   ],
+   "category": "ice",
+   "new_in": "2.0"
+  },
+  {
+   "name": "snowbank_large",
+   "file": "props/snowbank_large.png",
+   "w": 32,
+   "h": 16,
+   "pivot": [
+    16,
+    15
+   ],
+   "category": "snow",
+   "new_in": "2.0"
+  },
+  {
+   "name": "spruce_frosted",
+   "file": "props/spruce_frosted.png",
+   "w": 24,
+   "h": 40,
+   "pivot": [
+    12,
+    39
+   ],
+   "category": "nature",
+   "new_in": "2.0"
+  },
+  {
+   "name": "xmas_tree_small",
+   "file": "props/christmas/xmas_tree_small.png",
+   "w": 16,
+   "h": 24,
+   "pivot": [
+    8,
+    23
+   ],
+   "category": "christmas_trees",
+   "new_in": "3.0"
+  },
+  {
+   "name": "gift_red_gold",
+   "file": "props/christmas/gift_red_gold.png",
+   "w": 12,
+   "h": 14,
+   "pivot": [
+    6,
+    13
+   ],
+   "category": "christmas_gifts",
+   "new_in": "3.0"
+  },
+  {
+   "name": "candy_cane",
+   "file": "props/christmas/candy_cane.png",
+   "w": 8,
+   "h": 16,
+   "pivot": [
+    4,
+    15
+   ],
+   "category": "christmas_candy",
+   "new_in": "3.0"
+  },
+  {
+   "name": "door_wreath",
+   "file": "props/christmas/door_wreath.png",
+   "w": 12,
+   "h": 12,
+   "pivot": [
+    6,
+    11
+   ],
+   "category": "christmas_wreaths",
+   "new_in": "3.0"
+  },
+  {
+   "name": "snowman_santa_hat",
+   "file": "props/christmas/snowman_santa_hat.png",
+   "w": 20,
+   "h": 28,
+   "pivot": [
+    10,
+    27
+   ],
+   "category": "christmas_statues",
+   "new_in": "3.0"
+  },
+  {
+   "name": "golden_bell",
+   "file": "props/christmas/golden_bell.png",
+   "w": 8,
+   "h": 12,
+   "pivot": [
+    4,
+    11
+   ],
+   "category": "christmas_bells",
+   "new_in": "3.0"
+  }
+ ],
+ "animations": [
+  {
+   "name": "snow_overlay",
+   "frames": 16,
+   "w": 320,
+   "h": 180,
+   "fps": 12,
+   "folder": "overlays/snow/",
+   "tileable": true
+  }
+ ],
+ "version": "3.0",
+ "buildings": [
+  {
+   "name": "cabin_small",
+   "description": "small log cabin",
+   "w": 40,
+   "h": 40,
+   "pivot": [
+    20,
+    39
+   ],
+   "day": "buildings/cabin_small.png",
+   "night": "buildings/cabin_small_night.png",
+   "chimneys": [],
+   "chimney_note": "x, y of each chimney top in pixels from the top-left of the sprite; place effects/chimney_smoke with its bottom centre there"
+  }
+ ],
+ "characters": [
+  {
+   "name": "villager_red_coat",
+   "frame_w": 16,
+   "frame_h": 32,
+   "sheet": "characters/villager_red_coat_sheet.png",
+   "sheet_rows": [
+    "idle_down",
+    "idle_up",
+    "idle_left",
+    "idle_right",
+    "walk_down",
+    "walk_up",
+    "walk_left",
+    "walk_right",
+    "skate_down",
+    "skate_up",
+    "skate_left",
+    "skate_right"
+   ],
+   "godot": "godot/characters/villager_red_coat.tres",
+   "animations": [
+    {
+     "name": "idle_down",
+     "frames": 4,
+     "fps": 4,
+     "loop": true,
+     "folder": "characters/villager_red_coat/idle_down/",
+     "strip": "characters/villager_red_coat/idle_down_strip.png"
+    },
+    {
+     "name": "idle_up",
+     "frames": 4,
+     "fps": 4,
+     "loop": true,
+     "folder": "characters/villager_red_coat/idle_up/",
+     "strip": "characters/villager_red_coat/idle_up_strip.png"
+    },
+    {
+     "name": "idle_left",
+     "frames": 4,
+     "fps": 4,
+     "loop": true,
+     "folder": "characters/villager_red_coat/idle_left/",
+     "strip": "characters/villager_red_coat/idle_left_strip.png"
+    },
+    {
+     "name": "idle_right",
+     "frames": 4,
+     "fps": 4,
+     "loop": true,
+     "folder": "characters/villager_red_coat/idle_right/",
+     "strip": "characters/villager_red_coat/idle_right_strip.png"
+    },
+    {
+     "name": "walk_down",
+     "frames": 6,
+     "fps": 8,
+     "loop": true,
+     "folder": "characters/villager_red_coat/walk_down/",
+     "strip": "characters/villager_red_coat/walk_down_strip.png"
+    },
+    {
+     "name": "walk_up",
+     "frames": 6,
+     "fps": 8,
+     "loop": true,
+     "folder": "characters/villager_red_coat/walk_up/",
+     "strip": "characters/villager_red_coat/walk_up_strip.png"
+    },
+    {
+     "name": "walk_left",
+     "frames": 6,
+     "fps": 8,
+     "loop": true,
+     "folder": "characters/villager_red_coat/walk_left/",
+     "strip": "characters/villager_red_coat/walk_left_strip.png"
+    },
+    {
+     "name": "walk_right",
+     "frames": 6,
+     "fps": 8,
+     "loop": true,
+     "folder": "characters/villager_red_coat/walk_right/",
+     "strip": "characters/villager_red_coat/walk_right_strip.png"
+    },
+    {
+     "name": "skate_down",
+     "frames": 6,
+     "fps": 8,
+     "loop": true,
+     "folder": "characters/villager_red_coat/skate_down/",
+     "strip": "characters/villager_red_coat/skate_down_strip.png"
+    },
+    {
+     "name": "skate_up",
+     "frames": 6,
+     "fps": 8,
+     "loop": true,
+     "folder": "characters/villager_red_coat/skate_up/",
+     "strip": "characters/villager_red_coat/skate_up_strip.png"
+    },
+    {
+     "name": "skate_left",
+     "frames": 6,
+     "fps": 8,
+     "loop": true,
+     "folder": "characters/villager_red_coat/skate_left/",
+     "strip": "characters/villager_red_coat/skate_left_strip.png"
+    },
+    {
+     "name": "skate_right",
+     "frames": 6,
+     "fps": 8,
+     "loop": true,
+     "folder": "characters/villager_red_coat/skate_right/",
+     "strip": "characters/villager_red_coat/skate_right_strip.png"
+    }
+   ],
+   "description": "villager in a red coat and a bobble beanie",
+   "kid": false,
+   "pivot": [
+    8,
+    30
+   ],
+   "directions": "down, up, left, right (fish: left, right)"
+  },
+  {
+   "name": "elf_tinker_green",
+   "frame_w": 16,
+   "frame_h": 32,
+   "sheet": "characters/elf_tinker_green_sheet.png",
+   "sheet_rows": [
+    "idle_down",
+    "idle_up",
+    "idle_left",
+    "idle_right",
+    "walk_down",
+    "walk_up",
+    "walk_left",
+    "walk_right"
+   ],
+   "godot": "godot/characters/elf_tinker_green.tres",
+   "animations": [
+    {
+     "name": "idle_down",
+     "frames": 4,
+     "fps": 4,
+     "loop": true,
+     "folder": "characters/elf_tinker_green/idle_down/",
+     "strip": "characters/elf_tinker_green/idle_down_strip.png"
+    },
+    {
+     "name": "idle_up",
+     "frames": 4,
+     "fps": 4,
+     "loop": true,
+     "folder": "characters/elf_tinker_green/idle_up/",
+     "strip": "characters/elf_tinker_green/idle_up_strip.png"
+    },
+    {
+     "name": "idle_left",
+     "frames": 4,
+     "fps": 4,
+     "loop": true,
+     "folder": "characters/elf_tinker_green/idle_left/",
+     "strip": "characters/elf_tinker_green/idle_left_strip.png"
+    },
+    {
+     "name": "idle_right",
+     "frames": 4,
+     "fps": 4,
+     "loop": true,
+     "folder": "characters/elf_tinker_green/idle_right/",
+     "strip": "characters/elf_tinker_green/idle_right_strip.png"
+    },
+    {
+     "name": "walk_down",
+     "frames": 6,
+     "fps": 8,
+     "loop": true,
+     "folder": "characters/elf_tinker_green/walk_down/",
+     "strip": "characters/elf_tinker_green/walk_down_strip.png"
+    },
+    {
+     "name": "walk_up",
+     "frames": 6,
+     "fps": 8,
+     "loop": true,
+     "folder": "characters/elf_tinker_green/walk_up/",
+     "strip": "characters/elf_tinker_green/walk_up_strip.png"
+    },
+    {
+     "name": "walk_left",
+     "frames": 6,
+     "fps": 8,
+     "loop": true,
+     "folder": "characters/elf_tinker_green/walk_left/",
+     "strip": "characters/elf_tinker_green/walk_left_strip.png"
+    },
+    {
+     "name": "walk_right",
+     "frames": 6,
+     "fps": 8,
+     "loop": true,
+     "folder": "characters/elf_tinker_green/walk_right/",
+     "strip": "characters/elf_tinker_green/walk_right_strip.png"
+    }
+   ],
+   "new_in": "3.0",
+   "description": "workshop elf with a leather apron, green outfit",
+   "kid": true,
+   "pivot": [
+    8,
+    30
+   ],
+   "directions": "down, up, left, right",
+   "role": "elf"
+  }
+ ],
+ "animals": [
+  {
+   "name": "white_rabbit",
+   "frame_w": 16,
+   "frame_h": 16,
+   "sheet": "animals/white_rabbit_sheet.png",
+   "sheet_rows": [
+    "idle_left",
+    "idle_right",
+    "hop_left",
+    "hop_right"
+   ],
+   "godot": "godot/animals/white_rabbit.tres",
+   "animations": [
+    {
+     "name": "idle_left",
+     "frames": 4,
+     "fps": 4,
+     "loop": true,
+     "folder": "animals/white_rabbit/idle_left/",
+     "strip": "animals/white_rabbit/idle_left_strip.png"
+    },
+    {
+     "name": "idle_right",
+     "frames": 4,
+     "fps": 4,
+     "loop": true,
+     "folder": "animals/white_rabbit/idle_right/",
+     "strip": "animals/white_rabbit/idle_right_strip.png"
+    },
+    {
+     "name": "hop_left",
+     "frames": 6,
+     "fps": 10,
+     "loop": true,
+     "folder": "animals/white_rabbit/hop_left/",
+     "strip": "animals/white_rabbit/hop_left_strip.png"
+    },
+    {
+     "name": "hop_right",
+     "frames": 6,
+     "fps": 10,
+     "loop": true,
+     "folder": "animals/white_rabbit/hop_right/",
+     "strip": "animals/white_rabbit/hop_right_strip.png"
+    }
+   ],
+   "description": "white snow rabbit",
+   "pivot": [
+    8,
+    14
+   ]
+  }
+ ],
+ "effects": [
+  {
+   "name": "chimney_smoke",
+   "frame_w": 12,
+   "frame_h": 24,
+   "sheet": "effects/chimney_smoke_sheet.png",
+   "sheet_rows": [
+    "default"
+   ],
+   "godot": "godot/effects/chimney_smoke.tres",
+   "animations": [
+    {
+     "name": "default",
+     "frames": 8,
+     "fps": 8,
+     "loop": true,
+     "folder": "effects/chimney_smoke/default/",
+     "strip": "effects/chimney_smoke/default_strip.png"
+    }
+   ],
+   "note": "rises from a chimney, bottom centre on the chimney top"
+  },
+  {
+   "name": "ice_sparkle",
+   "frame_w": 9,
+   "frame_h": 9,
+   "sheet": "effects/ice_sparkle_sheet.png",
+   "sheet_rows": [
+    "default"
+   ],
+   "godot": "godot/effects/ice_sparkle.tres",
+   "animations": [
+    {
+     "name": "default",
+     "frames": 6,
+     "fps": 10,
+     "loop": true,
+     "folder": "effects/ice_sparkle/default/",
+     "strip": "effects/ice_sparkle/default_strip.png"
+    }
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "name": "snow_light",
+   "frames": 32,
+   "w": 320,
+   "h": 180,
+   "fps": 12,
+   "folder": "overlays/snow_light/",
+   "tileable": "both axes",
+   "loop": true,
+   "description": "light falling snow, 32 frames"
+  }
+ ],
+ "new_in_v2": {
+  "terrains": [
+   "skating_rink_on_snow"
+  ],
+  "buildings": [
+   "cabin_small"
+  ],
+  "props": [
+   "firewood_stack",
+   "sled_red",
+   "snowman_top_hat",
+   "lantern_double",
+   "bench_snowy",
+   "hot_chocolate_stand",
+   "ice_fishing_hole_rod",
+   "snowbank_large",
+   "spruce_frosted"
+  ],
+  "animals": [
+   "white_rabbit"
+  ],
+  "effects": [
+   "chimney_smoke",
+   "ice_sparkle"
+  ],
+  "overlays": [
+   "snow_light"
+  ],
+  "characters": [
+   "villager_red_coat"
+  ]
+ },
+ "christmas_buildings": [
+  {
+   "name": "cabin_small",
+   "description": "small log cabin, decorated for Christmas: wreaths, garlands and lights",
+   "w": 40,
+   "h": 40,
+   "pivot": [
+    20,
+    39
+   ],
+   "day": "buildings/christmas/cabin_small.png",
+   "night": "buildings/christmas/cabin_small_night.png",
+   "night_animated": {
+    "frames": 4,
+    "fps": 6,
+    "folder": "buildings/christmas/cabin_small_night_anim/",
+    "strip": "buildings/christmas/cabin_small_night_anim_strip.png"
+   },
+   "lights": "red_green",
+   "new_in": "3.0",
+   "godot": "godot/buildings/christmas/cabin_small.tres",
+   "godot_note": "SpriteFrames with a day and a night animation; the night one blinks the lights",
+   "based_on": "cabin_small",
+   "chimneys": [],
+   "chimney_note": "x, y of each chimney top in pixels from the top-left of the sprite; place effects/chimney_smoke with its bottom centre there"
+  }
+ ],
+ "light_strings": {
+  "name": "light_strings",
+  "colors": [
+   "multicolor"
+  ],
+  "pieces": [
+   "h_sag"
+  ],
+  "frames": 4,
+  "fps": 6,
+  "tile": [
+   16,
+   16
+  ],
+  "single_frames": "lights/<color>/<piece>/frame_NN.png",
+  "new_in": "3.0",
+  "note": "the full pack has 11 pieces in 4 colors with animated Godot TileSets"
+ },
+ "new_in_v3": {
+  "christmas_buildings": [
+   "cabin_small"
+  ],
+  "props": [
+   "xmas_tree_small",
+   "gift_red_gold",
+   "candy_cane",
+   "door_wreath",
+   "snowman_santa_hat",
+   "golden_bell"
+  ],
+  "characters": [
+   "elf_tinker_green"
+  ],
+  "light_strings": [
+   "multicolor h_sag"
+  ]
+ }
+}

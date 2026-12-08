@@ -1,0 +1,252 @@
+{
+  "name": "ResonanceBurst",
+  "frameSize": {
+    "w": 96,
+    "h": 96
+  },
+  "sheetSize": {
+    "w": 768,
+    "h": 96
+  },
+  "coordinateOrigin": "top-left",
+  "fps": 24,
+  "frameCount": 8,
+  "loop": false,
+  "ppu": 32,
+  "pivot": {
+    "x": 48,
+    "y": 48
+  },
+  "pivotUnits": "pixels-from-top-left",
+  "padding": 0,
+  "border": 0,
+  "impactFrame": 2,
+  "palette": [
+    "#233B54",
+    "#315979",
+    "#347F9B",
+    "#55C8CF",
+    "#A5EEE8",
+    "#F1FFF3"
+  ],
+  "alphaLevels": [
+    0,
+    64,
+    128,
+    192,
+    255
+  ],
+  "frames": [
+    {
+      "filename": "ResonanceBurst_00",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 96
+      },
+      "duration": 41.666666666666664
+    },
+    {
+      "filename": "ResonanceBurst_01",
+      "frame": {
+        "x": 96,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 96
+      },
+      "duration": 41.666666666666664
+    },
+    {
+      "filename": "ResonanceBurst_02",
+      "frame": {
+        "x": 192,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 96
+      },
+      "duration": 41.666666666666664
+    },
+    {
+      "filename": "ResonanceBurst_03",
+      "frame": {
+        "x": 288,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 96
+      },
+      "duration": 41.666666666666664
+    },
+    {
+      "filename": "ResonanceBurst_04",
+      "frame": {
+        "x": 384,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 96
+      },
+      "duration": 41.666666666666664
+    },
+    {
+      "filename": "ResonanceBurst_05",
+      "frame": {
+        "x": 480,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 96
+      },
+      "duration": 41.666666666666664
+    },
+    {
+      "filename": "ResonanceBurst_06",
+      "frame": {
+        "x": 576,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 96
+      },
+      "duration": 41.666666666666664
+    },
+    {
+      "filename": "ResonanceBurst_07",
+      "frame": {
+        "x": 672,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 96
+      },
+      "duration": 41.666666666666664
+    }
+  ],
+  "meta": {
+    "app": "PixelFX / VongAm native raster exporter",
+    "image": "ResonanceBurst.png",
+    "size": {
+      "w": 768,
+      "h": 96
+    },
+    "format": "RGBA8888",
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "ResonanceBurst",
+        "from": 0,
+        "to": 7,
+        "direction": "forward"
+      }
+    ],
+    "pixelfx": {
+      "id": "vong-am/ResonanceBurst",
+      "name": "ResonanceBurst",
+      "fps": 24,
+      "loop": false,
+      "frames": 8,
+      "frameSize": [
+        96,
+        96
+      ],
+      "pivot": [
+        48,
+        48
+      ],
+      "columns": 8,
+      "ppu": 32
+    }
+  }
+}

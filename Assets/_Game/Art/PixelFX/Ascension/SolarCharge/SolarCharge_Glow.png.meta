@@ -1,0 +1,794 @@
+fileFormatVersion: 2
+guid: 176caa82ee92c954daed05d3f7f4f1a2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6499221479945126564
+    second: SolarCharge_Glow_0
+  - first:
+      213: 7572771989070237679
+    second: SolarCharge_Glow_1
+  - first:
+      213: 3653670449262367981
+    second: SolarCharge_Glow_2
+  - first:
+      213: -7376138371609239996
+    second: SolarCharge_Glow_3
+  - first:
+      213: 892293483131460083
+    second: SolarCharge_Glow_4
+  - first:
+      213: -790370748683581984
+    second: SolarCharge_Glow_5
+  - first:
+      213: -4787710474814245450
+    second: SolarCharge_Glow_6
+  - first:
+      213: -8147248266758466448
+    second: SolarCharge_Glow_7
+  - first:
+      213: 3318228699406785760
+    second: SolarCharge_Glow_8
+  - first:
+      213: 1834120033977119614
+    second: SolarCharge_Glow_9
+  - first:
+      213: -229753190463858581
+    second: SolarCharge_Glow_10
+  - first:
+      213: -7992120512086218414
+    second: SolarCharge_Glow_11
+  - first:
+      213: 25467476714593508
+    second: SolarCharge_Glow_12
+  - first:
+      213: 6785516400730194662
+    second: SolarCharge_Glow_13
+  - first:
+      213: 5805545805978202836
+    second: SolarCharge_Glow_14
+  - first:
+      213: 965194295878192745
+    second: SolarCharge_Glow_15
+  - first:
+      213: 3670500455103944993
+    second: SolarCharge_Glow_16
+  - first:
+      213: -6706358803722428862
+    second: SolarCharge_Glow_17
+  - first:
+      213: 4728651081353110644
+    second: SolarCharge_Glow_18
+  - first:
+      213: 8285391983037526546
+    second: SolarCharge_Glow_19
+  - first:
+      213: -2469657449361109624
+    second: SolarCharge_Glow_20
+  - first:
+      213: 5043011667950313839
+    second: SolarCharge_Glow_21
+  - first:
+      213: 267069913670844137
+    second: SolarCharge_Glow_22
+  - first:
+      213: -7158522571227503659
+    second: SolarCharge_Glow_23
+  - first:
+      213: 4722735430318360913
+    second: SolarCharge_Glow_24
+  - first:
+      213: -6254390706902288379
+    second: SolarCharge_Glow_25
+  - first:
+      213: 9145004966394898334
+    second: SolarCharge_Glow_26
+  - first:
+      213: 1013906627158479761
+    second: SolarCharge_Glow_27
+  - first:
+      213: -6251398321582291780
+    second: SolarCharge_Glow_28
+  - first:
+      213: 6099888191435137473
+    second: SolarCharge_Glow_29
+  - first:
+      213: -4866195516388595854
+    second: SolarCharge_Glow_30
+  - first:
+      213: 4814611978720250116
+    second: SolarCharge_Glow_31
+  - first:
+      213: -7437657431351068672
+    second: SolarCharge_Glow_32
+  - first:
+      213: 1829412252444351490
+    second: SolarCharge_Glow_33
+  - first:
+      213: -8644274763737086268
+    second: SolarCharge_Glow_34
+  - first:
+      213: 2343166892807470208
+    second: SolarCharge_Glow_35
+  - first:
+      213: -3122400743863447760
+    second: SolarCharge_Glow_36
+  - first:
+      213: -6286046243098756073
+    second: SolarCharge_Glow_37
+  - first:
+      213: -4940823548843859218
+    second: SolarCharge_Glow_38
+  - first:
+      213: -6016747527715814332
+    second: SolarCharge_Glow_39
+  - first:
+      213: 8330292727407409861
+    second: SolarCharge_Glow_40
+  - first:
+      213: -6087270407499965675
+    second: SolarCharge_Glow_41
+  - first:
+      213: -102334547482140917
+    second: SolarCharge_Glow_42
+  - first:
+      213: -4943507228729190918
+    second: SolarCharge_Glow_43
+  - first:
+      213: 2560650095493213804
+    second: SolarCharge_Glow_44
+  - first:
+      213: 3447773647328226495
+    second: SolarCharge_Glow_45
+  - first:
+      213: 5466629751472263626
+    second: SolarCharge_Glow_46
+  - first:
+      213: -7905488959581098929
+    second: SolarCharge_Glow_47
+  - first:
+      213: 5332089930370772424
+    second: SolarCharge_Glow_48
+  - first:
+      213: -4340796098449714820
+    second: SolarCharge_Glow_49
+  - first:
+      213: 7448944042746489885
+    second: SolarCharge_Glow_50
+  - first:
+      213: 3172985845276840253
+    second: SolarCharge_Glow_51
+  - first:
+      213: 1948014332730269673
+    second: SolarCharge_Glow_52
+  - first:
+      213: -82017371068917039
+    second: SolarCharge_Glow_53
+  - first:
+      213: -419339342219881076
+    second: SolarCharge_Glow_54
+  - first:
+      213: 795700885903310003
+    second: SolarCharge_Glow_55
+  - first:
+      213: -8709351034183759879
+    second: SolarCharge_Glow_56
+  - first:
+      213: 7113398606989040356
+    second: SolarCharge_Glow_57
+  - first:
+      213: 3614719186360772618
+    second: SolarCharge_Glow_58
+  - first:
+      213: -7688345987642218480
+    second: SolarCharge_Glow_59
+  - first:
+      213: 6843442070393833546
+    second: SolarCharge_Glow_60
+  - first:
+      213: 7531465288610452945
+    second: SolarCharge_Glow_61
+  - first:
+      213: 5646417970290615415
+    second: SolarCharge_Glow_62
+  - first:
+      213: -4017291737226791985
+    second: SolarCharge_Glow_63
+  - first:
+      213: 5476831425118454445
+    second: SolarCharge_Glow_64
+  - first:
+      213: 7617162601416531014
+    second: SolarCharge_Glow_65
+  - first:
+      213: -1203678350608515976
+    second: SolarCharge_Glow_66
+  - first:
+      213: -8708906614335843032
+    second: SolarCharge_Glow_67
+  - first:
+      213: -4154410441917299415
+    second: SolarCharge_Glow_68
+  - first:
+      213: -3395302535595450098
+    second: SolarCharge_Glow_69
+  - first:
+      213: -6262478409193482193
+    second: SolarCharge_Glow_70
+  - first:
+      213: 55691579955832738
+    second: SolarCharge_Glow_71
+  - first:
+      213: -8647373490986851400
+    second: SolarCharge_Glow_72
+  - first:
+      213: 1343103159023703873
+    second: SolarCharge_Glow_73
+  - first:
+      213: 1000224228458964903
+    second: SolarCharge_Glow_74
+  - first:
+      213: -7637960692613264684
+    second: SolarCharge_Glow_75
+  - first:
+      213: -8865836335772360442
+    second: SolarCharge_Glow_76
+  - first:
+      213: 230985259194918543
+    second: SolarCharge_Glow_77
+  - first:
+      213: -7467556937577011198
+    second: SolarCharge_Glow_78
+  - first:
+      213: -4124399888649527353
+    second: SolarCharge_Glow_79
+  - first:
+      213: -5274924774297538065
+    second: SolarCharge_Glow_80
+  - first:
+      213: -6955411889661148758
+    second: SolarCharge_Glow_81
+  - first:
+      213: 2516775406598615812
+    second: SolarCharge_Glow_82
+  - first:
+      213: -1199979886697664600
+    second: SolarCharge_Glow_83
+  - first:
+      213: -2164406469514162940
+    second: SolarCharge_Glow_84
+  - first:
+      213: 4313196276322886530
+    second: SolarCharge_Glow_85
+  - first:
+      213: 4882409276413154574
+    second: SolarCharge_Glow_86
+  - first:
+      213: -1579185598388444819
+    second: SolarCharge_Glow_87
+  - first:
+      213: 7976566005625284310
+    second: SolarCharge_Glow_88
+  - first:
+      213: -1602220683273189086
+    second: SolarCharge_Glow_89
+  - first:
+      213: -6943522508278676698
+    second: SolarCharge_Glow_90
+  - first:
+      213: -8152910349704923455
+    second: SolarCharge_Glow_91
+  - first:
+      213: -463155740946015339
+    second: SolarCharge_Glow_92
+  - first:
+      213: 9045379530544127109
+    second: SolarCharge_Glow_93
+  - first:
+      213: 6386803758674313430
+    second: SolarCharge_Glow_94
+  - first:
+      213: 8788343415688890619
+    second: SolarCharge_Glow_95
+  - first:
+      213: -3039474064623250337
+    second: SolarCharge_Glow_96
+  - first:
+      213: -5897130895035163087
+    second: SolarCharge_Glow_97
+  - first:
+      213: 3227507596233811417
+    second: SolarCharge_Glow_98
+  - first:
+      213: -9097048390327930145
+    second: SolarCharge_Glow_99
+  - first:
+      213: 674993487670583645
+    second: SolarCharge_Glow_100
+  - first:
+      213: -2443503920497860205
+    second: SolarCharge_Glow_101
+  - first:
+      213: 8550921129302620595
+    second: SolarCharge_Glow_102
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SolarCharge_Glow_10
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b689368c0b0cfccf0800000000000000
+      internalID: -229753190463858581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Glow_11
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259ecf20db8461190800000000000000
+      internalID: -7992120512086218414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Glow_12
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec16eef88a7a5000800000000000000
+      internalID: 25467476714593508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Glow_13
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e24c1b173ffa2e50800000000000000
+      internalID: 6785516400730194662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Glow_14
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d2f694c621719050800000000000000
+      internalID: 5805545805978202836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Glow_15
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e8d09291f056d00800000000000000
+      internalID: 965194295878192745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Glow_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ea62555fe107924888e840e45dc50fd
+      internalID: -1204631521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Glow_01
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bc29e868f8045d40bb8f1ae6a2bdd5f
+      internalID: 629351773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Glow_02
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28794f6c6e9e286469af320170bbde58
+      internalID: 1860600341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Glow_03
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32d96d5dacf00e1479e10c78f1050f24
+      internalID: -2073910215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Glow_04
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fffb34aed3e2684fa97518d8acf5bb9
+      internalID: 181335303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Glow_05
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04c9877f4c68c5c458889e0c34c63777
+      internalID: 443690174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Glow_06
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3ed2be6f9a725146bcf72d583d1a373
+      internalID: 960340879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Glow_07
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dbb4a646d1a89748ae52fa4a85d6329
+      internalID: -538511989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Glow_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da2a2823dea903f4c9c3270a57a9db41
+      internalID: -203633059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Glow_09
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6920c0e29443c1d41b84f542d663a6f7
+      internalID: 946147199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 507fcf0ca326bcd499dfce5401ae4695
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SolarCharge_Glow_00: -1204631521
+      SolarCharge_Glow_01: 629351773
+      SolarCharge_Glow_02: 1860600341
+      SolarCharge_Glow_03: -2073910215
+      SolarCharge_Glow_04: 181335303
+      SolarCharge_Glow_05: 443690174
+      SolarCharge_Glow_06: 960340879
+      SolarCharge_Glow_07: -538511989
+      SolarCharge_Glow_08: -203633059
+      SolarCharge_Glow_09: 946147199
+      SolarCharge_Glow_10: -229753190463858581
+      SolarCharge_Glow_11: -7992120512086218414
+      SolarCharge_Glow_12: 25467476714593508
+      SolarCharge_Glow_13: 6785516400730194662
+      SolarCharge_Glow_14: 5805545805978202836
+      SolarCharge_Glow_15: 965194295878192745
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

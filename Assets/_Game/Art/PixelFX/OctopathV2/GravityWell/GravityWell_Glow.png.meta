@@ -1,0 +1,885 @@
+fileFormatVersion: 2
+guid: 9547cb0641b556244a5ee6978d4fd4c9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2454857656707799804
+    second: GravityWell_Glow_0
+  - first:
+      213: 1032596176641069829
+    second: GravityWell_Glow_1
+  - first:
+      213: 6264403541417852291
+    second: GravityWell_Glow_2
+  - first:
+      213: -923931271633419603
+    second: GravityWell_Glow_3
+  - first:
+      213: 6524957604504220101
+    second: GravityWell_Glow_4
+  - first:
+      213: -8085234945571063485
+    second: GravityWell_Glow_5
+  - first:
+      213: -6118644685984536515
+    second: GravityWell_Glow_6
+  - first:
+      213: -6843925035446359565
+    second: GravityWell_Glow_7
+  - first:
+      213: 499878195234104873
+    second: GravityWell_Glow_8
+  - first:
+      213: 1381403744657749030
+    second: GravityWell_Glow_9
+  - first:
+      213: 6875935557783029079
+    second: GravityWell_Glow_10
+  - first:
+      213: 1217684749146539069
+    second: GravityWell_Glow_11
+  - first:
+      213: -3445343411316136486
+    second: GravityWell_Glow_12
+  - first:
+      213: -5383230369721135311
+    second: GravityWell_Glow_13
+  - first:
+      213: 185377025851074643
+    second: GravityWell_Glow_14
+  - first:
+      213: -6532690702054439997
+    second: GravityWell_Glow_15
+  - first:
+      213: 9032666099272781869
+    second: GravityWell_Glow_16
+  - first:
+      213: -3876273316251037560
+    second: GravityWell_Glow_17
+  - first:
+      213: 235365314978313327
+    second: GravityWell_Glow_18
+  - first:
+      213: 1370754521593144939
+    second: GravityWell_Glow_19
+  - first:
+      213: 3426324907910199051
+    second: GravityWell_Glow_20
+  - first:
+      213: 8925216332954128391
+    second: GravityWell_Glow_21
+  - first:
+      213: 2664058115169259005
+    second: GravityWell_Glow_22
+  - first:
+      213: 8754165433384479318
+    second: GravityWell_Glow_23
+  - first:
+      213: -4924811389781087561
+    second: GravityWell_Glow_24
+  - first:
+      213: -7894632526769537524
+    second: GravityWell_Glow_25
+  - first:
+      213: -8103145949424984573
+    second: GravityWell_Glow_26
+  - first:
+      213: 2941598950191513004
+    second: GravityWell_Glow_27
+  - first:
+      213: 6629113007175724613
+    second: GravityWell_Glow_28
+  - first:
+      213: -7945300171501981291
+    second: GravityWell_Glow_29
+  - first:
+      213: 5046737314127981884
+    second: GravityWell_Glow_30
+  - first:
+      213: 3040037458305800671
+    second: GravityWell_Glow_31
+  - first:
+      213: 1066951509718629778
+    second: GravityWell_Glow_32
+  - first:
+      213: -3874669916509271827
+    second: GravityWell_Glow_33
+  - first:
+      213: 4459471402270407183
+    second: GravityWell_Glow_34
+  - first:
+      213: -5657250502464277829
+    second: GravityWell_Glow_35
+  - first:
+      213: -5218234210286253427
+    second: GravityWell_Glow_36
+  - first:
+      213: -8694646682299365177
+    second: GravityWell_Glow_37
+  - first:
+      213: -4544278209883972791
+    second: GravityWell_Glow_38
+  - first:
+      213: -8674325267677117390
+    second: GravityWell_Glow_39
+  - first:
+      213: 4270375882030919835
+    second: GravityWell_Glow_40
+  - first:
+      213: 3497977005708449034
+    second: GravityWell_Glow_41
+  - first:
+      213: -3072521812475828354
+    second: GravityWell_Glow_42
+  - first:
+      213: 4376911888163708352
+    second: GravityWell_Glow_43
+  - first:
+      213: -938563451873012010
+    second: GravityWell_Glow_44
+  - first:
+      213: -7511345137309082708
+    second: GravityWell_Glow_45
+  - first:
+      213: -1156169469825451858
+    second: GravityWell_Glow_46
+  - first:
+      213: 8147886343280698624
+    second: GravityWell_Glow_47
+  - first:
+      213: -7479387699595787113
+    second: GravityWell_Glow_48
+  - first:
+      213: -927511292422337553
+    second: GravityWell_Glow_49
+  - first:
+      213: -4408581833234661115
+    second: GravityWell_Glow_50
+  - first:
+      213: -8788833284344005303
+    second: GravityWell_Glow_51
+  - first:
+      213: 5611092571712708602
+    second: GravityWell_Glow_52
+  - first:
+      213: -721077422129227718
+    second: GravityWell_Glow_53
+  - first:
+      213: -943515497674993748
+    second: GravityWell_Glow_54
+  - first:
+      213: -8851937060193015400
+    second: GravityWell_Glow_55
+  - first:
+      213: 4508183328497081619
+    second: GravityWell_Glow_56
+  - first:
+      213: -379667191385150472
+    second: GravityWell_Glow_57
+  - first:
+      213: 8884706544435839672
+    second: GravityWell_Glow_58
+  - first:
+      213: -915545323160097992
+    second: GravityWell_Glow_59
+  - first:
+      213: -8202952650754597270
+    second: GravityWell_Glow_60
+  - first:
+      213: -285932575500255147
+    second: GravityWell_Glow_61
+  - first:
+      213: 4498000712245189636
+    second: GravityWell_Glow_62
+  - first:
+      213: 2674300813409865295
+    second: GravityWell_Glow_63
+  - first:
+      213: 5982765457645640118
+    second: GravityWell_Glow_64
+  - first:
+      213: 6777174540354800307
+    second: GravityWell_Glow_65
+  - first:
+      213: 2027792608126720029
+    second: GravityWell_Glow_66
+  - first:
+      213: 6133669772218953066
+    second: GravityWell_Glow_67
+  - first:
+      213: -808886632367460534
+    second: GravityWell_Glow_68
+  - first:
+      213: 6081483648581362651
+    second: GravityWell_Glow_69
+  - first:
+      213: -4284175037569362651
+    second: GravityWell_Glow_70
+  - first:
+      213: -5982802937120434838
+    second: GravityWell_Glow_71
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GravityWell_Glow_10
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7558224a5fa3c6f50800000000000000
+      internalID: 6875935557783029079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityWell_Glow_11
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d344a49e3d516e010800000000000000
+      internalID: 1217684749146539069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityWell_Glow_12
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5e44feb6eaf20d0800000000000000
+      internalID: -3445343411316136486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityWell_Glow_13
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f4da4108cea45b0800000000000000
+      internalID: -5383230369721135311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityWell_Glow_14
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3582f5f3c67929200800000000000000
+      internalID: 185377025851074643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityWell_Glow_15
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c34c8c0b683755a0800000000000000
+      internalID: -6532690702054439997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityWell_Glow_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d201eddc5f97a5d70800000000000000
+      internalID: 9032666099272781869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityWell_Glow_17
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880188cc4f5b43ac0800000000000000
+      internalID: -3876273316251037560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityWell_Glow_18
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f64fab7c18f244300800000000000000
+      internalID: 235365314978313327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityWell_Glow_19
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66e1dd89f5e50310800000000000000
+      internalID: 1370754521593144939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityWell_Glow_20
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b077f0da950cc8f20800000000000000
+      internalID: 3426324907910199051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityWell_Glow_21
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 700de3d87fcbcdb70800000000000000
+      internalID: 8925216332954128391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityWell_Glow_22
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd09afadb2a8f420800000000000000
+      internalID: 2664058115169259005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityWell_Glow_23
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65aa2e1841b0d7970800000000000000
+      internalID: 8754165433384479318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityWell_Glow_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d75157c10fd61341a3b227f0e379373
+      internalID: 304578644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityWell_Glow_01
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 000dea9c094758d449bf64f2b720c2e9
+      internalID: 476124559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityWell_Glow_02
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e28802081a78b0c4fa93339fae902e65
+      internalID: -389534274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityWell_Glow_03
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9b88fba19a614b45a9a0a992e9cc32b
+      internalID: 1613210321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityWell_Glow_04
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b7d4722f93e2db47a53734117ab8c73
+      internalID: 693813629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityWell_Glow_05
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72a44669719b5854a8a461280138706c
+      internalID: -92477842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityWell_Glow_06
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc7271ec742759c4abed19c07d65f7c6
+      internalID: 1611176609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityWell_Glow_07
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 738bad6da9251744ca1c43af773f4948
+      internalID: 7529226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityWell_Glow_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a91d3f76b7e90444f8e4c1e9889b5dd1
+      internalID: -525907366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityWell_Glow_09
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 571b147e206dfa04180bf7cc28a27f97
+      internalID: -492313764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: df45f574cb300014bb11b31e511f1f3a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GravityWell_Glow_00: 304578644
+      GravityWell_Glow_01: 476124559
+      GravityWell_Glow_02: -389534274
+      GravityWell_Glow_03: 1613210321
+      GravityWell_Glow_04: 693813629
+      GravityWell_Glow_05: -92477842
+      GravityWell_Glow_06: 1611176609
+      GravityWell_Glow_07: 7529226
+      GravityWell_Glow_08: -525907366
+      GravityWell_Glow_09: -492313764
+      GravityWell_Glow_10: 6875935557783029079
+      GravityWell_Glow_11: 1217684749146539069
+      GravityWell_Glow_12: -3445343411316136486
+      GravityWell_Glow_13: -5383230369721135311
+      GravityWell_Glow_14: 185377025851074643
+      GravityWell_Glow_15: -6532690702054439997
+      GravityWell_Glow_16: 9032666099272781869
+      GravityWell_Glow_17: -3876273316251037560
+      GravityWell_Glow_18: 235365314978313327
+      GravityWell_Glow_19: 1370754521593144939
+      GravityWell_Glow_20: 3426324907910199051
+      GravityWell_Glow_21: 8925216332954128391
+      GravityWell_Glow_22: 2664058115169259005
+      GravityWell_Glow_23: 8754165433384479318
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

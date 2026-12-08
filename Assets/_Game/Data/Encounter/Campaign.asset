@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 901eef907b1aa30478fbab171c7f1907, type: 3}
+  m_Name: Campaign
+  m_EditorClassIdentifier: Assembly-CSharp::CampaignCatalog
+  stages:
+  - id: mire_fen
+    title: MIRE FEN
+    sceneName: Stage_MireFen
+    bossTag: Boss_MireWarden
+    description: 'Learn the hunt.
+
+      Break the Mire Warden.'
+    portrait: {fileID: -715085331, guid: cbd7bb7b3e1f8024096011778c2cf72d, type: 3}
+    biome: {fileID: 0}
+    groundTint: {r: 1, g: 1, b: 1, a: 1}
+    ambience: {r: 0.12, g: 0.17, b: 0.12, a: 1}
+  - id: venom_hollow
+    title: VENOM HOLLOW
+    sceneName: Stage_VenomHollow
+    bossTag: Boss_BlightMatriarch
+    description: 'Avoid venom pools.
+
+      Control the brood.'
+    portrait: {fileID: 1644193321, guid: 2e8507c7d3d42664694862677be699b9, type: 3}
+    biome: {fileID: 11400000, guid: fc6164e4e9423ef40b68638853d80b3e, type: 2}
+    groundTint: {r: 0.78, g: 1, b: 0.8, a: 1}
+    ambience: {r: 0.08, g: 0.16, b: 0.11, a: 1}
+  - id: frozen_bastion
+    title: FROZEN BASTION
+    sceneName: Stage_FrozenBastion
+    bossTag: Boss_RimeBastion
+    description: 'Read returning blades.
+
+      Escape the ice ring.'
+    portrait: {fileID: 33451243, guid: 2e2cf9de7d29b7d49b2cb9c6a4e7d48f, type: 3}
+    biome: {fileID: 11400000, guid: d5f97fc5ea8ca7c44b90f90c60b77e5e, type: 2}
+    groundTint: {r: 0.75, g: 0.87, b: 1, a: 1}
+    ambience: {r: 0.12, g: 0.17, b: 0.24, a: 1}
+  - id: eclipse_sanctum
+    title: ECLIPSE SANCTUM
+    sceneName: Stage_EclipseSanctum
+    bossTag: Boss_EclipseArchon
+    description: 'Dodge the constellation.
+
+      Survive totality.'
+    portrait: {fileID: -793312894, guid: e86f5f861f4697b4da6ee45b5cf3747f, type: 3}
+    biome: {fileID: 11400000, guid: 2b88d9170c3b22f49bbd4cb4d1b7f908, type: 2}
+    groundTint: {r: 0.8, g: 0.7, b: 0.96, a: 1}
+    ambience: {r: 0.12, g: 0.08, b: 0.19, a: 1}
+  theme: {fileID: 11400000, guid: db4b8968c4d78ef4ca5e6ec9a242f96a, type: 2}
+  shopIcons:
+  - {fileID: -4787381566174137110, guid: 9c4f74ac37c558447857d4c0c4039be2, type: 3}
+  - {fileID: 8710723752907654049, guid: 43860dff689ea644aaee7f3d0321bd3f, type: 3}
+  - {fileID: -7144568967892866918, guid: ea90ad9fa0a6dc447baba473a97a9c8d, type: 3}
+  - {fileID: 21300000, guid: 089d170315d9971498efecd7785bbbb9, type: 3}
+  - {fileID: 21300000, guid: fa84777489a12e343b5c49e35af73d62, type: 3}
+  - {fileID: 2243924377261594817, guid: 26711cfba5e2cde40989f521470b64c5, type: 3}
+  campTent: {fileID: 1061321119, guid: a39cebedd937880458718064a041ab70, type: 3}
+  campShop: {fileID: 1916642391, guid: 251c1559ed4d7d7439e085e4c17cc399, type: 3}
+  campGate: {fileID: 1513895812, guid: 10d67befbb233b54491315289390544a, type: 3}
+  campFire: {fileID: -117984291, guid: e385fdbded0b6294fb68e9d11c482d7a, type: 3}
+  heroSprite: {fileID: 4723107735738678597, guid: 5d4a104739ed9be438e6d143f6f1b59c, type: 3}
+  heroController: {fileID: 22100000, guid: 4ac933e7c1a301449bdbb9472a3d5501, type: 2}
+  purchaseSound: {fileID: 8300000, guid: 2916742646cf412d94cc2c9c41a5db68, type: 3}

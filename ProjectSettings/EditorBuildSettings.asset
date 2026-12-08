@@ -6,8 +6,20 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/_Game/Scenes/SampleScene.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
+    path: Assets/_Game/Scenes/CampHub.unity
+    guid: 642e9d03dfc11984a8531a9e4ae35b23
+  - enabled: 1
+    path: Assets/_Game/Scenes/Stage_MireFen.unity
+    guid: 5b376bcd5bf61cf4b9ba7c5dc177b751
+  - enabled: 1
+    path: Assets/_Game/Scenes/Stage_VenomHollow.unity
+    guid: 83057a68044a1bb4887ffeb810883872
+  - enabled: 1
+    path: Assets/_Game/Scenes/Stage_FrozenBastion.unity
+    guid: fba40750301ef4048b4a9291d01bfedc
+  - enabled: 1
+    path: Assets/_Game/Scenes/Stage_EclipseSanctum.unity
+    guid: 42cc05364ff1a3a4baa4da9dba88eafa
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

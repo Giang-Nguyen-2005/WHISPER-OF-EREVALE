@@ -1,0 +1,807 @@
+fileFormatVersion: 2
+guid: 0ac8593b93a33b1488992c1f6b073220
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8537005575253678611
+    second: SteamField_Glow_0
+  - first:
+      213: 6841337849127493886
+    second: SteamField_Glow_1
+  - first:
+      213: -6366201528961249505
+    second: SteamField_Glow_2
+  - first:
+      213: 2173136997588920384
+    second: SteamField_Glow_3
+  - first:
+      213: 3167961564964464469
+    second: SteamField_Glow_4
+  - first:
+      213: 8674029469049690781
+    second: SteamField_Glow_5
+  - first:
+      213: -3722645792998329587
+    second: SteamField_Glow_6
+  - first:
+      213: 2945263280647485513
+    second: SteamField_Glow_7
+  - first:
+      213: 350726854398197129
+    second: SteamField_Glow_8
+  - first:
+      213: 5366647641335859614
+    second: SteamField_Glow_9
+  - first:
+      213: 5437504991318976393
+    second: SteamField_Glow_10
+  - first:
+      213: 2497753029968909243
+    second: SteamField_Glow_11
+  - first:
+      213: 5569706094005482791
+    second: SteamField_Glow_12
+  - first:
+      213: -7226631861437030129
+    second: SteamField_Glow_13
+  - first:
+      213: -899341128303655133
+    second: SteamField_Glow_14
+  - first:
+      213: 3861922378796545453
+    second: SteamField_Glow_15
+  - first:
+      213: 8302398884567951376
+    second: SteamField_Glow_16
+  - first:
+      213: -5909464023197194435
+    second: SteamField_Glow_17
+  - first:
+      213: -3063667825813373210
+    second: SteamField_Glow_18
+  - first:
+      213: -8494238405483129930
+    second: SteamField_Glow_19
+  - first:
+      213: -6944815096427895041
+    second: SteamField_Glow_20
+  - first:
+      213: -5720657278784298377
+    second: SteamField_Glow_21
+  - first:
+      213: 2979637507303065831
+    second: SteamField_Glow_22
+  - first:
+      213: -1486759876012190741
+    second: SteamField_Glow_23
+  - first:
+      213: 8494131409657934710
+    second: SteamField_Glow_24
+  - first:
+      213: 4081402785004124825
+    second: SteamField_Glow_25
+  - first:
+      213: 6656454099005325584
+    second: SteamField_Glow_26
+  - first:
+      213: 7875564697386788365
+    second: SteamField_Glow_27
+  - first:
+      213: 6527728920098808808
+    second: SteamField_Glow_28
+  - first:
+      213: -7588386337221246648
+    second: SteamField_Glow_29
+  - first:
+      213: 1374412012068891261
+    second: SteamField_Glow_30
+  - first:
+      213: -2126071153844712257
+    second: SteamField_Glow_31
+  - first:
+      213: -958047899895014030
+    second: SteamField_Glow_32
+  - first:
+      213: 8651452412127133061
+    second: SteamField_Glow_33
+  - first:
+      213: 515089546612081360
+    second: SteamField_Glow_34
+  - first:
+      213: 902712303671560001
+    second: SteamField_Glow_35
+  - first:
+      213: 6276799674472983418
+    second: SteamField_Glow_36
+  - first:
+      213: -7322899602890382432
+    second: SteamField_Glow_37
+  - first:
+      213: 7581591115284114033
+    second: SteamField_Glow_38
+  - first:
+      213: 9138913632951845939
+    second: SteamField_Glow_39
+  - first:
+      213: -8105231397062882987
+    second: SteamField_Glow_40
+  - first:
+      213: 1717197861459359543
+    second: SteamField_Glow_41
+  - first:
+      213: 8527141701386544721
+    second: SteamField_Glow_42
+  - first:
+      213: 7552163923724643679
+    second: SteamField_Glow_43
+  - first:
+      213: -7083200272129484603
+    second: SteamField_Glow_44
+  - first:
+      213: 8003777443820251585
+    second: SteamField_Glow_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SteamField_Glow_10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9872bfffaf5e57b40800000000000000
+      internalID: 5437504991318976393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamField_Glow_11
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb3d3f7a52dc9a220800000000000000
+      internalID: 2497753029968909243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamField_Glow_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7257684de229b4d40800000000000000
+      internalID: 5569706094005482791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamField_Glow_13
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01a6804c98d5bb90800000000000000
+      internalID: -7226631861437030129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamField_Glow_14
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 327cf8b3206e483f0800000000000000
+      internalID: -899341128303655133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamField_Glow_15
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da5bc4231fd489530800000000000000
+      internalID: 3861922378796545453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamField_Glow_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018a54a2ccb083370800000000000000
+      internalID: 8302398884567951376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamField_Glow_17
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d376164d7cd5dfda0800000000000000
+      internalID: -5909464023197194435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamField_Glow_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eeb99c285aab75d0800000000000000
+      internalID: -3063667825813373210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamField_Glow_19
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b392b3bc276e1a80800000000000000
+      internalID: -8494238405483129930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamField_Glow_20
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff625aa077f0f9f90800000000000000
+      internalID: -6944815096427895041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamField_Glow_21
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7722f48a3842c90b0800000000000000
+      internalID: -5720657278784298377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamField_Glow_22
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8ca3ea68cc95920800000000000000
+      internalID: 2979637507303065831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamField_Glow_23
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be35dfb15c7fd5be0800000000000000
+      internalID: -1486759876012190741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamField_Glow_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ca3a9fe080350b4891c742635e80d33
+      internalID: 2029095316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamField_Glow_01
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9510a6d8ecb617946b2cf9cba13892e1
+      internalID: -1921340225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamField_Glow_02
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3eca4b00ad26454ca108a472bdb7d9a
+      internalID: -1349507775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamField_Glow_03
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 384
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9682fcc86592dd4ca664f512dacc849
+      internalID: 498615700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamField_Glow_04
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 384
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10f86057e8a787640ba3385d64c4602a
+      internalID: 933445613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamField_Glow_05
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 384
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3440ae1666a5dd14f850e7ba14fc7408
+      internalID: 1210537691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamField_Glow_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 830d4294382627442b4600f61c05683a
+      internalID: -1532936824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamField_Glow_07
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c01adc1f182ffe4eb608edf99f7ba34
+      internalID: -80730480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamField_Glow_08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc0498996b933a14b8c19f10b09c234e
+      internalID: -627104675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamField_Glow_09
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ddf6a9e0f4307f42b35137d20311736
+      internalID: 191741335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: eb06ac39a453f3f439c1e7f5039cb786
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SteamField_Glow_00: 2029095316
+      SteamField_Glow_01: -1921340225
+      SteamField_Glow_02: -1349507775
+      SteamField_Glow_03: 498615700
+      SteamField_Glow_04: 933445613
+      SteamField_Glow_05: 1210537691
+      SteamField_Glow_06: -1532936824
+      SteamField_Glow_07: -80730480
+      SteamField_Glow_08: -627104675
+      SteamField_Glow_09: 191741335
+      SteamField_Glow_10: 5437504991318976393
+      SteamField_Glow_11: 2497753029968909243
+      SteamField_Glow_12: 5569706094005482791
+      SteamField_Glow_13: -7226631861437030129
+      SteamField_Glow_14: -899341128303655133
+      SteamField_Glow_15: 3861922378796545453
+      SteamField_Glow_16: 8302398884567951376
+      SteamField_Glow_17: -5909464023197194435
+      SteamField_Glow_18: -3063667825813373210
+      SteamField_Glow_19: -8494238405483129930
+      SteamField_Glow_20: -6944815096427895041
+      SteamField_Glow_21: -5720657278784298377
+      SteamField_Glow_22: 2979637507303065831
+      SteamField_Glow_23: -1486759876012190741
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

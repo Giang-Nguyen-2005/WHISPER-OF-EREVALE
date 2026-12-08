@@ -1,0 +1,81 @@
+{
+  "projectRoot": "C:\\Users\\Giang\\UnityLearn\\WhisperOfErevale",
+  "filesReadOnly": true,
+  "character": {
+    "sheetCell": [
+      48,
+      64
+    ],
+    "firstShootingCellBounds": [
+      17,
+      22,
+      31,
+      51
+    ],
+    "visibleSize": [
+      14,
+      29
+    ],
+    "PPU": 32
+  },
+  "groundTileSize": 32,
+  "environmentSheetImportNote": "Camp and Trees_seperated source sheets have PPU100; used only as art direction, not copied import scale.",
+  "artDirection": [
+    "intentional connected pixel clusters",
+    "large readable value masses",
+    "sparse material accents",
+    "same overhead camera as camp/nature reference",
+    "shared material palette",
+    "foreground separated from foot footprints"
+  ],
+  "references": [
+    {
+      "file": "Assets/_Game/Art/Tilesets/tileset_camp.png",
+      "dimensions": [
+        368,
+        144
+      ],
+      "sha256": "93440df0e9039a8f8cd6758da8a41d7405545c8444e1fb10c4ea9ea4746e1051"
+    },
+    {
+      "file": "Assets/_Game/Art/Tilesets/TilesetNature.png",
+      "dimensions": [
+        384,
+        336
+      ],
+      "sha256": "51eedd957ad4ac88988d170aa83a42404ef8fdebff9e6753b6fe80841ab3d5bb"
+    },
+    {
+      "file": "Assets/_Game/Art/ForgottenMemories/Trees_seperated.png",
+      "dimensions": [
+        560,
+        640
+      ],
+      "sha256": "502588cea165d200e59b7bc5d66d0c67c7185dcaccc2a47d18a8b58b6bb290ac"
+    },
+    {
+      "file": "Assets/_Game/Art/ForgottenMemories/Props.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "aa776b955624e579aa0b171fda05b3b5bc259a85b6dcf6d4df1234b9ee1320ba"
+    },
+    {
+      "file": "Assets/_Game/Art/Characters/Attack/Gun/Shooting_Down.png",
+      "dimensions": [
+        384,
+        64
+      ],
+      "sha256": "e91c59bbc04323a66e4b714ad5011ca6b5d031a6af31d6a69d5e9f15bb3a55ef"
+    },
+    {
+      "file": "Assets/Art/Environment/GroundCleanA/clean-a-atlas.png",
+      "dimensions": [
+        288,
+        256
+      ],
+      "sha256": "b92f52024c33bc59a9e08060a77c9f5a9ba353c6294ad496e6f675fd63aa6228"
+    }
+  ]
+}

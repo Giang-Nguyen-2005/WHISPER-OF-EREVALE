@@ -4,113 +4,67 @@ using UnityEngine;
 public class MapController : MonoBehaviour
 {
     [Header("Map Settings")]
-    [Tooltip("Kéo cái Prefab MapChunk của ông vào đây")]
-    public GameObject chunkPrefab;   
-    
-    [Tooltip("Kích thước thực tế của 1 MapChunk. Nếu ông vẽ 32x32 thì điền 32")]
-    public float chunkSize = 32f;    
-    
-    [Tooltip("Kéo Player của ông vào đây để hệ thống lấy tọa độ")]
-    public Transform player;         
+    public GameObject chunkPrefab;
+    public float chunkSize = 32f;
+    public Transform player;
+    private readonly Dictionary<Vector2Int, GameObject> activeChunks = new Dictionary<Vector2Int, GameObject>(9);
+    private readonly Queue<GameObject> chunkPool = new Queue<GameObject>(9);
+    private readonly List<Vector2Int> toRemove = new List<Vector2Int>(9);
+    private Vector2Int currentChunkPosition;
+    private SurvivalBiome biome;
+    public int ActiveChunkCount => activeChunks.Count;
 
-    // Lưu trữ các mảnh map đang hiện trên màn hình (để dễ quản lý)
-    private Dictionary<Vector2, GameObject> activeChunks = new Dictionary<Vector2, GameObject>();
-    
-    // Kho chứa đồ tái chế (Object Pool). Thay vì xóa map cũ đi thì cất vào đây dùng lại cho nhẹ máy
-    private Queue<GameObject> chunkPool = new Queue<GameObject>();
-
-    // Ghi nhớ xem Player đang đứng ở cái ô tọa độ (X, Y) nào
-    private Vector2 currentChunkPosition = new Vector2(0, 0); 
-
-    void Start()
+    private void Start()
     {
-        // Vừa vào game là đẻ ngay 9 cái map (3x3) bao quanh Player
-        UpdateMapChunks();
-    }
-
-    void Update()
-    {
-        // 1. Dò xem Player hiện tại đang dẫm lên cái MapChunk có tọa độ bao nhiêu
-        int currentX = Mathf.RoundToInt(player.position.x / chunkSize);
-        int currentY = Mathf.RoundToInt(player.position.y / chunkSize);
-        Vector2 newChunkPosition = new Vector2(currentX, currentY);
-
-        // 2. Nếu Player CHẠY SANG Ô MỚI -> Kích hoạt cơ chế cuộn thảm!
-        if (currentChunkPosition != newChunkPosition)
+        biome = StageRun.Current != null ? StageRun.Current.Stage.biome : null;
+        if (biome != null) { chunkPrefab = biome.chunkPrefab; chunkSize = biome.ChunkSize; }
+        if (player == null || chunkPrefab == null || chunkSize <= 0f)
         {
-            currentChunkPosition = newChunkPosition;
-            UpdateMapChunks(); // Gọi hàm cập nhật map
+            Debug.LogError("Map needs a player, chunk prefab and positive chunk size.", this); enabled = false; return;
         }
+        if (biome != null && biome.unifiedTerrain)
+        {
+            BiomeDepthActor.Attach(player.gameObject);
+            if (Camera.main != null)
+            {
+                Camera.main.gameObject.AddComponent<BiomeWeather>().Configure(biome);
+                if (Camera.main.GetComponent<BiomePixelCamera>() == null) Camera.main.gameObject.AddComponent<BiomePixelCamera>();
+            }
+            if (biome.biomeId == "AshenDesert") player.gameObject.AddComponent<BiomeWaterRipple>().Configure(biome);
+        }
+        currentChunkPosition = PlayerCoordinate(); UpdateMapChunks();
     }
-
-    // Hàm não bộ: Xử lý đẻ map mới và cất map cũ
+    private Vector2Int PlayerCoordinate() => new Vector2Int(Mathf.RoundToInt(player.position.x / chunkSize), Mathf.RoundToInt(player.position.y / chunkSize));
+    private void Update()
+    {
+        var coordinate = PlayerCoordinate();
+        if (coordinate == currentChunkPosition) return;
+        currentChunkPosition = coordinate; UpdateMapChunks();
+    }
     private void UpdateMapChunks()
     {
-        // Danh sách 9 vị trí MỚI xung quanh Player
-        List<Vector2> newActivePositions = new List<Vector2>();
-
-        // Vòng lặp quét 3x3 (X từ -1 đến 1, Y từ -1 đến 1)
+        // Recycle outgoing chunks first to keep the same nine instances.
+        toRemove.Clear();
+        foreach (var entry in activeChunks)
+        {
+            if (Mathf.Abs(entry.Key.x - currentChunkPosition.x) <= 1 && Mathf.Abs(entry.Key.y - currentChunkPosition.y) <= 1) continue;
+            entry.Value.SetActive(false); chunkPool.Enqueue(entry.Value); toRemove.Add(entry.Key);
+        }
+        foreach (var key in toRemove) activeChunks.Remove(key);
         for (int x = -1; x <= 1; x++)
+        for (int y = -1; y <= 1; y++)
         {
-            for (int y = -1; y <= 1; y++)
-            {
-                // Tọa độ của 1 ô trong lưới 3x3
-                Vector2 targetPos = new Vector2(currentChunkPosition.x + x, currentChunkPosition.y + y);
-                newActivePositions.Add(targetPos);
-
-                // Nếu tại ô này CHƯA CÓ MAP -> Kêu hàm SpawnChunk đẻ map ra
-                if (!activeChunks.ContainsKey(targetPos))
-                {
-                    SpawnChunk(targetPos);
-                }
-            }
-        }
-
-        // --- DỌN RÁC (CUỘN THẢM) ---
-        // Quét lại những map ĐANG HIỆN, nếu cái nào nằm ngoài vùng 3x3 mới -> Cất vào kho
-        List<Vector2> chunksToRemove = new List<Vector2>();
-        
-        foreach (var chunk in activeChunks)
-        {
-            // Nếu vị trí của map cũ KHÔNG nằm trong danh sách 9 vị trí mới
-            if (!newActivePositions.Contains(chunk.Key))
-            {
-                chunk.Value.SetActive(false); // Tắt nó đi (Cất vào kho)
-                chunkPool.Enqueue(chunk.Value); // Đẩy vào Queue để tái sử dụng
-                chunksToRemove.Add(chunk.Key); // Đưa vào danh sách chờ xóa khỏi Dictionary
-            }
-        }
-
-        // Xóa tên các map đã cất khỏi danh sách "đang hoạt động"
-        foreach (var pos in chunksToRemove)
-        {
-            activeChunks.Remove(pos);
+            var coordinate = currentChunkPosition + new Vector2Int(x, y);
+            if (!activeChunks.ContainsKey(coordinate)) SpawnChunk(coordinate);
         }
     }
-
-    // Hàm thợ xây: Đặt 1 MapChunk vào đúng tọa độ
-    private void SpawnChunk(Vector2 gridPosition)
+    private void SpawnChunk(Vector2Int coordinate)
     {
-        GameObject chunk;
-        
-        // Tính toán tọa độ thực tế trong không gian Unity (Lấy tọa độ lưới nhân với kích thước)
-        Vector3 spawnPosition = new Vector3(gridPosition.x * chunkSize, gridPosition.y * chunkSize, 0);
-
-        // Kiểm tra xem trong kho (Pool) có map nào đang rảnh không?
-        if (chunkPool.Count > 0)
-        {
-            // CÓ -> Lấy ra dùng luôn, đỡ phải đẻ mới (Tiết kiệm CPU)
-            chunk = chunkPool.Dequeue();
-            chunk.transform.position = spawnPosition;
-            chunk.SetActive(true);
-        }
-        else 
-        {
-            // KHÔNG CÓ -> Bắt buộc phải đẻ map mới
-            chunk = Instantiate(chunkPrefab, spawnPosition, Quaternion.identity);
-        }
-
-        // Ghi danh nó vào sổ "Các map đang hoạt động"
-        activeChunks.Add(gridPosition, chunk);
+        Vector3 position = new Vector3(coordinate.x * chunkSize, coordinate.y * chunkSize, 0);
+        var chunk = chunkPool.Count > 0 ? chunkPool.Dequeue() : Instantiate(chunkPrefab);
+        chunk.transform.position = position;
+        if (biome != null) chunk.GetComponent<SurvivalTerrainChunk>().Paint(biome, coordinate, player);
+        StageRun.ApplyChunk(chunk);
+        chunk.SetActive(true); activeChunks.Add(coordinate, chunk);
     }
 }

@@ -1,0 +1,181 @@
+{
+  "version": 2,
+  "name": "EclipseArchon_OrbHit",
+  "bossId": "eclipse-archon",
+  "role": "Crisp crimson-gold star impact burst when enemy projectile hits",
+  "image": "EclipseArchon_OrbHit.png",
+  "frameSize": {
+    "w": 32,
+    "h": 32
+  },
+  "sheet": {
+    "w": 320,
+    "h": 32,
+    "columns": 10,
+    "rows": 1,
+    "spacing": 0,
+    "border": 0
+  },
+  "frameCount": 10,
+  "fps": 30,
+  "duration": 0.3333333333333333,
+  "durationMs": 333,
+  "loop": false,
+  "impactFrame": 2,
+  "ppu": 32,
+  "pivot": {
+    "x": 16,
+    "y": 16
+  },
+  "pivotNormalized": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "pivotOrigin": "top-left",
+  "coordinateOrigin": "top-left",
+  "filterMode": "Point",
+  "alphaMode": "straight",
+  "terminalTransparent": true,
+  "frames": [
+    {
+      "index": 0,
+      "time": 0,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 16,
+        "y": 16
+      }
+    },
+    {
+      "index": 1,
+      "time": 0.03333333333333333,
+      "rect": {
+        "x": 32,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 16,
+        "y": 16
+      }
+    },
+    {
+      "index": 2,
+      "time": 0.06666666666666667,
+      "rect": {
+        "x": 64,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 16,
+        "y": 16
+      }
+    },
+    {
+      "index": 3,
+      "time": 0.1,
+      "rect": {
+        "x": 96,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 16,
+        "y": 16
+      }
+    },
+    {
+      "index": 4,
+      "time": 0.13333333333333333,
+      "rect": {
+        "x": 128,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 16,
+        "y": 16
+      }
+    },
+    {
+      "index": 5,
+      "time": 0.16666666666666666,
+      "rect": {
+        "x": 160,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 16,
+        "y": 16
+      }
+    },
+    {
+      "index": 6,
+      "time": 0.2,
+      "rect": {
+        "x": 192,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 16,
+        "y": 16
+      }
+    },
+    {
+      "index": 7,
+      "time": 0.23333333333333334,
+      "rect": {
+        "x": 224,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 16,
+        "y": 16
+      }
+    },
+    {
+      "index": 8,
+      "time": 0.26666666666666666,
+      "rect": {
+        "x": 256,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 16,
+        "y": 16
+      }
+    },
+    {
+      "index": 9,
+      "time": 0.3,
+      "rect": {
+        "x": 288,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 16,
+        "y": 16
+      }
+    }
+  ]
+}

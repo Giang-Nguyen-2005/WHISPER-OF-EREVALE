@@ -14,6 +14,8 @@ public class ExperienceManager : MonoBehaviour
     [Header("Settings")]
     [SerializeField] private int baseExperience = 100;
     [SerializeField] private float multiplier = 1.2f;
+    [SerializeField] private bool useLinearThresholds;
+    [SerializeField, Min(1)] private int experienceStep = 14;
 
     void Awake()
     {
@@ -28,7 +30,8 @@ public class ExperienceManager : MonoBehaviour
     }
     public void AddExperience(int amount)
     {
-        currentExperience += amount;
+        if (GameManager.Instance != null && (GameManager.Instance.State == RunState.Ending || GameManager.Instance.State == RunState.Ended)) return;
+        currentExperience += Mathf.Max(0, amount);
         while (currentExperience >= experienceToNextLevel)
         {
             LevelUp();
@@ -39,7 +42,8 @@ public class ExperienceManager : MonoBehaviour
     {
         currentLevel++;
         currentExperience -= experienceToNextLevel;
-        experienceToNextLevel = Mathf.RoundToInt(baseExperience * Mathf.Pow(currentLevel, multiplier));
+        experienceToNextLevel = useLinearThresholds ? Mathf.Max(1, baseExperience + (currentLevel - 1) * experienceStep)
+            : Mathf.Max(1, Mathf.RoundToInt(baseExperience * Mathf.Pow(currentLevel, multiplier)));
         PlayerEvents.OnLevelUp?.Invoke(currentLevel);
     }
 

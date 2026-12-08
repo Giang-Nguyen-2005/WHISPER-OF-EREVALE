@@ -1,0 +1,719 @@
+fileFormatVersion: 2
+guid: 0eb7c96d71e70fe45b1a844e1bec3d20
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7841291929666135821
+    second: FrostWind_Wide_Core_0
+  - first:
+      213: -4645773472470958472
+    second: FrostWind_Wide_Core_1
+  - first:
+      213: 4587152394557477008
+    second: FrostWind_Wide_Core_2
+  - first:
+      213: -6278736160896660332
+    second: FrostWind_Wide_Core_3
+  - first:
+      213: -5720815219960189094
+    second: FrostWind_Wide_Core_4
+  - first:
+      213: 6204707430811609338
+    second: FrostWind_Wide_Core_5
+  - first:
+      213: -372838869319663886
+    second: FrostWind_Wide_Core_6
+  - first:
+      213: -8420131924243571687
+    second: FrostWind_Wide_Core_7
+  - first:
+      213: 8732600778425740319
+    second: FrostWind_Wide_Core_8
+  - first:
+      213: -2333363198231539698
+    second: FrostWind_Wide_Core_9
+  - first:
+      213: -1214095861234690789
+    second: FrostWind_Wide_Core_10
+  - first:
+      213: 4247536953818329528
+    second: FrostWind_Wide_Core_11
+  - first:
+      213: 3265109116290417283
+    second: FrostWind_Wide_Core_12
+  - first:
+      213: -2091391803189601736
+    second: FrostWind_Wide_Core_13
+  - first:
+      213: -4953782839084328128
+    second: FrostWind_Wide_Core_14
+  - first:
+      213: -4088976597564166360
+    second: FrostWind_Wide_Core_15
+  - first:
+      213: 1105540144806704014
+    second: FrostWind_Wide_Core_16
+  - first:
+      213: -8482726210193077077
+    second: FrostWind_Wide_Core_17
+  - first:
+      213: 8740948645150696940
+    second: FrostWind_Wide_Core_18
+  - first:
+      213: 4794578667034852827
+    second: FrostWind_Wide_Core_19
+  - first:
+      213: -2411782264725006379
+    second: FrostWind_Wide_Core_20
+  - first:
+      213: 3781269724627510952
+    second: FrostWind_Wide_Core_21
+  - first:
+      213: -1546582092940355988
+    second: FrostWind_Wide_Core_22
+  - first:
+      213: -4310895035977182171
+    second: FrostWind_Wide_Core_23
+  - first:
+      213: 2075763751349400059
+    second: FrostWind_Wide_Core_24
+  - first:
+      213: 537933902439858441
+    second: FrostWind_Wide_Core_25
+  - first:
+      213: 54698763539496738
+    second: FrostWind_Wide_Core_26
+  - first:
+      213: -2969667670681189180
+    second: FrostWind_Wide_Core_27
+  - first:
+      213: -1332592490319705235
+    second: FrostWind_Wide_Core_28
+  - first:
+      213: -4912680631329624170
+    second: FrostWind_Wide_Core_29
+  - first:
+      213: 1537788615628501665
+    second: FrostWind_Wide_Core_30
+  - first:
+      213: -9216662684213548528
+    second: FrostWind_Wide_Core_31
+  - first:
+      213: 778416965017298349
+    second: FrostWind_Wide_Core_32
+  - first:
+      213: 5127228770712122820
+    second: FrostWind_Wide_Core_33
+  - first:
+      213: -6197579304423823416
+    second: FrostWind_Wide_Core_34
+  - first:
+      213: -4782003957641295408
+    second: FrostWind_Wide_Core_35
+  - first:
+      213: 1162758727513881272
+    second: FrostWind_Wide_Core_36
+  - first:
+      213: 2225108580404817932
+    second: FrostWind_Wide_Core_37
+  - first:
+      213: -7165376332724338001
+    second: FrostWind_Wide_Core_38
+  - first:
+      213: 1675065891065533060
+    second: FrostWind_Wide_Core_39
+  - first:
+      213: 7643597104667324337
+    second: FrostWind_Wide_Core_40
+  - first:
+      213: 5507487328935345035
+    second: FrostWind_Wide_Core_41
+  - first:
+      213: 5935773767773262652
+    second: FrostWind_Wide_Core_42
+  - first:
+      213: 6735155948724642316
+    second: FrostWind_Wide_Core_43
+  - first:
+      213: -4293833452441236842
+    second: FrostWind_Wide_Core_44
+  - first:
+      213: 9140621161389238162
+    second: FrostWind_Wide_Core_45
+  - first:
+      213: -2831873476222035123
+    second: FrostWind_Wide_Core_46
+  - first:
+      213: 1859462240372258482
+    second: FrostWind_Wide_Core_47
+  - first:
+      213: -9962575819183208
+    second: FrostWind_Wide_Core_48
+  - first:
+      213: 6511283229159196956
+    second: FrostWind_Wide_Core_49
+  - first:
+      213: 1069258180008148395
+    second: FrostWind_Wide_Core_50
+  - first:
+      213: 7199281244713874953
+    second: FrostWind_Wide_Core_51
+  - first:
+      213: -3199365299911052778
+    second: FrostWind_Wide_Core_52
+  - first:
+      213: 6786132888784473591
+    second: FrostWind_Wide_Core_53
+  - first:
+      213: 8138148506456817328
+    second: FrostWind_Wide_Core_54
+  - first:
+      213: 3608359101165717833
+    second: FrostWind_Wide_Core_55
+  - first:
+      213: 6273723294937067182
+    second: FrostWind_Wide_Core_56
+  - first:
+      213: -8127592288620891617
+    second: FrostWind_Wide_Core_57
+  - first:
+      213: -2186691180961325940
+    second: FrostWind_Wide_Core_58
+  - first:
+      213: 5009441200986092405
+    second: FrostWind_Wide_Core_59
+  - first:
+      213: -1277806750239500608
+    second: FrostWind_Wide_Core_60
+  - first:
+      213: -7533113902390155597
+    second: FrostWind_Wide_Core_61
+  - first:
+      213: -4747022560201236975
+    second: FrostWind_Wide_Core_62
+  - first:
+      213: -4834776666311028290
+    second: FrostWind_Wide_Core_63
+  - first:
+      213: -1262534464484759498
+    second: FrostWind_Wide_Core_64
+  - first:
+      213: -2570432717770410939
+    second: FrostWind_Wide_Core_65
+  - first:
+      213: 5039189365449968163
+    second: FrostWind_Wide_Core_66
+  - first:
+      213: -6908763337745361145
+    second: FrostWind_Wide_Core_67
+  - first:
+      213: 5422189963286757963
+    second: FrostWind_Wide_Core_68
+  - first:
+      213: 3899785292577545582
+    second: FrostWind_Wide_Core_69
+  - first:
+      213: 3001462296234381693
+    second: FrostWind_Wide_Core_70
+  - first:
+      213: 1761915425104089330
+    second: FrostWind_Wide_Core_71
+  - first:
+      213: 911076886812252377
+    second: FrostWind_Wide_Core_72
+  - first:
+      213: -3215295166563575536
+    second: FrostWind_Wide_Core_73
+  - first:
+      213: 2109127737394963041
+    second: FrostWind_Wide_Core_74
+  - first:
+      213: -5326864878897671091
+    second: FrostWind_Wide_Core_75
+  - first:
+      213: -2228069933036804833
+    second: FrostWind_Wide_Core_76
+  - first:
+      213: 3043704535656442840
+    second: FrostWind_Wide_Core_77
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FrostWind_Wide_Core_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1595db2f3aa62fe0800000000000000
+      internalID: -1214095861234690789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Wide_Core_11
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1bfa6ea5842fa30800000000000000
+      internalID: 4247536953818329528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Wide_Core_12
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3824165217fff4d20800000000000000
+      internalID: 3265109116290417283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Wide_Core_13
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a58b45c32e9f2e0800000000000000
+      internalID: -2091391803189601736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Wide_Core_14
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04bd3fd01c0a04bb0800000000000000
+      internalID: -4953782839084328128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Wide_Core_15
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f6d47e2790147c0800000000000000
+      internalID: -4088976597564166360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Wide_Core_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3eefe1dbfb2cad141a1834b4b241f9e5
+      internalID: 2093975054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Wide_Core_01
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f060dc86aebde9347876d3c6e0455377
+      internalID: 2138367332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Wide_Core_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f58098fe90f97b147bb49031a48983c0
+      internalID: 106980651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Wide_Core_03
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23e49a406e9992244bd099891e3bcaec
+      internalID: 863037897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Wide_Core_04
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45b0dbbc8119d0b439ba3ca7313e4c57
+      internalID: -615177824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Wide_Core_05
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f160e1a2420cd540b92222ee00ee13f
+      internalID: 674128501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Wide_Core_06
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8076a474cd34b704ba8f6d2819adb5a6
+      internalID: 1532964434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Wide_Core_07
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bad21e109c9f6b44f99a57667f22b2fc
+      internalID: -2139382006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Wide_Core_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e099daf8a642beb459d83834b52dc49c
+      internalID: -1300885826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Wide_Core_09
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0683e4b5ad0be5418b9fb8d58fb8ceb
+      internalID: 859909137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f279e9919fd0fe24cb52754ed62966b5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FrostWind_Wide_Core_00: 2093975054
+      FrostWind_Wide_Core_01: 2138367332
+      FrostWind_Wide_Core_02: 106980651
+      FrostWind_Wide_Core_03: 863037897
+      FrostWind_Wide_Core_04: -615177824
+      FrostWind_Wide_Core_05: 674128501
+      FrostWind_Wide_Core_06: 1532964434
+      FrostWind_Wide_Core_07: -2139382006
+      FrostWind_Wide_Core_08: -1300885826
+      FrostWind_Wide_Core_09: 859909137
+      FrostWind_Wide_Core_10: -1214095861234690789
+      FrostWind_Wide_Core_11: 4247536953818329528
+      FrostWind_Wide_Core_12: 3265109116290417283
+      FrostWind_Wide_Core_13: -2091391803189601736
+      FrostWind_Wide_Core_14: -4953782839084328128
+      FrostWind_Wide_Core_15: -4088976597564166360
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

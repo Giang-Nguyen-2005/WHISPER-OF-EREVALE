@@ -1,0 +1,6 @@
+{
+  "name": "Erevale.PlayModeTests",
+  "references": ["Unity.RenderPipelines.Universal.Runtime", "Unity.TextMeshPro"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

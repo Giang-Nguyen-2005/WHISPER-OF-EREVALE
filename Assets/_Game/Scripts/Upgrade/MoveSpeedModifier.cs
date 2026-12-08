@@ -5,14 +5,8 @@ public class MoveSpeedModifier : StatModifier
 {
     public override void Apply(PlayerManager player, float value)
     {
-        if (operation == StatOperation.Add)
-        {
-            player.movement.bonusSpeed += value;
-        }
-        else if (operation == StatOperation.Multiply)
-        {
-            float currentTotalSpeed = player.movement.data.walkSpeed + player.movement.bonusSpeed;
-            player.movement.bonusSpeed = (currentTotalSpeed * value) - player.movement.data.walkSpeed;
-        }
+        // Each card adds a percentage of base speed, not of already-buffed speed.
+        player.movement.bonusSpeed += operation == StatOperation.Add
+            ? value : player.movement.data.walkSpeed * (value - 1f);
     }
 }

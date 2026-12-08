@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: 230183cb18a59b5409a12aa0f1bb9240
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5195027650300104730
+    second: villager_red_coat_sheet_0
+  - first:
+      213: 4708395644435940509
+    second: villager_red_coat_sheet_1
+  - first:
+      213: 8236632375768010648
+    second: villager_red_coat_sheet_2
+  - first:
+      213: -3784243182514775421
+    second: villager_red_coat_sheet_3
+  - first:
+      213: -7547103994160946002
+    second: villager_red_coat_sheet_4
+  - first:
+      213: -1686995991766934547
+    second: villager_red_coat_sheet_5
+  - first:
+      213: -6974984187484422764
+    second: villager_red_coat_sheet_6
+  - first:
+      213: 5559436835300244855
+    second: villager_red_coat_sheet_7
+  - first:
+      213: 5670946441392621516
+    second: villager_red_coat_sheet_8
+  - first:
+      213: 4567008885224046344
+    second: villager_red_coat_sheet_9
+  - first:
+      213: -5409582569971139390
+    second: villager_red_coat_sheet_10
+  - first:
+      213: -3313515548949317068
+    second: villager_red_coat_sheet_11
+  - first:
+      213: 8866560630955486219
+    second: villager_red_coat_sheet_12
+  - first:
+      213: 959691717252170286
+    second: villager_red_coat_sheet_13
+  - first:
+      213: -4219544534103982359
+    second: villager_red_coat_sheet_14
+  - first:
+      213: -4120963429962633669
+    second: villager_red_coat_sheet_15
+  - first:
+      213: 3268318390994498626
+    second: villager_red_coat_sheet_16
+  - first:
+      213: 2626476598198280874
+    second: villager_red_coat_sheet_17
+  - first:
+      213: 3450821399860302863
+    second: villager_red_coat_sheet_18
+  - first:
+      213: -2714031363845520846
+    second: villager_red_coat_sheet_19
+  - first:
+      213: 7828504748118983707
+    second: villager_red_coat_sheet_20
+  - first:
+      213: 1965500533208055175
+    second: villager_red_coat_sheet_21
+  - first:
+      213: -5991639533344325273
+    second: villager_red_coat_sheet_22
+  - first:
+      213: 1880879666078187013
+    second: villager_red_coat_sheet_23
+  - first:
+      213: -3229009591426385943
+    second: villager_red_coat_sheet_24
+  - first:
+      213: -6749960506325682672
+    second: villager_red_coat_sheet_25
+  - first:
+      213: -6147052032021178074
+    second: villager_red_coat_sheet_26
+  - first:
+      213: -9169620431090701196
+    second: villager_red_coat_sheet_27
+  - first:
+      213: 1530171983044684703
+    second: villager_red_coat_sheet_28
+  - first:
+      213: -5884848109647107958
+    second: villager_red_coat_sheet_29
+  - first:
+      213: 1895626447115861609
+    second: villager_red_coat_sheet_30
+  - first:
+      213: -2626954756759360479
+    second: villager_red_coat_sheet_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 703
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6efa78160ed87e7b0800000000000000
+      internalID: -5195027650300104730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 639
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d94c99874e4975140800000000000000
+      internalID: 4708395644435940509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 703
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f422791856e4270800000000000000
+      internalID: 8236632375768010648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 639
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a538210eaab7bc0800000000000000
+      internalID: -3784243182514775421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 703
+        width: 30
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea4ea1157ec434790800000000000000
+      internalID: -7547103994160946002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 703
+        width: 30
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb593565169698e0800000000000000
+      internalID: -1686995991766934547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 575
+        width: 29
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d360726d0e33f90800000000000000
+      internalID: -6974984187484422764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 575
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77dfa47b856172d40800000000000000
+      internalID: 5559436835300244855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 639
+        width: 30
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc709731ebf33be40800000000000000
+      internalID: 5670946441392621516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 639
+        width: 30
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ff4d15266416f30800000000000000
+      internalID: 4567008885224046344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 255
+        width: 33
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ccb9b5505d4de4b0800000000000000
+      internalID: -5409582569971139390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 511
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43a742bf9270402d0800000000000000
+      internalID: -3313515548949317068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 575
+        width: 30
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ca093bae95c0b70800000000000000
+      internalID: 8866560630955486219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 575
+        width: 30
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2243bc3882815d00800000000000000
+      internalID: 959691717252170286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 447
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee7ac23a9a2175c0800000000000000
+      internalID: -4219544534103982359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 447
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ea3b028956fc6c0800000000000000
+      internalID: -4120963429962633669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 511
+        width: 30
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2447a14a2466b5d20800000000000000
+      internalID: 3268318390994498626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 255
+        width: 34
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa22c76ec8e137420800000000000000
+      internalID: 2626476598198280874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 447
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f045df9a7c7c3ef20800000000000000
+      internalID: 3450821399860302863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 447
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23208b8aad2d55ad0800000000000000
+      internalID: -2714031363845520846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 319
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b14471a579f64ac60800000000000000
+      internalID: 7828504748118983707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 383
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78df4bf325cd64b10800000000000000
+      internalID: 1965500533208055175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 319
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76103d8e69b69dca0800000000000000
+      internalID: -5991639533344325273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 383
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e78d9471a3a1a10800000000000000
+      internalID: 1880879666078187013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 319
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e773b672e04033d0800000000000000
+      internalID: -3229009591426385943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 383
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016ba8caea25352a0800000000000000
+      internalID: -6749960506325682672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 319
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 629d88fceb841baa0800000000000000
+      internalID: -6147052032021178074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_27
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 383
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47caca7fcc6feb080800000000000000
+      internalID: -9169620431090701196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 63
+        width: 29
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b22a6bf434c3510800000000000000
+      internalID: 1530171983044684703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_29
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 0
+        width: 96
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a88ea53d2d1d45ea0800000000000000
+      internalID: -5884848109647107958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_30
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 63
+        width: 30
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e3d2fc53e9e4a10800000000000000
+      internalID: 1895626447115861609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_red_coat_sheet_31
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 0
+        width: 95
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12ce552219e2b8bd0800000000000000
+      internalID: -2626954756759360479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      villager_red_coat_sheet_0: -5195027650300104730
+      villager_red_coat_sheet_1: 4708395644435940509
+      villager_red_coat_sheet_10: -5409582569971139390
+      villager_red_coat_sheet_11: -3313515548949317068
+      villager_red_coat_sheet_12: 8866560630955486219
+      villager_red_coat_sheet_13: 959691717252170286
+      villager_red_coat_sheet_14: -4219544534103982359
+      villager_red_coat_sheet_15: -4120963429962633669
+      villager_red_coat_sheet_16: 3268318390994498626
+      villager_red_coat_sheet_17: 2626476598198280874
+      villager_red_coat_sheet_18: 3450821399860302863
+      villager_red_coat_sheet_19: -2714031363845520846
+      villager_red_coat_sheet_2: 8236632375768010648
+      villager_red_coat_sheet_20: 7828504748118983707
+      villager_red_coat_sheet_21: 1965500533208055175
+      villager_red_coat_sheet_22: -5991639533344325273
+      villager_red_coat_sheet_23: 1880879666078187013
+      villager_red_coat_sheet_24: -3229009591426385943
+      villager_red_coat_sheet_25: -6749960506325682672
+      villager_red_coat_sheet_26: -6147052032021178074
+      villager_red_coat_sheet_27: -9169620431090701196
+      villager_red_coat_sheet_28: 1530171983044684703
+      villager_red_coat_sheet_29: -5884848109647107958
+      villager_red_coat_sheet_3: -3784243182514775421
+      villager_red_coat_sheet_30: 1895626447115861609
+      villager_red_coat_sheet_31: -2626954756759360479
+      villager_red_coat_sheet_4: -7547103994160946002
+      villager_red_coat_sheet_5: -1686995991766934547
+      villager_red_coat_sheet_6: -6974984187484422764
+      villager_red_coat_sheet_7: 5559436835300244855
+      villager_red_coat_sheet_8: 5670946441392621516
+      villager_red_coat_sheet_9: 4567008885224046344
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

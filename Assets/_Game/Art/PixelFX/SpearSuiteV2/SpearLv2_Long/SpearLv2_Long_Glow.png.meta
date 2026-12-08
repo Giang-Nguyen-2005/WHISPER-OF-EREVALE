@@ -1,0 +1,790 @@
+fileFormatVersion: 2
+guid: 649501d6bc71cc942b8331a0b171cb0c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1102272226762982175
+    second: SpearLv2_Long_Glow_0
+  - first:
+      213: 4967562001107723486
+    second: SpearLv2_Long_Glow_1
+  - first:
+      213: 8483459841237815554
+    second: SpearLv2_Long_Glow_2
+  - first:
+      213: -7116633105877360572
+    second: SpearLv2_Long_Glow_3
+  - first:
+      213: -8249958186903856077
+    second: SpearLv2_Long_Glow_4
+  - first:
+      213: -3573693674337720970
+    second: SpearLv2_Long_Glow_5
+  - first:
+      213: 4659599692163437462
+    second: SpearLv2_Long_Glow_6
+  - first:
+      213: -1158208661799176592
+    second: SpearLv2_Long_Glow_7
+  - first:
+      213: 520949088522044425
+    second: SpearLv2_Long_Glow_8
+  - first:
+      213: -4167389749484947706
+    second: SpearLv2_Long_Glow_9
+  - first:
+      213: 7841146189214035384
+    second: SpearLv2_Long_Glow_10
+  - first:
+      213: 4766441037395823125
+    second: SpearLv2_Long_Glow_11
+  - first:
+      213: -1373670540248983377
+    second: SpearLv2_Long_Glow_12
+  - first:
+      213: -3245864690173919503
+    second: SpearLv2_Long_Glow_13
+  - first:
+      213: -4070967095648431739
+    second: SpearLv2_Long_Glow_14
+  - first:
+      213: -8850945558459717185
+    second: SpearLv2_Long_Glow_15
+  - first:
+      213: -2731862858618434701
+    second: SpearLv2_Long_Glow_16
+  - first:
+      213: -6219091137046350421
+    second: SpearLv2_Long_Glow_17
+  - first:
+      213: 7166582065210509407
+    second: SpearLv2_Long_Glow_18
+  - first:
+      213: -8583358336369328394
+    second: SpearLv2_Long_Glow_19
+  - first:
+      213: -1868060224587235878
+    second: SpearLv2_Long_Glow_20
+  - first:
+      213: 6043198035440089262
+    second: SpearLv2_Long_Glow_21
+  - first:
+      213: 4728751201038998964
+    second: SpearLv2_Long_Glow_22
+  - first:
+      213: -3931996612068052940
+    second: SpearLv2_Long_Glow_23
+  - first:
+      213: -8121036327290765131
+    second: SpearLv2_Long_Glow_24
+  - first:
+      213: -3467794320133304201
+    second: SpearLv2_Long_Glow_25
+  - first:
+      213: 5363140469714463749
+    second: SpearLv2_Long_Glow_26
+  - first:
+      213: -2016323780988507549
+    second: SpearLv2_Long_Glow_27
+  - first:
+      213: -2154087861085897100
+    second: SpearLv2_Long_Glow_28
+  - first:
+      213: 7626337567700035465
+    second: SpearLv2_Long_Glow_29
+  - first:
+      213: -4277108353007415456
+    second: SpearLv2_Long_Glow_30
+  - first:
+      213: 7112396594765720902
+    second: SpearLv2_Long_Glow_31
+  - first:
+      213: -8111144102482074097
+    second: SpearLv2_Long_Glow_32
+  - first:
+      213: 6483033105977428162
+    second: SpearLv2_Long_Glow_33
+  - first:
+      213: 853889039247611447
+    second: SpearLv2_Long_Glow_34
+  - first:
+      213: 7810112292721595449
+    second: SpearLv2_Long_Glow_35
+  - first:
+      213: 7808522479135776134
+    second: SpearLv2_Long_Glow_36
+  - first:
+      213: 615762942140516088
+    second: SpearLv2_Long_Glow_37
+  - first:
+      213: 7463883915976198049
+    second: SpearLv2_Long_Glow_38
+  - first:
+      213: -1347125508034189361
+    second: SpearLv2_Long_Glow_39
+  - first:
+      213: 7134308397760297898
+    second: SpearLv2_Long_Glow_40
+  - first:
+      213: -773635208352146837
+    second: SpearLv2_Long_Glow_41
+  - first:
+      213: 6088727350726270769
+    second: SpearLv2_Long_Glow_42
+  - first:
+      213: 2646635799366002295
+    second: SpearLv2_Long_Glow_43
+  - first:
+      213: -2011079617475900619
+    second: SpearLv2_Long_Glow_44
+  - first:
+      213: 5214094886556193260
+    second: SpearLv2_Long_Glow_45
+  - first:
+      213: 8015159196050117809
+    second: SpearLv2_Long_Glow_46
+  - first:
+      213: 9035268050681985930
+    second: SpearLv2_Long_Glow_47
+  - first:
+      213: -1589922687073250478
+    second: SpearLv2_Long_Glow_48
+  - first:
+      213: -3816632877258280620
+    second: SpearLv2_Long_Glow_49
+  - first:
+      213: -3269714378391234561
+    second: SpearLv2_Long_Glow_50
+  - first:
+      213: 3548767738942922942
+    second: SpearLv2_Long_Glow_51
+  - first:
+      213: 3889001568589227016
+    second: SpearLv2_Long_Glow_52
+  - first:
+      213: -7161614420972770682
+    second: SpearLv2_Long_Glow_53
+  - first:
+      213: 3472617044617767734
+    second: SpearLv2_Long_Glow_54
+  - first:
+      213: 1699946858555444717
+    second: SpearLv2_Long_Glow_55
+  - first:
+      213: 4136777424322333456
+    second: SpearLv2_Long_Glow_56
+  - first:
+      213: 3877884515246696850
+    second: SpearLv2_Long_Glow_57
+  - first:
+      213: -842862632692623945
+    second: SpearLv2_Long_Glow_58
+  - first:
+      213: 2581841495201968233
+    second: SpearLv2_Long_Glow_59
+  - first:
+      213: -2350350940769354494
+    second: SpearLv2_Long_Glow_60
+  - first:
+      213: -4390673051350597232
+    second: SpearLv2_Long_Glow_61
+  - first:
+      213: 3997515231826302027
+    second: SpearLv2_Long_Glow_62
+  - first:
+      213: 5076420814397249981
+    second: SpearLv2_Long_Glow_63
+  - first:
+      213: -3507237381948906282
+    second: SpearLv2_Long_Glow_64
+  - first:
+      213: -5328273631040874660
+    second: SpearLv2_Long_Glow_65
+  - first:
+      213: 4494053693247717860
+    second: SpearLv2_Long_Glow_66
+  - first:
+      213: 1796337849381453562
+    second: SpearLv2_Long_Glow_67
+  - first:
+      213: 1441640624187668825
+    second: SpearLv2_Long_Glow_68
+  - first:
+      213: -920192886955929824
+    second: SpearLv2_Long_Glow_69
+  - first:
+      213: 5371909774813475910
+    second: SpearLv2_Long_Glow_70
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SpearLv2_Long_Glow_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bda2083ae851dc60800000000000000
+      internalID: 7841146189214035384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv2_Long_Glow_11
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a82dcaedcc52240800000000000000
+      internalID: 4766441037395823125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv2_Long_Glow_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa85a02fbedbfece0800000000000000
+      internalID: -1373670540248983377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv2_Long_Glow_13
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe3339f24f54f2d0800000000000000
+      internalID: -3245864690173919503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv2_Long_Glow_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 128
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5815293def40187c0800000000000000
+      internalID: -4070967095648431739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv2_Long_Glow_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9efada8ef1b2580800000000000000
+      internalID: -8850945558459717185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv2_Long_Glow_16
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b07f04439761ad0800000000000000
+      internalID: -2731862858618434701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv2_Long_Glow_17
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5729e9f8951b9a0800000000000000
+      internalID: -6219091137046350421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv2_Long_Glow_18
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58ce8a0b60d47360800000000000000
+      internalID: 7166582065210509407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv2_Long_Glow_19
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe71d4d119c1e880800000000000000
+      internalID: -8583358336369328394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv2_Long_Glow_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b338d9531fc2554d8fe83d5cfac1c67
+      internalID: 60731033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv2_Long_Glow_01
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 582207251d1234a4e9c96182d9c76316
+      internalID: 782957547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv2_Long_Glow_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cf3f8db3d9da5641b829492db00e50e
+      internalID: -131514504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv2_Long_Glow_03
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 384
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 391ccb58084b1eb418e56aed26745603
+      internalID: -363536672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv2_Long_Glow_04
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 384
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 943ff862774579f458f2d0fe85b66c3c
+      internalID: -1481451125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv2_Long_Glow_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69978eb9170c5d84aba72853bb60f0c6
+      internalID: -1557408386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv2_Long_Glow_06
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: deed0928ac39ed949b6b7b3e15f20644
+      internalID: -1459767401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv2_Long_Glow_07
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48720c688e08af8499038f2b9ef9edcc
+      internalID: -600733480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv2_Long_Glow_08
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a60112c97cbab94492b6bf782d28ee2
+      internalID: -1457314661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv2_Long_Glow_09
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.1875, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 158649aca7aca4a46a109162e681fdc2
+      internalID: -1721736425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 981818dbee3101644b081ff0324c6e4b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SpearLv2_Long_Glow_00: 60731033
+      SpearLv2_Long_Glow_01: 782957547
+      SpearLv2_Long_Glow_02: -131514504
+      SpearLv2_Long_Glow_03: -363536672
+      SpearLv2_Long_Glow_04: -1481451125
+      SpearLv2_Long_Glow_05: -1557408386
+      SpearLv2_Long_Glow_06: -1459767401
+      SpearLv2_Long_Glow_07: -600733480
+      SpearLv2_Long_Glow_08: -1457314661
+      SpearLv2_Long_Glow_09: -1721736425
+      SpearLv2_Long_Glow_10: 7841146189214035384
+      SpearLv2_Long_Glow_11: 4766441037395823125
+      SpearLv2_Long_Glow_12: -1373670540248983377
+      SpearLv2_Long_Glow_13: -3245864690173919503
+      SpearLv2_Long_Glow_14: -4070967095648431739
+      SpearLv2_Long_Glow_15: -8850945558459717185
+      SpearLv2_Long_Glow_16: -2731862858618434701
+      SpearLv2_Long_Glow_17: -6219091137046350421
+      SpearLv2_Long_Glow_18: 7166582065210509407
+      SpearLv2_Long_Glow_19: -8583358336369328394
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

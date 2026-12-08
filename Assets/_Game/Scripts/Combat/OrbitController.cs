@@ -15,7 +15,7 @@ public class OrbitController : MonoBehaviour
     private void Update()
     {
         // Nếu không có quả nào thì không làm gì cả
-        if (currentFireballCount <= 0 || activeFireballs.Count == 0) return;
+        if (!GameManager.AllowsGameplay || currentFireballCount <= 0 || activeFireballs.Count == 0) return;
 
         float angleStep = 360f / currentFireballCount; // Chia đều khoảng cách góc giữa các quả
 
@@ -49,5 +49,6 @@ public class OrbitController : MonoBehaviour
             }
             activeFireballs.Add(newFireball);
         }
+        GetComponent<SkillAscension>()?.RefreshOrbs(activeFireballs);
     }
 }

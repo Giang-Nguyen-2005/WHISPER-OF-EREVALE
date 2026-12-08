@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 868b604f791b05140aa75b110cd36d56, type: 3}
+  m_Name: SpearAscensionUpgrade
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeID: spear_ascension
+  upgradeName: Echo Lance
+  icon: {fileID: 446481657, guid: afd9184a2d80cde429b767ab44043f19, type: 3}
+  modifier: {fileID: 11400000, guid: e29983122440a3146abdbbce27c230c2, type: 2}
+  requiredUpgradeID: 
+  maxLevel: 5
+  valuesPerLevel:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  descriptionsPerLevel:
+  - Thrust damage 60 > 80. Marked targets still detonate and grant guard. Cooldown
+    3s.
+  - 'Long Lance: reach 3 > 4.5 units; damage 80 > 90.'
+  - 'Triple Lance: three piercing rays. Each enemy takes one hit per cast. Damage
+    90 > 100.'
+  - 'Grand Lance: reach 4.5 > 6 units, wider thrusts. Damage 100 > 110.'
+  - 'Sky Lance: every 3 successful thrusts summon a lance from above for 140 area
+    damage. Thrust damage 110 > 120.'

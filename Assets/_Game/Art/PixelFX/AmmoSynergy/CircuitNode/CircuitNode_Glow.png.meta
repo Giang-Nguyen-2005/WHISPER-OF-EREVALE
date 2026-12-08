@@ -1,0 +1,581 @@
+fileFormatVersion: 2
+guid: 8ca064db83885f3418781eb7ebc522ab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6128367031444808432
+    second: CircuitNode_Glow_0
+  - first:
+      213: 752083073377789583
+    second: CircuitNode_Glow_1
+  - first:
+      213: 2300304441756507820
+    second: CircuitNode_Glow_2
+  - first:
+      213: 7918267810447954515
+    second: CircuitNode_Glow_3
+  - first:
+      213: -2105414526899593642
+    second: CircuitNode_Glow_4
+  - first:
+      213: -3048692658851690312
+    second: CircuitNode_Glow_5
+  - first:
+      213: -4963106476396403238
+    second: CircuitNode_Glow_6
+  - first:
+      213: 6831895476227238423
+    second: CircuitNode_Glow_7
+  - first:
+      213: 7801392617421655079
+    second: CircuitNode_Glow_8
+  - first:
+      213: 5857844771302315983
+    second: CircuitNode_Glow_9
+  - first:
+      213: -6077347626977435728
+    second: CircuitNode_Glow_10
+  - first:
+      213: -5829136895266263728
+    second: CircuitNode_Glow_11
+  - first:
+      213: -3452144791669082004
+    second: CircuitNode_Glow_12
+  - first:
+      213: -4210544079971399137
+    second: CircuitNode_Glow_13
+  - first:
+      213: -5157109828787708779
+    second: CircuitNode_Glow_14
+  - first:
+      213: -5892810166583937338
+    second: CircuitNode_Glow_15
+  - first:
+      213: 9141147928871284421
+    second: CircuitNode_Glow_16
+  - first:
+      213: -6111604748650936305
+    second: CircuitNode_Glow_17
+  - first:
+      213: -4638304888772054429
+    second: CircuitNode_Glow_18
+  - first:
+      213: -3250593145176857559
+    second: CircuitNode_Glow_19
+  - first:
+      213: -1849101253276393871
+    second: CircuitNode_Glow_20
+  - first:
+      213: -6281339200878332196
+    second: CircuitNode_Glow_21
+  - first:
+      213: 4601902662873616131
+    second: CircuitNode_Glow_22
+  - first:
+      213: -7434195094327639355
+    second: CircuitNode_Glow_23
+  - first:
+      213: -3208312278293447973
+    second: CircuitNode_Glow_24
+  - first:
+      213: 3137559057189018344
+    second: CircuitNode_Glow_25
+  - first:
+      213: -457384363215817814
+    second: CircuitNode_Glow_26
+  - first:
+      213: -4886623609813985793
+    second: CircuitNode_Glow_27
+  - first:
+      213: 8926537710843963520
+    second: CircuitNode_Glow_28
+  - first:
+      213: 5957203589633911643
+    second: CircuitNode_Glow_29
+  - first:
+      213: -7621347599984861875
+    second: CircuitNode_Glow_30
+  - first:
+      213: -7878547444956338511
+    second: CircuitNode_Glow_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CircuitNode_Glow_10
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf527d488ce8aba0800000000000000
+      internalID: -6077347626977435728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitNode_Glow_11
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05de78ab0eeba1fa0800000000000000
+      internalID: -5829136895266263728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitNode_Glow_12
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c68795b2a948710d0800000000000000
+      internalID: -3452144791669082004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitNode_Glow_13
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a4e2ab7742195c0800000000000000
+      internalID: -4210544079971399137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitNode_Glow_14
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59cde6b2fe34e68b0800000000000000
+      internalID: -5157109828787708779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitNode_Glow_15
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c634fbff58883ea0800000000000000
+      internalID: -5892810166583937338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitNode_Glow_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 138fdfc729a31394d84d7c4b7a9c1a07
+      internalID: 906749809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitNode_Glow_01
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a6f18aa237d5474a8b55dc2775b5646
+      internalID: 1177110730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitNode_Glow_02
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a7a3cf325333fb4a8e0ee6949344930
+      internalID: 20841163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitNode_Glow_03
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31d3b2292655cfa4e9961cebb2956cda
+      internalID: 1550013544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitNode_Glow_04
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc2c86f262d0b6a4c87ed2e38719e150
+      internalID: -859073283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitNode_Glow_05
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 617e2c3228ff3e942a49faf7f1b07bf5
+      internalID: -116154135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitNode_Glow_06
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00861320449c26c4c9d24927feeda5c3
+      internalID: -1546364889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitNode_Glow_07
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf4659cd0043209408f1dcd4664bfa19
+      internalID: 1525140042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitNode_Glow_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba20ab237553aea439f928562942aeeb
+      internalID: -1704929763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitNode_Glow_09
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22490ee08099fac4bb534ca5d2ddf157
+      internalID: 1078012752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: df4c555b50f5a384fa60be26abb48005
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CircuitNode_Glow_00: 906749809
+      CircuitNode_Glow_01: 1177110730
+      CircuitNode_Glow_02: 20841163
+      CircuitNode_Glow_03: 1550013544
+      CircuitNode_Glow_04: -859073283
+      CircuitNode_Glow_05: -116154135
+      CircuitNode_Glow_06: -1546364889
+      CircuitNode_Glow_07: 1525140042
+      CircuitNode_Glow_08: -1704929763
+      CircuitNode_Glow_09: 1078012752
+      CircuitNode_Glow_10: -6077347626977435728
+      CircuitNode_Glow_11: -5829136895266263728
+      CircuitNode_Glow_12: -3452144791669082004
+      CircuitNode_Glow_13: -4210544079971399137
+      CircuitNode_Glow_14: -5157109828787708779
+      CircuitNode_Glow_15: -5892810166583937338
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

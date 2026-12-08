@@ -1,0 +1,1781 @@
+fileFormatVersion: 2
+guid: 625ef9bffe0ec794aa35fd84fe6cae24
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1675562992147004640
+    second: EclipseArchon_Phase2_Float_0
+  - first:
+      213: -5867573142463222857
+    second: EclipseArchon_Phase2_Float_1
+  - first:
+      213: -76655911310772876
+    second: EclipseArchon_Phase2_Float_2
+  - first:
+      213: 2088036806187982052
+    second: EclipseArchon_Phase2_Float_3
+  - first:
+      213: -5237850351671555136
+    second: EclipseArchon_Phase2_Float_4
+  - first:
+      213: 7505638733561665873
+    second: EclipseArchon_Phase2_Float_5
+  - first:
+      213: 7967616940124521983
+    second: EclipseArchon_Phase2_Float_6
+  - first:
+      213: 4424788811541849469
+    second: EclipseArchon_Phase2_Float_7
+  - first:
+      213: 1554212276091390331
+    second: EclipseArchon_Phase2_Float_8
+  - first:
+      213: -3900954650866175688
+    second: EclipseArchon_Phase2_Float_9
+  - first:
+      213: 3402908040521286330
+    second: EclipseArchon_Phase2_Float_10
+  - first:
+      213: 7711025158182908838
+    second: EclipseArchon_Phase2_Float_11
+  - first:
+      213: -8232112397933174359
+    second: EclipseArchon_Phase2_Float_12
+  - first:
+      213: -2008918539162085492
+    second: EclipseArchon_Phase2_Float_13
+  - first:
+      213: -426412345663766991
+    second: EclipseArchon_Phase2_Float_14
+  - first:
+      213: 5740649747297124004
+    second: EclipseArchon_Phase2_Float_15
+  - first:
+      213: -5952838468232523417
+    second: EclipseArchon_Phase2_Float_16
+  - first:
+      213: 1044261031296855476
+    second: EclipseArchon_Phase2_Float_17
+  - first:
+      213: 6137209713119312344
+    second: EclipseArchon_Phase2_Float_18
+  - first:
+      213: -7695362863376919486
+    second: EclipseArchon_Phase2_Float_19
+  - first:
+      213: 6374443017118261008
+    second: EclipseArchon_Phase2_Float_20
+  - first:
+      213: 3780241878845046946
+    second: EclipseArchon_Phase2_Float_21
+  - first:
+      213: 5784348474221394
+    second: EclipseArchon_Phase2_Float_22
+  - first:
+      213: -4038616189151110700
+    second: EclipseArchon_Phase2_Float_23
+  - first:
+      213: 6562590364620060134
+    second: EclipseArchon_Phase2_Float_24
+  - first:
+      213: 5205838652221452759
+    second: EclipseArchon_Phase2_Float_25
+  - first:
+      213: 5326181681667657699
+    second: EclipseArchon_Phase2_Float_26
+  - first:
+      213: -1926206266827512961
+    second: EclipseArchon_Phase2_Float_27
+  - first:
+      213: 5991103499959478760
+    second: EclipseArchon_Phase2_Float_28
+  - first:
+      213: -7360232876934150699
+    second: EclipseArchon_Phase2_Float_29
+  - first:
+      213: -6714497611365992012
+    second: EclipseArchon_Phase2_Float_30
+  - first:
+      213: -3429420767642632984
+    second: EclipseArchon_Phase2_Float_31
+  - first:
+      213: -5045421267817555791
+    second: EclipseArchon_Phase2_Float_32
+  - first:
+      213: 2348856626407576337
+    second: EclipseArchon_Phase2_Float_33
+  - first:
+      213: -8246228514983282246
+    second: EclipseArchon_Phase2_Float_34
+  - first:
+      213: 3442578805778375567
+    second: EclipseArchon_Phase2_Float_35
+  - first:
+      213: 4626941124024531504
+    second: EclipseArchon_Phase2_Float_36
+  - first:
+      213: 7794692653766542634
+    second: EclipseArchon_Phase2_Float_37
+  - first:
+      213: -2552911468088185700
+    second: EclipseArchon_Phase2_Float_38
+  - first:
+      213: -929234144579961783
+    second: EclipseArchon_Phase2_Float_39
+  - first:
+      213: -5894407668241554671
+    second: EclipseArchon_Phase2_Float_40
+  - first:
+      213: 7672729289154958008
+    second: EclipseArchon_Phase2_Float_41
+  - first:
+      213: 8011319277782523441
+    second: EclipseArchon_Phase2_Float_42
+  - first:
+      213: -4140314535556291445
+    second: EclipseArchon_Phase2_Float_43
+  - first:
+      213: -8281770998977454721
+    second: EclipseArchon_Phase2_Float_44
+  - first:
+      213: 3532798159288837394
+    second: EclipseArchon_Phase2_Float_45
+  - first:
+      213: -8189690423229578587
+    second: EclipseArchon_Phase2_Float_46
+  - first:
+      213: 2456686260171260001
+    second: EclipseArchon_Phase2_Float_47
+  - first:
+      213: -7632692333286170584
+    second: EclipseArchon_Phase2_Float_48
+  - first:
+      213: 9160692610934646360
+    second: EclipseArchon_Phase2_Float_49
+  - first:
+      213: 3283968775198413072
+    second: EclipseArchon_Phase2_Float_50
+  - first:
+      213: -3981021936580849574
+    second: EclipseArchon_Phase2_Float_51
+  - first:
+      213: -3577019748056883262
+    second: EclipseArchon_Phase2_Float_52
+  - first:
+      213: 4162404407509176525
+    second: EclipseArchon_Phase2_Float_53
+  - first:
+      213: -4847720214376531904
+    second: EclipseArchon_Phase2_Float_54
+  - first:
+      213: -3551548923962341953
+    second: EclipseArchon_Phase2_Float_55
+  - first:
+      213: -944397181406286048
+    second: EclipseArchon_Phase2_Float_56
+  - first:
+      213: 2265145767527287283
+    second: EclipseArchon_Phase2_Float_57
+  - first:
+      213: -671856462375640441
+    second: EclipseArchon_Phase2_Float_58
+  - first:
+      213: 6177163138662005931
+    second: EclipseArchon_Phase2_Float_59
+  - first:
+      213: 8326628504969689091
+    second: EclipseArchon_Phase2_Float_60
+  - first:
+      213: 5414716924475775378
+    second: EclipseArchon_Phase2_Float_61
+  - first:
+      213: -4232867837538650667
+    second: EclipseArchon_Phase2_Float_62
+  - first:
+      213: -7303040015447797668
+    second: EclipseArchon_Phase2_Float_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_0_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e48fba173d30ae246b9c868586902c96
+      internalID: 1352006403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_0_01
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab952952767e7fa4684d6ab34d5a3003
+      internalID: 94690431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_0_02
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1d7043f6e4f3834e8009345e6707f40
+      internalID: -671211406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_0_03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5511aa0fe6e8c2644b476b1edb55b329
+      internalID: 1134053094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_0_04
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c29130a187228574badf2fa83ec62195
+      internalID: 2026444336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_0_05
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21bf61b75652855479fc8c586fba42d1
+      internalID: 1839742642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_0_06
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47f2329295920914884e364e7e805644
+      internalID: -360487878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_0_07
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb6d863d6a965fa49b526e825399b396
+      internalID: 1767097296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_0_08
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94336e6c4edc0104dab20fa95b12df25
+      internalID: -577665211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_0_09
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6d23102f1815d84dae4226f8231c3d6
+      internalID: 585283338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_0_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fa8d227dfd7f0b4b8562f4e2ea6207f
+      internalID: -1012219401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_0_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1580f0ca7729d4044b6ef2ba398d46c0
+      internalID: 797779149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_0_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94e0b563fc416a742a3e6a9c1835ba71
+      internalID: -2063339951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_0_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a4196a154393f64b98a43593c29b0ef
+      internalID: -529807863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_0_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07a58c5eaa3f8574d8275a2d336d4ed5
+      internalID: 538116576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_0_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 929d22a176db5904f86d8218ff578dbc
+      internalID: 176817790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_1_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5f6e4f021496e14b9a6b01605a01553
+      internalID: -50205239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_1_01
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 660f8c03dd374214a9a5c92014ad9236
+      internalID: -1231250392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_1_02
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a527d1445dd2c7144b64fdf51d403bc3
+      internalID: 2062994354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_1_03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18502cc0945ab9e47b6cba13e197380b
+      internalID: 242732153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_1_04
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cc8645e3d7c65047b6f977b7485abfe
+      internalID: 1977022896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_1_05
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 479bace4b2b997c418d6b53408e8c22a
+      internalID: -1965980646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_1_06
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c2278dc6c265424597436e711aeac22
+      internalID: -585455413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_1_07
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb0b29ed3275f0c4192d0eae92b47fcf
+      internalID: -506042064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_1_08
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6046bc2eea6d14c4a9abb7bd29ea308a
+      internalID: -550273760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_1_09
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1358149b4bc5f19479f66d8ca9759f94
+      internalID: -165558624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_1_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f01a2b9094ea39a48b900b06af8dcd53
+      internalID: 1760733448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_1_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b970b72548b21041bba6a4cfa1ca87e
+      internalID: -1374057102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_1_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9722e74e850b49d44b8dc23d39f50003
+      internalID: 1104663322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_1_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce1e19e4fe506e84e9c9649863dc88aa
+      internalID: -864442269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_1_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c34c9d8c5b2ad7f42854100f856bc2ee
+      internalID: 1411201507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_1_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c087fb074ca70d24a944618d520859db
+      internalID: -412612001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_2_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 361e9cba9d23f7e4f988ecd7a1a9915d
+      internalID: 1198307615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_2_01
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4532dbdc7da41c4490414b0aca7f2ca
+      internalID: -792744723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_2_02
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8eb9b150b5a71846b3198855fb53c15
+      internalID: -1647400936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_2_03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82c2783f6fc7dee439aa74e8ec71afe6
+      internalID: 440637887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_2_04
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e9b975cc8b234f42a1628adb8280ae6
+      internalID: -758320295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_2_05
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a997285bc7b27b43931b09cde3307c7
+      internalID: -784066828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_2_06
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00a6ad3464572a24d84328885d2d614a
+      internalID: -1043424910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_2_07
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a216c9041ace79c45b44b1e9f02fc96f
+      internalID: 1845673317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_2_08
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 545e0d8beb4f55d47ad3d90af47c6ae0
+      internalID: 1497397707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_2_09
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fbb8ad829a96c442a5c2a17fade3a55
+      internalID: -840811927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_2_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ea281e1ab5ad98409a2eebe8cb883c6
+      internalID: -1456387508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_2_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df09e7eae8867ad41940f7da907f3884
+      internalID: 794435515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_2_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41f089aa40f2bfa41859f232ce6e6634
+      internalID: 374174433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_2_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c80968ace0b59fb43a5d0e9c6694f6e8
+      internalID: 1315350611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_2_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88a9126320537534ea7ea2f7b9945204
+      internalID: -1812800441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_2_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4f965f491021104da2ccc616dacf816
+      internalID: -515997348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_3_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a356ccc353e7077439064e7c5804c86b
+      internalID: 769897709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_3_01
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91c0c92f72719324fb121c3398c58bf7
+      internalID: -304071928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_3_02
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c941ddbd8d24a6a429bdd9597f977d8b
+      internalID: 1694394953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_3_03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fed5fcad3c3bd540bc0032fd9ffd31f
+      internalID: 1131498849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_3_04
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02061d7ed06c5914f88a2afe503dde74
+      internalID: -2069375733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_3_05
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1a6607fdaf6da64e846cb5dcdd75da6
+      internalID: -487903759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_3_06
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 854f7bd13c3994941b20a5ae85748662
+      internalID: 1418908078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_3_07
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45fff0e9a8507a54b8f7d725459f2578
+      internalID: -1254645491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_3_08
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 124b218a80385914e96dc149a07f48e6
+      internalID: 911265145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_3_09
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57ceb539875815a479f62c2b3b6bfb9b
+      internalID: -1337889975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_3_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29435f5e076f7484c8c211a1fdc0c1b9
+      internalID: 913485977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_3_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 157ca0a851ce80441bd662fcf39cc57b
+      internalID: -869703622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_3_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a675ed7038f758345b54b7516b1c8500
+      internalID: 1128201422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_3_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f0973d4d72844946a5093d493e53001
+      internalID: -1440823884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_3_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fa1b3459d3dacc4ab586fcbe4ad84c7
+      internalID: -740082876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EclipseArchon_Phase2_Float_3_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8848e8cd0e2ddb488dbcd9f5415b1a5
+      internalID: 2082955625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b88f4cee1fe56684aadefcc62f4ad242
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EclipseArchon_Phase2_Float_0_00: 1352006403
+      EclipseArchon_Phase2_Float_0_01: 94690431
+      EclipseArchon_Phase2_Float_0_02: -671211406
+      EclipseArchon_Phase2_Float_0_03: 1134053094
+      EclipseArchon_Phase2_Float_0_04: 2026444336
+      EclipseArchon_Phase2_Float_0_05: 1839742642
+      EclipseArchon_Phase2_Float_0_06: -360487878
+      EclipseArchon_Phase2_Float_0_07: 1767097296
+      EclipseArchon_Phase2_Float_0_08: -577665211
+      EclipseArchon_Phase2_Float_0_09: 585283338
+      EclipseArchon_Phase2_Float_0_10: -1012219401
+      EclipseArchon_Phase2_Float_0_11: 797779149
+      EclipseArchon_Phase2_Float_0_12: -2063339951
+      EclipseArchon_Phase2_Float_0_13: -529807863
+      EclipseArchon_Phase2_Float_0_14: 538116576
+      EclipseArchon_Phase2_Float_0_15: 176817790
+      EclipseArchon_Phase2_Float_1_00: -50205239
+      EclipseArchon_Phase2_Float_1_01: -1231250392
+      EclipseArchon_Phase2_Float_1_02: 2062994354
+      EclipseArchon_Phase2_Float_1_03: 242732153
+      EclipseArchon_Phase2_Float_1_04: 1977022896
+      EclipseArchon_Phase2_Float_1_05: -1965980646
+      EclipseArchon_Phase2_Float_1_06: -585455413
+      EclipseArchon_Phase2_Float_1_07: -506042064
+      EclipseArchon_Phase2_Float_1_08: -550273760
+      EclipseArchon_Phase2_Float_1_09: -165558624
+      EclipseArchon_Phase2_Float_1_10: 1760733448
+      EclipseArchon_Phase2_Float_1_11: -1374057102
+      EclipseArchon_Phase2_Float_1_12: 1104663322
+      EclipseArchon_Phase2_Float_1_13: -864442269
+      EclipseArchon_Phase2_Float_1_14: 1411201507
+      EclipseArchon_Phase2_Float_1_15: -412612001
+      EclipseArchon_Phase2_Float_2_00: 1198307615
+      EclipseArchon_Phase2_Float_2_01: -792744723
+      EclipseArchon_Phase2_Float_2_02: -1647400936
+      EclipseArchon_Phase2_Float_2_03: 440637887
+      EclipseArchon_Phase2_Float_2_04: -758320295
+      EclipseArchon_Phase2_Float_2_05: -784066828
+      EclipseArchon_Phase2_Float_2_06: -1043424910
+      EclipseArchon_Phase2_Float_2_07: 1845673317
+      EclipseArchon_Phase2_Float_2_08: 1497397707
+      EclipseArchon_Phase2_Float_2_09: -840811927
+      EclipseArchon_Phase2_Float_2_10: -1456387508
+      EclipseArchon_Phase2_Float_2_11: 794435515
+      EclipseArchon_Phase2_Float_2_12: 374174433
+      EclipseArchon_Phase2_Float_2_13: 1315350611
+      EclipseArchon_Phase2_Float_2_14: -1812800441
+      EclipseArchon_Phase2_Float_2_15: -515997348
+      EclipseArchon_Phase2_Float_3_00: 769897709
+      EclipseArchon_Phase2_Float_3_01: -304071928
+      EclipseArchon_Phase2_Float_3_02: 1694394953
+      EclipseArchon_Phase2_Float_3_03: 1131498849
+      EclipseArchon_Phase2_Float_3_04: -2069375733
+      EclipseArchon_Phase2_Float_3_05: -487903759
+      EclipseArchon_Phase2_Float_3_06: 1418908078
+      EclipseArchon_Phase2_Float_3_07: -1254645491
+      EclipseArchon_Phase2_Float_3_08: 911265145
+      EclipseArchon_Phase2_Float_3_09: -1337889975
+      EclipseArchon_Phase2_Float_3_10: 913485977
+      EclipseArchon_Phase2_Float_3_11: -869703622
+      EclipseArchon_Phase2_Float_3_12: 1128201422
+      EclipseArchon_Phase2_Float_3_13: -1440823884
+      EclipseArchon_Phase2_Float_3_14: -740082876
+      EclipseArchon_Phase2_Float_3_15: 2082955625
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

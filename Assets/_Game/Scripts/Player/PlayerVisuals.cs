@@ -16,10 +16,12 @@ public class PlayerVisuals : MonoBehaviour
 
     void Update()
     {
-        if (playerAnimator == null) return;
+        if (playerAnimator == null || !GameManager.AllowsGameplay) return;
 
         Vector2 moveInput = player.inputHandler.moveInput;
         Vector2 lookDir = player.movement.lastDirection; 
+        if (player.combat.currentWeapon is SpearWeapon spear && spear.IsArcaneThrustActive)
+            lookDir = spear.ThrustDirection;
         float speed = moveInput.magnitude * player.movement.currentSpeed;
 
         playerAnimator.SetFloat("Speed", speed, 0.03f, Time.deltaTime);
@@ -47,5 +49,12 @@ public class PlayerVisuals : MonoBehaviour
     public void TriggerShoot() => playerAnimator.SetTrigger("TriggerShoot");
     public void SetShootBool(bool isShooting) => playerAnimator.SetBool("Shoot", isShooting);
     public void SetReloadBool(bool isReloading) => playerAnimator.SetBool("isReloading", isReloading);
+    public void CancelWeaponActions()
+    {
+        playerAnimator.ResetTrigger("Attack");
+        playerAnimator.ResetTrigger("TriggerShoot");
+        playerAnimator.SetBool("Shoot", false);
+        playerAnimator.SetBool("isReloading", false);
+    }
     public void UpdateWeaponAnimation(int id) => playerAnimator.SetInteger("WeaponType", id);
 }

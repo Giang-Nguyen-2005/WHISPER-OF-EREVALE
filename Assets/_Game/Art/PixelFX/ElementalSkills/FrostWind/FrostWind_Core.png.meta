@@ -1,0 +1,617 @@
+fileFormatVersion: 2
+guid: 57f1d14e027adee4faec29363bba8241
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8784077908958217385
+    second: FrostWind_Core_0
+  - first:
+      213: 3685340653682909162
+    second: FrostWind_Core_1
+  - first:
+      213: 55860567810283267
+    second: FrostWind_Core_2
+  - first:
+      213: 354409548962079109
+    second: FrostWind_Core_3
+  - first:
+      213: 3744144761396470276
+    second: FrostWind_Core_4
+  - first:
+      213: -8379391765740082680
+    second: FrostWind_Core_5
+  - first:
+      213: -6319014956480751667
+    second: FrostWind_Core_6
+  - first:
+      213: -424929413713074641
+    second: FrostWind_Core_7
+  - first:
+      213: 1578080317839660001
+    second: FrostWind_Core_8
+  - first:
+      213: -7431668811497873301
+    second: FrostWind_Core_9
+  - first:
+      213: 5925091981069353766
+    second: FrostWind_Core_10
+  - first:
+      213: 7040500543396099110
+    second: FrostWind_Core_11
+  - first:
+      213: 6095060307464412914
+    second: FrostWind_Core_12
+  - first:
+      213: -6808976699534478551
+    second: FrostWind_Core_13
+  - first:
+      213: 6130653997602717500
+    second: FrostWind_Core_14
+  - first:
+      213: 1698368272882497640
+    second: FrostWind_Core_15
+  - first:
+      213: -2583184946789401068
+    second: FrostWind_Core_16
+  - first:
+      213: 3879307624355715775
+    second: FrostWind_Core_17
+  - first:
+      213: -5019638659569579687
+    second: FrostWind_Core_18
+  - first:
+      213: 6361623610387410865
+    second: FrostWind_Core_19
+  - first:
+      213: -1888646889713831404
+    second: FrostWind_Core_20
+  - first:
+      213: -1913846024208145953
+    second: FrostWind_Core_21
+  - first:
+      213: 2117283166269965135
+    second: FrostWind_Core_22
+  - first:
+      213: -8383106513732231824
+    second: FrostWind_Core_23
+  - first:
+      213: -3810903061383507922
+    second: FrostWind_Core_24
+  - first:
+      213: 5096104553259645190
+    second: FrostWind_Core_25
+  - first:
+      213: -3838789898123195952
+    second: FrostWind_Core_26
+  - first:
+      213: 3988081826695405531
+    second: FrostWind_Core_27
+  - first:
+      213: -3635106793312765060
+    second: FrostWind_Core_28
+  - first:
+      213: -3247713866340306025
+    second: FrostWind_Core_29
+  - first:
+      213: -8601426162021171032
+    second: FrostWind_Core_30
+  - first:
+      213: 9149131709790337995
+    second: FrostWind_Core_31
+  - first:
+      213: 7240884271226930503
+    second: FrostWind_Core_32
+  - first:
+      213: 6514758337343298605
+    second: FrostWind_Core_33
+  - first:
+      213: 8093416091270581328
+    second: FrostWind_Core_34
+  - first:
+      213: 707406925315995350
+    second: FrostWind_Core_35
+  - first:
+      213: -3560365974361985702
+    second: FrostWind_Core_36
+  - first:
+      213: 5132724703734659470
+    second: FrostWind_Core_37
+  - first:
+      213: 337592624752685421
+    second: FrostWind_Core_38
+  - first:
+      213: -8540219114278678244
+    second: FrostWind_Core_39
+  - first:
+      213: 7176453091419868583
+    second: FrostWind_Core_40
+  - first:
+      213: -6466137627275683078
+    second: FrostWind_Core_41
+  - first:
+      213: -7119297287575800509
+    second: FrostWind_Core_42
+  - first:
+      213: -2050575352844518694
+    second: FrostWind_Core_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FrostWind_Core_10
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6238729a3c72a3250800000000000000
+      internalID: 5925091981069353766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Core_11
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624b11a21f1e4b160800000000000000
+      internalID: 7040500543396099110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Core_12
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fedffe7e01069450800000000000000
+      internalID: 6095060307464412914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Core_13
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923f55c64c7a181a0800000000000000
+      internalID: -6808976699534478551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Core_14
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f30f74455741550800000000000000
+      internalID: 6130653997602717500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Core_15
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 0
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86874f222f0d19710800000000000000
+      internalID: 1698368272882497640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Core_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c61070d8f5c910e42822d65d1932bed5
+      internalID: -1631109616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Core_01
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 160
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90b77d306995e074791f1c6a6d1a1401
+      internalID: -99248634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Core_02
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 160
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b86fdce03b6e6ed4e901e33065876674
+      internalID: -1582821828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Core_03
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 160
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de2c601231a3f894990390b019274ce7
+      internalID: -250046498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Core_04
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 160
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90076b3cba5b9164f8e51e881db77a3b
+      internalID: 1567168484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Core_05
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 160
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2dec11e0ff7ab043b2ab95d89a46a60
+      internalID: -1798470036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Core_06
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 160
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba1b0440dd00408469317c5846977bbd
+      internalID: -218969528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Core_07
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 160
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64bf6514ac006c6439848f2a1c0c90dc
+      internalID: 1973696250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Core_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef0780e0fb379af409fbc452a6f79bde
+      internalID: 1593033083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Core_09
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c323febbc2e5dc4994ac56b479bb33b
+      internalID: -283718655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c08e44edc22ea7e499cb3040baf6689e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FrostWind_Core_00: -1631109616
+      FrostWind_Core_01: -99248634
+      FrostWind_Core_02: -1582821828
+      FrostWind_Core_03: -250046498
+      FrostWind_Core_04: 1567168484
+      FrostWind_Core_05: -1798470036
+      FrostWind_Core_06: -218969528
+      FrostWind_Core_07: 1973696250
+      FrostWind_Core_08: 1593033083
+      FrostWind_Core_09: -283718655
+      FrostWind_Core_10: 5925091981069353766
+      FrostWind_Core_11: 7040500543396099110
+      FrostWind_Core_12: 6095060307464412914
+      FrostWind_Core_13: -6808976699534478551
+      FrostWind_Core_14: 6130653997602717500
+      FrostWind_Core_15: 1698368272882497640
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

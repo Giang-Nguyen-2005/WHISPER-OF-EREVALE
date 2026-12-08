@@ -1,0 +1,316 @@
+{
+  "version": 2,
+  "bossId": "blight-matriarch",
+  "bossName": "Blight Matriarch — Mẫu Trùng Độc Kết",
+  "phase2FormName": "Apex Winged Brood-Queen — Trùng Hậu Hóa Dực",
+  "archetype": "Non-Humanoid 8-Legged Arachnid → 4-Winged Hovering Brood-Queen Survival Boss",
+  "artStyle": "Octopath Traveler II inspired top-down pixel art",
+  "cellSize": {
+    "w": 128,
+    "h": 128
+  },
+  "pivot": {
+    "x": 64,
+    "y": 96
+  },
+  "ppu": 32,
+  "directions": [
+    "South",
+    "North",
+    "East",
+    "West"
+  ],
+  "phase2Transformation": {
+    "hpThresholdRatio": 0.5,
+    "transformClip": "Phase2Transform",
+    "renderMode": "full-phase2-sprite-sheets",
+    "newSkills": [
+      "Cluster Venom Spit (Splits into 6 ChitinSpines + MutagenPool)",
+      "Homing BroodMite Swarm",
+      "2-Part Winged Blitz leaving MutagenPool Trails + 16-Spine Nova"
+    ]
+  },
+  "clips": {
+    "Idle": {
+      "image": "BlightMatriarch_Idle.png",
+      "metadata": "BlightMatriarch_Idle.json",
+      "frameCount": 16,
+      "fps": 16,
+      "duration": 1,
+      "loop": true,
+      "impactFrame": null,
+      "sheet": {
+        "w": 2048,
+        "h": 512,
+        "columns": 16,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "Predatory idle (P1: grounded 8-legged arachnid; P2: hovering 4-winged Brood-Queen with twin stingers)",
+      "phase2Image": "BlightMatriarch_Phase2_Idle.png"
+    },
+    "Skitter": {
+      "image": "BlightMatriarch_Skitter.png",
+      "metadata": "BlightMatriarch_Skitter.json",
+      "frameCount": 16,
+      "fps": 16,
+      "duration": 1,
+      "loop": true,
+      "impactFrame": null,
+      "sheet": {
+        "w": 2048,
+        "h": 512,
+        "columns": 16,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "Arena pursuit (P1: 8-legged alternating tripod skitter; P2: rapid winged hover-dart)",
+      "phase2Image": "BlightMatriarch_Phase2_Skitter.png"
+    },
+    "SpitWindup": {
+      "image": "BlightMatriarch_SpitWindup.png",
+      "metadata": "BlightMatriarch_SpitWindup.json",
+      "frameCount": 18,
+      "fps": 30,
+      "duration": 0.6,
+      "loop": false,
+      "impactFrame": null,
+      "sheet": {
+        "w": 2304,
+        "h": 512,
+        "columns": 18,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "Telegraphs ranged spit / brood-hatch (P1: rears thorax & cocks stinger; P2: spreads 4 wings & cocks twin stingers)",
+      "phase2Image": "BlightMatriarch_Phase2_SpitWindup.png"
+    },
+    "SpitCast": {
+      "image": "BlightMatriarch_SpitCast.png",
+      "metadata": "BlightMatriarch_SpitCast.json",
+      "frameCount": 16,
+      "fps": 30,
+      "duration": 0.5333333333333333,
+      "loop": false,
+      "impactFrame": 3,
+      "sheet": {
+        "w": 2048,
+        "h": 512,
+        "columns": 16,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "Launches ranged payload at impactFrame=3 (P1: Acid Venom Globs; P2: Spine-Splitting Cluster Globs / Homing BroodMite Swarm)",
+      "phase2Image": "BlightMatriarch_Phase2_SpitCast.png"
+    },
+    "LungeWindup": {
+      "image": "BlightMatriarch_LungeWindup.png",
+      "metadata": "BlightMatriarch_LungeWindup.json",
+      "frameCount": 20,
+      "fps": 30,
+      "duration": 0.6666666666666666,
+      "loop": false,
+      "impactFrame": null,
+      "sheet": {
+        "w": 2560,
+        "h": 512,
+        "columns": 20,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "Coils tight before explosive dash (P1: crosses bone pincers; P2: folds serrated wings back & locks twin barbs)",
+      "phase2Image": "BlightMatriarch_Phase2_LungeWindup.png"
+    },
+    "LungeDash": {
+      "image": "BlightMatriarch_LungeDash.png",
+      "metadata": "BlightMatriarch_LungeDash.json",
+      "frameCount": 16,
+      "fps": 30,
+      "duration": 0.5333333333333333,
+      "loop": false,
+      "impactFrame": 3,
+      "sheet": {
+        "w": 2048,
+        "h": 512,
+        "columns": 16,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "Explosive predatory blitz & Spine Nova at impactFrame=3 (P2: 2-part Winged Blitz leaving MutagenPool trails)",
+      "phase2Image": "BlightMatriarch_Phase2_LungeDash.png"
+    },
+    "Recovery": {
+      "image": "BlightMatriarch_Recovery.png",
+      "metadata": "BlightMatriarch_Recovery.json",
+      "frameCount": 16,
+      "fps": 30,
+      "duration": 0.5333333333333333,
+      "loop": false,
+      "impactFrame": null,
+      "sheet": {
+        "w": 2048,
+        "h": 512,
+        "columns": 16,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "Post-attack vulnerability: swollen glowing brood abdomen sags exposed with pulsing weakpoint flare",
+      "phase2Image": "BlightMatriarch_Phase2_Recovery.png"
+    },
+    "Death": {
+      "image": "BlightMatriarch_Death.png",
+      "metadata": "BlightMatriarch_Death.json",
+      "frameCount": 24,
+      "fps": 30,
+      "duration": 0.8,
+      "loop": false,
+      "impactFrame": null,
+      "sheet": {
+        "w": 3072,
+        "h": 512,
+        "columns": 24,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "Brood sac ruptures in toxic mist, limbs & wings crumple lifeless on the arena floor",
+      "phase2Image": "BlightMatriarch_Phase2_Death.png"
+    },
+    "Phase2Transform": {
+      "image": "BlightMatriarch_Phase2Transform.png",
+      "metadata": "BlightMatriarch_Phase2Transform.json",
+      "frameCount": 24,
+      "fps": 30,
+      "duration": 0.8,
+      "loop": false,
+      "impactFrame": 12,
+      "sheet": {
+        "w": 3072,
+        "h": 512,
+        "columns": 24,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "50% HP metamorphosis: dark chitin husk cracks & shatters at f12, unfurling the 4-winged Apex Brood-Queen"
+    }
+  },
+  "rangedVfx": {
+    "VenomGlob": {
+      "image": "BlightMatriarch_VenomGlob.png",
+      "metadata": "BlightMatriarch_VenomGlob.json",
+      "frameSize": {
+        "w": 24,
+        "h": 24
+      },
+      "frameCount": 8,
+      "fps": 16,
+      "duration": 0.5,
+      "loop": true,
+      "impactFrame": null,
+      "pivot": {
+        "x": 12,
+        "y": 12
+      },
+      "role": "Lobbed toxic lime-acid projectile (+X) that splashes into AcidPuddle (P2 splits into radial ChitinSpines!)"
+    },
+    "ChitinSpine": {
+      "image": "BlightMatriarch_ChitinSpine.png",
+      "metadata": "BlightMatriarch_ChitinSpine.json",
+      "frameSize": {
+        "w": 24,
+        "h": 16
+      },
+      "frameCount": 8,
+      "fps": 24,
+      "duration": 0.3333333333333333,
+      "loop": true,
+      "impactFrame": null,
+      "pivot": {
+        "x": 12,
+        "y": 8
+      },
+      "role": "High-speed bone-ivory & venom-tipped needle spike (+X) fired in radial bursts"
+    },
+    "AcidPuddle": {
+      "image": "BlightMatriarch_AcidPuddle.png",
+      "metadata": "BlightMatriarch_AcidPuddle.json",
+      "frameSize": {
+        "w": 80,
+        "h": 56
+      },
+      "frameCount": 24,
+      "fps": 24,
+      "duration": 1,
+      "loop": true,
+      "impactFrame": null,
+      "pivot": {
+        "x": 40,
+        "y": 28
+      },
+      "role": "Translucent bubbling toxic acid ground hazard (Phase 1 zoning pool, open visibility)"
+    },
+    "VenomSplash": {
+      "image": "BlightMatriarch_VenomSplash.png",
+      "metadata": "BlightMatriarch_VenomSplash.json",
+      "frameSize": {
+        "w": 40,
+        "h": 40
+      },
+      "frameCount": 12,
+      "fps": 30,
+      "duration": 0.4,
+      "loop": false,
+      "impactFrame": 2,
+      "pivot": {
+        "x": 20,
+        "y": 22
+      },
+      "role": "Crisp toxic acid splash & droplet burst when VenomGlob or BroodMite impacts"
+    },
+    "BroodMite": {
+      "image": "BlightMatriarch_BroodMite.png",
+      "metadata": "BlightMatriarch_BroodMite.json",
+      "frameSize": {
+        "w": 24,
+        "h": 24
+      },
+      "frameCount": 8,
+      "fps": 24,
+      "duration": 0.3333333333333333,
+      "loop": true,
+      "impactFrame": null,
+      "pivot": {
+        "x": 12,
+        "y": 12
+      },
+      "role": "Phase 2 Winged Brood-Queen homing hatchling (+X): fluttering toxic locust that tracks the player"
+    },
+    "MutagenPool": {
+      "image": "BlightMatriarch_MutagenPool.png",
+      "metadata": "BlightMatriarch_MutagenPool.json",
+      "frameSize": {
+        "w": 80,
+        "h": 56
+      },
+      "frameCount": 24,
+      "fps": 24,
+      "duration": 1,
+      "loop": true,
+      "impactFrame": null,
+      "pivot": {
+        "x": 40,
+        "y": 28
+      },
+      "role": "Phase 2 volatile violet-magenta mutagen hazard pool left by Cluster Spits & Winged Blitz dashes"
+    }
+  },
+  "preview": "preview.html"
+}

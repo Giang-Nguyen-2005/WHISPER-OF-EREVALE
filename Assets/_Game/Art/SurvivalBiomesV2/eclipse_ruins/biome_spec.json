@@ -1,0 +1,686 @@
+{
+  "biomeId": "EclipseRuins",
+  "title": "Stage 3 \u00b7 Eclipse Ruins v2 (T\u00e0n T\u00edch Nh\u1eadt Th\u1ef1c)",
+  "folder": "eclipse_ruins",
+  "stageIndex": 3,
+  "seed": 3187,
+  "macroCellTiles": 14,
+  "stampChancePercent": 56,
+  "microModulus": 280,
+  "weather": "embers",
+  "groundTint": [
+    0.92,
+    0.92,
+    0.98
+  ],
+  "propTint": [
+    0.96,
+    0.96,
+    1.0
+  ],
+  "terrainNames": [
+    "Obsidian Ash",
+    "Moon Flagstone",
+    "Eclipse Sanctuary"
+  ],
+  "noise": {
+    "t1Thresh": -0.28,
+    "t2Thresh": 0.19,
+    "t1Scale": 0.075,
+    "t2Scale": 0.085
+  },
+  "tilesets": {
+    "sheetA": "eclipse_ruins/tier1_on_tier0.png",
+    "sheetB": "eclipse_ruins/tier2_on_tier1.png"
+  },
+  "spawnProps": [
+    {
+      "prop": "eclipse_brazier",
+      "wx": -5.5,
+      "wy": -2.5
+    },
+    {
+      "prop": "eclipse_brazier",
+      "wx": 5.5,
+      "wy": -2.5
+    },
+    {
+      "prop": "pillar_short",
+      "wx": -6.7,
+      "wy": -3.0
+    },
+    {
+      "prop": "pillar_short",
+      "wx": 6.7,
+      "wy": -3.0
+    }
+  ],
+  "props": {
+    "pillar_tall": {
+      "file": "eclipse_ruins/pillar_tall.png",
+      "w": 14,
+      "h": 38,
+      "pivot": [
+        7,
+        37
+      ],
+      "colliderRadiusPx": 5,
+      "shadow": [
+        14,
+        6
+      ]
+    },
+    "pillar_cracked": {
+      "file": "eclipse_ruins/pillar_cracked.png",
+      "w": 14,
+      "h": 38,
+      "pivot": [
+        7,
+        37
+      ],
+      "colliderRadiusPx": 5,
+      "shadow": [
+        14,
+        6
+      ]
+    },
+    "pillar_med": {
+      "file": "eclipse_ruins/pillar_med.png",
+      "w": 14,
+      "h": 31,
+      "pivot": [
+        7,
+        30
+      ],
+      "colliderRadiusPx": 5,
+      "shadow": [
+        14,
+        6
+      ]
+    },
+    "pillar_short": {
+      "file": "eclipse_ruins/pillar_short.png",
+      "w": 14,
+      "h": 30,
+      "pivot": [
+        7,
+        29
+      ],
+      "colliderRadiusPx": 5,
+      "shadow": [
+        14,
+        6
+      ]
+    },
+    "rune_obelisk_blue": {
+      "file": "eclipse_ruins/rune_obelisk_blue.png",
+      "w": 16,
+      "h": 25,
+      "pivot": [
+        8,
+        24
+      ],
+      "colliderRadiusPx": 5,
+      "shadow": [
+        15,
+        6
+      ],
+      "light": {
+        "offsetY": -14,
+        "radiusPx": 52,
+        "color": [
+          92,
+          210,
+          255
+        ],
+        "alpha": 0.48
+      }
+    },
+    "rune_obelisk_grey": {
+      "file": "eclipse_ruins/rune_obelisk_grey.png",
+      "w": 16,
+      "h": 25,
+      "pivot": [
+        8,
+        24
+      ],
+      "colliderRadiusPx": 5,
+      "shadow": [
+        15,
+        6
+      ]
+    },
+    "eclipse_monolith": {
+      "file": "eclipse_ruins/eclipse_monolith.png",
+      "w": 52,
+      "h": 72,
+      "pivot": [
+        26,
+        68
+      ],
+      "colliderRadiusPx": 12,
+      "shadow": [
+        42,
+        12
+      ],
+      "light": {
+        "offsetY": -38,
+        "radiusPx": 68,
+        "color": [
+          182,
+          120,
+          255
+        ],
+        "alpha": 0.42
+      }
+    },
+    "stone_crag": {
+      "file": "eclipse_ruins/stone_crag.png",
+      "w": 48,
+      "h": 47,
+      "pivot": [
+        24,
+        43
+      ],
+      "colliderRadiusPx": 11,
+      "shadow": [
+        40,
+        12
+      ]
+    },
+    "stone_wide": {
+      "file": "eclipse_ruins/stone_wide.png",
+      "w": 44,
+      "h": 27,
+      "pivot": [
+        22,
+        24
+      ],
+      "colliderRadiusPx": 8,
+      "shadow": [
+        34,
+        10
+      ]
+    },
+    "stone_small": {
+      "file": "eclipse_ruins/stone_small.png",
+      "w": 23,
+      "h": 14,
+      "pivot": [
+        11,
+        12
+      ],
+      "colliderRadiusPx": 0,
+      "shadow": [
+        18,
+        6
+      ]
+    },
+    "urn_slate": {
+      "file": "eclipse_ruins/urn_slate.png",
+      "w": 12,
+      "h": 16,
+      "pivot": [
+        6,
+        15
+      ],
+      "colliderRadiusPx": 0,
+      "shadow": [
+        10,
+        4
+      ]
+    },
+    "ruin_chest": {
+      "file": "eclipse_ruins/ruin_chest.png",
+      "w": 16,
+      "h": 17,
+      "pivot": [
+        8,
+        16
+      ],
+      "colliderRadiusPx": 0,
+      "shadow": [
+        14,
+        5
+      ]
+    },
+    "skull_pile": {
+      "file": "eclipse_ruins/skull_pile.png",
+      "w": 16,
+      "h": 16,
+      "pivot": [
+        8,
+        15
+      ],
+      "colliderRadiusPx": 0,
+      "shadow": [
+        12,
+        4
+      ]
+    },
+    "eclipse_brazier": {
+      "file": "eclipse_ruins/eclipse_brazier.png",
+      "w": 24,
+      "h": 32,
+      "pivot": [
+        12,
+        31
+      ],
+      "colliderRadiusPx": 4,
+      "shadow": [
+        12,
+        5
+      ],
+      "light": {
+        "offsetY": -22,
+        "radiusPx": 66,
+        "color": [
+          255,
+          178,
+          86
+        ],
+        "alpha": 0.5
+      }
+    }
+  },
+  "microProps": [
+    "stone_small",
+    "urn_slate",
+    "skull_pile"
+  ],
+  "stamps": [
+    {
+      "name": "eclipse_altar",
+      "terrain": "land",
+      "items": [
+        {
+          "prop": "eclipse_monolith",
+          "dx": 0.0,
+          "dy": 0.0
+        },
+        {
+          "prop": "rune_obelisk_blue",
+          "dx": -2.0,
+          "dy": 0.7
+        },
+        {
+          "prop": "rune_obelisk_blue",
+          "dx": 2.0,
+          "dy": 0.7
+        },
+        {
+          "prop": "skull_pile",
+          "dx": 1.1,
+          "dy": 1.2
+        }
+      ]
+    },
+    {
+      "name": "colonnade_ruin",
+      "terrain": "land",
+      "items": [
+        {
+          "prop": "pillar_tall",
+          "dx": -1.7,
+          "dy": -0.3
+        },
+        {
+          "prop": "pillar_cracked",
+          "dx": 1.7,
+          "dy": -0.3
+        },
+        {
+          "prop": "eclipse_brazier",
+          "dx": 0.0,
+          "dy": 0.4
+        },
+        {
+          "prop": "urn_slate",
+          "dx": 0.9,
+          "dy": 0.6
+        }
+      ]
+    },
+    {
+      "name": "colonnade_brazier",
+      "terrain": "land",
+      "items": [
+        {
+          "prop": "eclipse_brazier",
+          "dx": 0.0,
+          "dy": 0.0
+        },
+        {
+          "prop": "rune_obelisk_blue",
+          "dx": 1.6,
+          "dy": -0.4
+        },
+        {
+          "prop": "pillar_med",
+          "dx": -1.6,
+          "dy": -0.3
+        }
+      ]
+    },
+    {
+      "name": "shattered_crag",
+      "terrain": "land",
+      "items": [
+        {
+          "prop": "stone_crag",
+          "dx": 0.0,
+          "dy": 0.0
+        },
+        {
+          "prop": "pillar_med",
+          "dx": 1.7,
+          "dy": -0.3
+        },
+        {
+          "prop": "skull_pile",
+          "dx": -1.1,
+          "dy": 1.0
+        }
+      ]
+    },
+    {
+      "name": "broken_wall_urns",
+      "terrain": "land",
+      "items": [
+        {
+          "prop": "pillar_cracked",
+          "dx": -1.1,
+          "dy": 0.0
+        },
+        {
+          "prop": "stone_wide",
+          "dx": 0.5,
+          "dy": -0.4
+        },
+        {
+          "prop": "ruin_chest",
+          "dx": -0.1,
+          "dy": 0.8
+        }
+      ]
+    },
+    {
+      "name": "sanctuary_obelisk",
+      "terrain": "tier2",
+      "items": [
+        {
+          "prop": "rune_obelisk_blue",
+          "dx": 0.0,
+          "dy": 0.0
+        },
+        {
+          "prop": "eclipse_brazier",
+          "dx": -1.5,
+          "dy": 0.4
+        }
+      ]
+    }
+  ],
+  "tilePixels": 16,
+  "pixelsPerUnit": 32,
+  "tilesPerChunkSide": 64,
+  "canonicalColumns": 8,
+  "maskLut": [
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    4,
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    4,
+    5,
+    6,
+    5,
+    6,
+    7,
+    8,
+    7,
+    9,
+    5,
+    6,
+    5,
+    6,
+    10,
+    11,
+    10,
+    12,
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    4,
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    4,
+    5,
+    6,
+    5,
+    6,
+    7,
+    8,
+    7,
+    9,
+    5,
+    6,
+    5,
+    6,
+    10,
+    11,
+    10,
+    12,
+    13,
+    14,
+    13,
+    14,
+    15,
+    16,
+    15,
+    17,
+    13,
+    14,
+    13,
+    14,
+    15,
+    16,
+    15,
+    17,
+    18,
+    19,
+    18,
+    19,
+    20,
+    21,
+    20,
+    22,
+    18,
+    19,
+    18,
+    19,
+    23,
+    24,
+    23,
+    25,
+    13,
+    14,
+    13,
+    14,
+    15,
+    16,
+    15,
+    17,
+    13,
+    14,
+    13,
+    14,
+    15,
+    16,
+    15,
+    17,
+    26,
+    27,
+    26,
+    27,
+    28,
+    29,
+    28,
+    30,
+    26,
+    27,
+    26,
+    27,
+    31,
+    32,
+    31,
+    33,
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    4,
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    4,
+    5,
+    6,
+    5,
+    6,
+    7,
+    8,
+    7,
+    9,
+    5,
+    6,
+    5,
+    6,
+    10,
+    11,
+    10,
+    12,
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    4,
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    4,
+    5,
+    6,
+    5,
+    6,
+    7,
+    8,
+    7,
+    9,
+    5,
+    6,
+    5,
+    6,
+    10,
+    11,
+    10,
+    12,
+    13,
+    34,
+    13,
+    34,
+    15,
+    35,
+    15,
+    36,
+    13,
+    34,
+    13,
+    34,
+    15,
+    35,
+    15,
+    36,
+    18,
+    37,
+    18,
+    37,
+    20,
+    38,
+    20,
+    39,
+    18,
+    37,
+    18,
+    37,
+    23,
+    40,
+    23,
+    41,
+    13,
+    34,
+    13,
+    34,
+    15,
+    35,
+    15,
+    36,
+    13,
+    34,
+    13,
+    34,
+    15,
+    35,
+    15,
+    36,
+    26,
+    42,
+    26,
+    42,
+    28,
+    43,
+    28,
+    44,
+    26,
+    42,
+    26,
+    42,
+    31,
+    45,
+    31,
+    46
+  ]
+}

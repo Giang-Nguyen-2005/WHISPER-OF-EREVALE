@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "style": "GothicRelic_HD2D",
+  "nativeSize": [
+    320,
+    448
+  ],
+  "pixelScale": 2,
+  "regions": {
+    "rarityBadge": [
+      32,
+      48,
+      128,
+      22
+    ],
+    "levelPips": [
+      164,
+      48,
+      124,
+      22
+    ],
+    "icon": [
+      120,
+      108,
+      80,
+      80
+    ],
+    "title": [
+      44,
+      256,
+      232,
+      34
+    ],
+    "description": [
+      48,
+      294,
+      224,
+      102
+    ]
+  },
+  "rarities": [
+    {
+      "rarity": "Common",
+      "label": "COMMON",
+      "bgFile": "CardBG_Common.png",
+      "frameFile": "CardFrame_Common.png",
+      "fullFile": "CardFull_Common.png",
+      "sampleIcon": "SampleIcon_Common.png",
+      "textColor": "#C2CDD8",
+      "titleColor": "#F0F4F8",
+      "accentHex": "#8FA1B3",
+      "sample": {
+        "title": "Swift Stride",
+        "tag": "PASSIVE",
+        "level": 1,
+        "maxLevel": 5,
+        "desc": "Move speed +12%. Gain crisp footing across camp and battlefield."
+      }
+    },
+    {
+      "rarity": "Rare",
+      "label": "RARE",
+      "bgFile": "CardBG_Rare.png",
+      "frameFile": "CardFrame_Rare.png",
+      "fullFile": "CardFull_Rare.png",
+      "sampleIcon": "SampleIcon_Rare.png",
+      "textColor": "#7CECF0",
+      "titleColor": "#E8FFFF",
+      "accentHex": "#55C8CF",
+      "sample": {
+        "title": "Echo Aegis",
+        "tag": "V\u1eccNG \u00c2M",
+        "level": 3,
+        "maxLevel": 5,
+        "desc": "Detonating a Mark grants a Cyan Guard for 0.9s. Burst damage +35%."
+      }
+    },
+    {
+      "rarity": "Epic",
+      "label": "EPIC",
+      "bgFile": "CardBG_Epic.png",
+      "frameFile": "CardFrame_Epic.png",
+      "fullFile": "CardFull_Epic.png",
+      "sampleIcon": "SampleIcon_Epic.png",
+      "textColor": "#D59BFF",
+      "titleColor": "#FAF0FF",
+      "accentHex": "#B068F2",
+      "sample": {
+        "title": "Eclipse Singularity",
+        "tag": "ARCANE",
+        "level": 4,
+        "maxLevel": 5,
+        "desc": "Pull enemies into an amethyst vortex for 3s, then collapse for 65 AoE damage."
+      }
+    },
+    {
+      "rarity": "Legendary",
+      "label": "LEGENDARY",
+      "bgFile": "CardBG_Legendary.png",
+      "frameFile": "CardFrame_Legendary.png",
+      "fullFile": "CardFull_Legendary.png",
+      "sampleIcon": "SampleIcon_Legendary.png",
+      "textColor": "#FFE07D",
+      "titleColor": "#FFFBEF",
+      "accentHex": "#F5B841",
+      "sample": {
+        "title": "Solar Ascension",
+        "tag": "MYTHIC",
+        "level": 5,
+        "maxLevel": 5,
+        "desc": "Orbiting flames ignite into Solar Orbs. At 12 energy, unleash a 140 dmg Solar Nova."
+      }
+    }
+  ],
+  "preview": "preview.html"
+}

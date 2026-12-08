@@ -1,0 +1,603 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7af0d6be51a2b04e821bfebba79c08c, type: 3}
+  m_Name: ElementalVfx
+  m_EditorClassIdentifier: Assembly-CSharp::SkillVfxLibrary
+  entries:
+  - name: ChainBolt
+    poolTag: Skill_ChainBolt
+    prefab: {fileID: 5033964233647523507, guid: 0df872e3d1acd5944822044f2cf5f906, type: 3}
+    duration: 0.2
+    impactDelay: 0.033333335
+    emitOffset: {x: -0.25, y: 0.5}
+    boltLength: 2.5
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: ShockHit
+    poolTag: Skill_ShockHit
+    prefab: {fileID: 7039793285172228677, guid: ff95f2b66dd478b4bb4e600b997e68e0, type: 3}
+    duration: 0.2
+    impactDelay: 0.033333335
+    emitOffset: {x: -1, y: 1}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: FlameExplosion
+    poolTag: Skill_FlameExplosion
+    prefab: {fileID: 2505552357434092756, guid: 8e803d02d13c66247803217716f5a7a2, type: 3}
+    duration: 0.33333334
+    impactDelay: 0.1
+    emitOffset: {x: -2, y: 2}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: GunHit
+    poolTag: Skill_GunHit
+    prefab: {fileID: 1195088194809118310, guid: 019a25cd2c336ed43bef455aa2a44996, type: 3}
+    duration: 0.2
+    impactDelay: 0
+    emitOffset: {x: -0.75, y: 0.75}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: FrozenStatus
+    poolTag: Skill_FrozenStatus
+    prefab: {fileID: 1919597674854702802, guid: b091a244bec0ec349b48750558cf9b27, type: 3}
+    duration: 0.6666667
+    impactDelay: 0
+    emitOffset: {x: -1, y: 1}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: SnowSpiritIdle
+    poolTag: Skill_SnowSpiritIdle
+    prefab: {fileID: 602876027667937504, guid: 7140316dd16d44642ab788f51d094463, type: 3}
+    duration: 1
+    impactDelay: 0
+    emitOffset: {x: -1, y: 1}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: SnowSpiritCast
+    poolTag: Skill_SnowSpiritCast
+    prefab: {fileID: 8769410191584088127, guid: 8d94b6b8705c3c94da2560df8fed6007, type: 3}
+    duration: 0.53333336
+    impactDelay: 0.16666667
+    emitOffset: {x: 0.46875, y: 0.125}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: IceShatter
+    poolTag: Skill_IceShatter
+    prefab: {fileID: 2661009400098262224, guid: 8f97b7c3dbed0524ea3d516d7123f148, type: 3}
+    duration: 0.53333336
+    impactDelay: 0.1
+    emitOffset: {x: -1.5, y: 1.5}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: SpearThrust_Grand
+    poolTag: Skill_SpearThrust_Grand
+    prefab: {fileID: 4845898087239666967, guid: 96a0e092340afbc409f5e9dd5b0137e4, type: 3}
+    duration: 0.53333336
+    impactDelay: 0
+    emitOffset: {x: -1.5, y: 2.5}
+    boltLength: 0
+    range: 6
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: FrostWind_Wide
+    poolTag: Skill_FrostWind_Wide
+    prefab: {fileID: 8089008322528237245, guid: 330830abb89c06141be1e38f27b7fc75, type: 3}
+    duration: 0.53333336
+    impactDelay: 0
+    emitOffset: {x: -1.5, y: 4}
+    boltLength: 0
+    range: 4.5
+    coneAngle: 90
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: FrostWind_Ascended
+    poolTag: Skill_FrostWind_Ascended
+    prefab: {fileID: 5515691520919220654, guid: 8661cf73f0bc7904d92ddf0c589f328f, type: 3}
+    duration: 0.8
+    impactDelay: 0
+    emitOffset: {x: -1.5, y: 6}
+    boltLength: 0
+    range: 6
+    coneAngle: 120
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: SnowQueenIdle
+    poolTag: Skill_SnowQueenIdle
+    prefab: {fileID: 3210800268727100262, guid: 019ad595f61d9e04c83ea9ee5427d952, type: 3}
+    duration: 1
+    impactDelay: 0
+    emitOffset: {x: -1.5, y: 1.5}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: SnowQueenCast
+    poolTag: Skill_SnowQueenCast
+    prefab: {fileID: 7902396080543333667, guid: e8eaa831f6d557d40b44d4f43ce2a1e2, type: 3}
+    duration: 0.8
+    impactDelay: 0.23333333
+    emitOffset: {x: 0.875, y: 0.21875}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: BlizzardArrival
+    poolTag: Skill_BlizzardArrival
+    prefab: {fileID: 6548773323040602616, guid: bf4349d92b2921f4e82c4c4ddd641efe, type: 3}
+    duration: 0.8
+    impactDelay: 0
+    emitOffset: {x: -6, y: 4}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 3.5, y: 2.25}
+    visualOnly: 0
+  - name: BlizzardField
+    poolTag: Skill_BlizzardField
+    prefab: {fileID: 8168080943143678579, guid: 65d3c7ece47728f4782e1da3c6e3c4d4, type: 3}
+    duration: 1
+    impactDelay: 0
+    emitOffset: {x: -6, y: 4}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 3.5, y: 2.25}
+    visualOnly: 0
+  - name: SolarOrb
+    poolTag: Skill_SolarOrb
+    prefab: {fileID: 2389540602550233775, guid: 6edbed1832f76554b9c5d38469965850, type: 3}
+    duration: 0.6666667
+    impactDelay: 0
+    emitOffset: {x: -1.5, y: 1.5}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: SolarCharge
+    poolTag: Skill_SolarCharge
+    prefab: {fileID: 7397217275294707246, guid: 11bf9e80dc7b8cd4bb641df1a7537311, type: 3}
+    duration: 1
+    impactDelay: 0
+    emitOffset: {x: -3, y: 3}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: ScorchPatch
+    poolTag: Skill_ScorchPatch
+    prefab: {fileID: 3752767644340424787, guid: 4d19621133d5f364193560618a7898be, type: 3}
+    duration: 1
+    impactDelay: 0
+    emitOffset: {x: -2.5, y: 2}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 2, y: 1.25}
+    visualOnly: 0
+  - name: EmberSeed
+    poolTag: Skill_EmberSeed
+    prefab: {fileID: 4180057385557310539, guid: 50e714881d7ee88489f602665af4e501, type: 3}
+    duration: 1
+    impactDelay: 0
+    emitOffset: {x: -0.5, y: 0.5}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: RicochetProjectile
+    poolTag: Skill_RicochetProjectile
+    prefab: {fileID: 8624360131093439593, guid: ec35499aedb213d4a839c3c92e4dc3b9, type: 3}
+    duration: 0.5
+    impactDelay: 0
+    emitOffset: {x: -0.25, y: 0.25}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: RicochetHit
+    poolTag: Skill_RicochetHit
+    prefab: {fileID: 2603946722814335367, guid: d3d2bdd50586acd4cb208dd863370e15, type: 3}
+    duration: 0.4
+    impactDelay: 0
+    emitOffset: {x: -0.5, y: 0.5}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 1
+  - name: PinProjectile
+    poolTag: Skill_PinProjectile
+    prefab: {fileID: 5955304059096292849, guid: 669e433b8fda8eb4e8aa206b77c0e202, type: 3}
+    duration: 0.5
+    impactDelay: 0
+    emitOffset: {x: -0.375, y: 0.25}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: PinStuck
+    poolTag: Skill_PinStuck
+    prefab: {fileID: 5264134572447904453, guid: a2c8705777f9d8e4f8dbef3ff7b9539d, type: 3}
+    duration: 1
+    impactDelay: 0
+    emitOffset: {x: -0.75, y: 0.5}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: PinDischarge
+    poolTag: Skill_PinDischarge
+    prefab: {fileID: 4515488559202649123, guid: 6bd4f1b1c9b9df7499da4ba094984899, type: 3}
+    duration: 0.53333336
+    impactDelay: 0
+    emitOffset: {x: -1, y: 1}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: ReturnProjectile
+    poolTag: Skill_ReturnProjectile
+    prefab: {fileID: 4006140744458497521, guid: 932d3630a0162d749abd4a7473388cea, type: 3}
+    duration: 0.6666667
+    impactDelay: 0
+    emitOffset: {x: -0.5, y: 0.5}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: ReturnTurn
+    poolTag: Skill_ReturnTurn
+    prefab: {fileID: 8153411059391881469, guid: 69c313fa9361d9c429f17ab8e06e4cbf, type: 3}
+    duration: 0.4
+    impactDelay: 0
+    emitOffset: {x: -0.75, y: 0.75}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 1
+  - name: ReturnHit
+    poolTag: Skill_ReturnHit
+    prefab: {fileID: 2911648394261389368, guid: 0f797004b5d108e41995819aa31b6df5, type: 3}
+    duration: 0.4
+    impactDelay: 0
+    emitOffset: {x: -0.5, y: 0.5}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 1
+  - name: CircuitLink
+    poolTag: Skill_CircuitLink
+    prefab: {fileID: 3631801739060532748, guid: bc634cbc5124ce145b7e4611f664199c, type: 3}
+    duration: 0.6666667
+    impactDelay: 0
+    emitOffset: {x: -0.25, y: 0.375}
+    boltLength: 2.5
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: CircuitNode
+    poolTag: Skill_CircuitNode
+    prefab: {fileID: 8228133964386127573, guid: 1071910d50780bf47a464ee8c48ab7bc, type: 3}
+    duration: 1
+    impactDelay: 0
+    emitOffset: {x: -0.5, y: 0.5}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: CircuitHit
+    poolTag: Skill_CircuitHit
+    prefab: {fileID: 4251055307838772446, guid: 5f0c91131a59ab344907e22c525bdf98, type: 3}
+    duration: 0.53333336
+    impactDelay: 0
+    emitOffset: {x: -0.75, y: 0.75}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 1
+  - name: FrostShard
+    poolTag: Skill_FrostShard
+    prefab: {fileID: 2770980569314423356, guid: 001f2d9c01f310741b909f16b79252e7, type: 3}
+    duration: 0.33333334
+    impactDelay: 0
+    emitOffset: {x: -0.5, y: 0.25}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: FrostSplit
+    poolTag: Skill_FrostSplit
+    prefab: {fileID: 8887546278714405156, guid: e9a0499371f5ec64694c6145b685f51f, type: 3}
+    duration: 0.53333336
+    impactDelay: 0
+    emitOffset: {x: -1, y: 1}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 1
+  - name: GravityAmmoCharge
+    poolTag: Skill_GravityAmmoCharge
+    prefab: {fileID: 8730886471971707985, guid: add3183da35cf2e4183521381b9b9e6c, type: 3}
+    duration: 1
+    impactDelay: 0
+    emitOffset: {x: -3, y: 2}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 2.5, y: 1.5625}
+    visualOnly: 0
+  - name: GravityAmmoRelease
+    poolTag: Skill_GravityAmmoRelease
+    prefab: {fileID: 2534565266824581102, guid: d1c3ec0699a8ebc44ad492ebd0fde583, type: 3}
+    duration: 0.8
+    impactDelay: 0
+    emitOffset: {x: -3, y: 2}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 2.5, y: 1.5625}
+    visualOnly: 0
+  - name: SteamForm
+    poolTag: Skill_SteamForm
+    prefab: {fileID: 7601353728802926885, guid: 0b682c8dc9544834ebb11de6ca218c3e, type: 3}
+    duration: 0.53333336
+    impactDelay: 0
+    emitOffset: {x: -3, y: 2}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 2.5, y: 1.5}
+    visualOnly: 0
+  - name: SteamField
+    poolTag: Skill_SteamField
+    prefab: {fileID: 6843076835066988027, guid: 553969587152f6c41b3d815c9ffe61a7, type: 3}
+    duration: 1
+    impactDelay: 0
+    emitOffset: {x: -3, y: 2}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 2.5, y: 1.5}
+    visualOnly: 0
+  - name: SteamFade
+    poolTag: Skill_SteamFade
+    prefab: {fileID: 7877157753777311642, guid: 117c817697ac496489fa94b81dd5f320, type: 3}
+    duration: 0.53333336
+    impactDelay: 0
+    emitOffset: {x: -3, y: 2}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 2.5, y: 1.5}
+    visualOnly: 1
+  - name: FrostWind
+    poolTag: Skill_FrostWind
+    prefab: {fileID: 8165099377823705908, guid: 01d4a941888e77541bbe8aa0448646fb, type: 3}
+    duration: 0.53333336
+    impactDelay: 0
+    emitOffset: {x: -1, y: 2.5}
+    boltLength: 0
+    range: 3
+    coneAngle: 60
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: GravityWell
+    poolTag: Skill_GravityWell
+    prefab: {fileID: 4514659337575612822, guid: 539aac39adbf8f548b70905b116c80f4, type: 3}
+    duration: 1
+    impactDelay: 0
+    emitOffset: {x: -3, y: 3}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 2.5, y: 1.5625}
+    visualOnly: 0
+  - name: GravityCollapse
+    poolTag: Skill_GravityCollapse
+    prefab: {fileID: 8190149830140487264, guid: 00262b0b927390d489edcb2fccfc38e9, type: 3}
+    duration: 0.8
+    impactDelay: 0
+    emitOffset: {x: -3, y: 3}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 2.5, y: 1.5625}
+    visualOnly: 0
+  - name: SolarBurst
+    poolTag: Skill_SolarBurst
+    prefab: {fileID: 7983320215040669714, guid: 6fa0b8f6188d199488fa4d5f6a8bdd9c, type: 3}
+    duration: 0.8
+    impactDelay: 0
+    emitOffset: {x: -5, y: 5}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 4
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: SpearThrust_Long
+    poolTag: Skill_SpearThrust_Long
+    prefab: {fileID: 9171961496009520077, guid: 667bd12b85b12f74fa7fb089ff6be7ad, type: 3}
+    duration: 0.53333336
+    impactDelay: 0
+    emitOffset: {x: -1.5, y: 2}
+    boltLength: 0
+    range: 4.5
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: SpearLv1_Thrust
+    poolTag: Skill_SpearLv1_Thrust
+    prefab: {fileID: 3921075822821612351, guid: ed4102d02cd18e846a713e429256d990, type: 3}
+    duration: 0.6666667
+    impactDelay: 0
+    emitOffset: {x: -1.5, y: 1.5}
+    boltLength: 0
+    range: 2.5
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: SpearLv2_Long
+    poolTag: Skill_SpearLv2_Long
+    prefab: {fileID: 5590678294882452041, guid: 6a9a3bde4beb4a0439b6b03964433ac1, type: 3}
+    duration: 0.6666667
+    impactDelay: 0
+    emitOffset: {x: -1.5, y: 2}
+    boltLength: 0
+    range: 4.5
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: SpearLv3_Triple
+    poolTag: Skill_SpearLv3_Triple
+    prefab: {fileID: 4174249217805235231, guid: 97d4a7c25728119419e32cb4a5fa2465, type: 3}
+    duration: 0.6666667
+    impactDelay: 0
+    emitOffset: {x: -1.5, y: 2.5}
+    boltLength: 0
+    range: 4.5
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: SpearLv4_Grand
+    poolTag: Skill_SpearLv4_Grand
+    prefab: {fileID: 5345813630624812508, guid: 68f44a757754e594a83710aeb787126e, type: 3}
+    duration: 0.6666667
+    impactDelay: 0
+    emitOffset: {x: -1.5, y: 2.5}
+    boltLength: 0
+    range: 6
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: SkyLanceFall
+    poolTag: Skill_SkyLanceFall
+    prefab: {fileID: 8777000041023881140, guid: 40b2ece1c46eac14a889055f5e20334e, type: 3}
+    duration: 1.0666667
+    impactDelay: 0
+    emitOffset: {x: -3, y: 8.5}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: SkyLanceGround
+    poolTag: Skill_SkyLanceGround
+    prefab: {fileID: 6175223231906401800, guid: 67cf06e18150a0647b64efe66510d8bf, type: 3}
+    duration: 1.0666667
+    impactDelay: 0
+    emitOffset: {x: -3, y: 2}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 1
+  - name: OasisWaterRipple
+    poolTag: Biome_OasisRipple
+    prefab: {fileID: 8314268113177747305, guid: 6139b60b47685c140b6394dc3df100ad, type: 3}
+    duration: 0.8
+    impactDelay: 0
+    emitOffset: {x: 0, y: 0}
+    boltLength: 2.5
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 1

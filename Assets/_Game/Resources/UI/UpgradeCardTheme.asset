@@ -1,0 +1,112 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4753ce19ca8b8bc4ebddf970b466cb43, type: 3}
+  m_Name: UpgradeCardTheme
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeCardTheme
+  background: {fileID: 21300000, guid: 405af9594c902f241887a120310cd9d6, type: 3}
+  focus: {fileID: 21300000, guid: 84a99cbdf617dc54e8dec22a2722606f, type: 3}
+  glowHalo: {fileID: 21300000, guid: fe28c78f1030b464f84bad6ee65f456c, type: 3}
+  useSculptedFullFrame: 1
+  font: {fileID: 11400000, guid: 01bdce20e864c6d4793c5525a27d1e6e, type: 2}
+  nativeSize: {x: 320, y: 448}
+  ornamentSize: {x: 28, y: 80}
+  emblemSize: {x: 32, y: 32}
+  emblemBottomMargin: 6
+  rarityRegion:
+    serializedVersion: 2
+    x: 32
+    y: 48
+    width: 128
+    height: 22
+  levelRegion:
+    serializedVersion: 2
+    x: 164
+    y: 48
+    width: 124
+    height: 22
+  iconRegion:
+    serializedVersion: 2
+    x: 120
+    y: 108
+    width: 80
+    height: 80
+  titleRegion:
+    serializedVersion: 2
+    x: 44
+    y: 256
+    width: 232
+    height: 34
+  descriptionRegion:
+    serializedVersion: 2
+    x: 48
+    y: 294
+    width: 224
+    height: 102
+  titleColor: {r: 0.95686275, g: 0.972549, b: 0.9882353, a: 1}
+  descriptionColor: {r: 0.7921569, g: 0.84313726, b: 0.89411765, a: 1}
+  levelColor: {r: 0.8745098, g: 0.9137255, b: 0.9607843, a: 1}
+  titleFontSize: 20
+  descriptionFontSize: 15.5
+  labelFontSize: 13.5
+  variants:
+  - rarity: 0
+    background: {fileID: 21300000, guid: 405af9594c902f241887a120310cd9d6, type: 3}
+    frame: {fileID: 21300000, guid: b8d569f2745b1f941830b0281b77ecdd, type: 3}
+    emblem: {fileID: 0}
+    edgeOrnament: {fileID: 0}
+    textColor: {r: 0.7607843, g: 0.8039216, b: 0.84705883, a: 1}
+    titleColor: {r: 0.9411765, g: 0.95686275, b: 0.972549, a: 1}
+    accentColor: {r: 0.56078434, g: 0.6313726, b: 0.7019608, a: 1}
+  - rarity: 1
+    background: {fileID: 21300000, guid: 0c5a363fcc76cce44afe79cb4d77811b, type: 3}
+    frame: {fileID: 21300000, guid: 061725ddf4f854849b2582ba66cd15c6, type: 3}
+    emblem: {fileID: 0}
+    edgeOrnament: {fileID: 0}
+    textColor: {r: 0.4862745, g: 0.9254902, b: 0.9411765, a: 1}
+    titleColor: {r: 0.9098039, g: 1, b: 1, a: 1}
+    accentColor: {r: 0.33333334, g: 0.78431374, b: 0.8117647, a: 1}
+  - rarity: 2
+    background: {fileID: 21300000, guid: ef6e75604d8b9bc4595bd3b10e75b2e4, type: 3}
+    frame: {fileID: 21300000, guid: 04abe2f9ddd5ce94091b3af28ea69bab, type: 3}
+    emblem: {fileID: 0}
+    edgeOrnament: {fileID: 0}
+    textColor: {r: 0.8352941, g: 0.60784316, b: 1, a: 1}
+    titleColor: {r: 0.98039216, g: 0.9411765, b: 1, a: 1}
+    accentColor: {r: 0.6901961, g: 0.40784314, b: 0.9490196, a: 1}
+  - rarity: 3
+    background: {fileID: 21300000, guid: a0c585c0165b7014c92dfce973d17cb5, type: 3}
+    frame: {fileID: 21300000, guid: 1d61b6193536372438bdf94f85eac432, type: 3}
+    emblem: {fileID: 0}
+    edgeOrnament: {fileID: 0}
+    textColor: {r: 1, g: 0.8784314, b: 0.49019608, a: 1}
+    titleColor: {r: 1, g: 0.9843137, b: 0.9372549, a: 1}
+    accentColor: {r: 0.9607843, g: 0.72156864, b: 0.25490198, a: 1}
+  rarityRules:
+  - upgradeID: 04
+    levels: 0100000001000000020000000200000003000000
+  - upgradeID: snow_spirit
+    levels: 0100000001000000020000000200000003000000
+  - upgradeID: gravity_well
+    levels: 0100000001000000020000000200000003000000
+  - upgradeID: spear_ascension
+    levels: 0100000001000000020000000200000003000000
+  - upgradeID: smite_1
+    levels: 01000000
+  - upgradeID: smite_2
+    levels: 01000000
+  - upgradeID: smite_3
+    levels: 02000000
+  - upgradeID: smite_4
+    levels: 02000000
+  - upgradeID: smite_5
+    levels: 03000000
+  rarityDefaultsInitialized: 1

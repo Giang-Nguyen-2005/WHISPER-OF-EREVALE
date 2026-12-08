@@ -1,0 +1,864 @@
+fileFormatVersion: 2
+guid: bcb6bc4047d83ae4b8ed2af81aed1583
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1350067796512561518
+    second: SkyLanceFall_Core_0
+  - first:
+      213: -1795587362073632744
+    second: SkyLanceFall_Core_1
+  - first:
+      213: -424031280225922105
+    second: SkyLanceFall_Core_2
+  - first:
+      213: -5321429056172305956
+    second: SkyLanceFall_Core_3
+  - first:
+      213: -1874838894139182246
+    second: SkyLanceFall_Core_4
+  - first:
+      213: 7290961697736037235
+    second: SkyLanceFall_Core_5
+  - first:
+      213: 262701523232383764
+    second: SkyLanceFall_Core_6
+  - first:
+      213: 6675467238650601117
+    second: SkyLanceFall_Core_7
+  - first:
+      213: 5301125396770250645
+    second: SkyLanceFall_Core_8
+  - first:
+      213: -4225092624483336407
+    second: SkyLanceFall_Core_9
+  - first:
+      213: -4913073230502196942
+    second: SkyLanceFall_Core_10
+  - first:
+      213: -7440328582593127907
+    second: SkyLanceFall_Core_11
+  - first:
+      213: -7949087577926608484
+    second: SkyLanceFall_Core_12
+  - first:
+      213: -1902039971007765975
+    second: SkyLanceFall_Core_13
+  - first:
+      213: 1582944724210256087
+    second: SkyLanceFall_Core_14
+  - first:
+      213: 4226120687125683615
+    second: SkyLanceFall_Core_15
+  - first:
+      213: -6346968884393957340
+    second: SkyLanceFall_Core_16
+  - first:
+      213: -8372997704009449269
+    second: SkyLanceFall_Core_17
+  - first:
+      213: -1396037569460629784
+    second: SkyLanceFall_Core_18
+  - first:
+      213: -6625868020943906834
+    second: SkyLanceFall_Core_19
+  - first:
+      213: 5183931976214808457
+    second: SkyLanceFall_Core_20
+  - first:
+      213: -5511079320431582087
+    second: SkyLanceFall_Core_21
+  - first:
+      213: -8781942271345269591
+    second: SkyLanceFall_Core_22
+  - first:
+      213: -5224375585541908145
+    second: SkyLanceFall_Core_23
+  - first:
+      213: -8687468785499353356
+    second: SkyLanceFall_Core_24
+  - first:
+      213: 1454722028919004702
+    second: SkyLanceFall_Core_25
+  - first:
+      213: 2218501455488298575
+    second: SkyLanceFall_Core_26
+  - first:
+      213: 8420109504116907243
+    second: SkyLanceFall_Core_27
+  - first:
+      213: -2645234347739369624
+    second: SkyLanceFall_Core_28
+  - first:
+      213: 8503244206584281217
+    second: SkyLanceFall_Core_29
+  - first:
+      213: -4704182217495384434
+    second: SkyLanceFall_Core_30
+  - first:
+      213: -1016276494520210013
+    second: SkyLanceFall_Core_31
+  - first:
+      213: 202503632247703045
+    second: SkyLanceFall_Core_32
+  - first:
+      213: 1797615951212888477
+    second: SkyLanceFall_Core_33
+  - first:
+      213: -239396912950509277
+    second: SkyLanceFall_Core_34
+  - first:
+      213: -2240540085859502952
+    second: SkyLanceFall_Core_35
+  - first:
+      213: 525810649197282944
+    second: SkyLanceFall_Core_36
+  - first:
+      213: -1828300844127004189
+    second: SkyLanceFall_Core_37
+  - first:
+      213: -3815657148838785849
+    second: SkyLanceFall_Core_38
+  - first:
+      213: 4314726102203439988
+    second: SkyLanceFall_Core_39
+  - first:
+      213: -3435022900509270758
+    second: SkyLanceFall_Core_40
+  - first:
+      213: 1747863401529368926
+    second: SkyLanceFall_Core_41
+  - first:
+      213: -1631026737249422654
+    second: SkyLanceFall_Core_42
+  - first:
+      213: 5960778839613741182
+    second: SkyLanceFall_Core_43
+  - first:
+      213: 4202597020649817171
+    second: SkyLanceFall_Core_44
+  - first:
+      213: -8828340434817086078
+    second: SkyLanceFall_Core_45
+  - first:
+      213: 7248616586154763898
+    second: SkyLanceFall_Core_46
+  - first:
+      213: -6319707449838209737
+    second: SkyLanceFall_Core_47
+  - first:
+      213: 5623887960350740633
+    second: SkyLanceFall_Core_48
+  - first:
+      213: 2708411239689761474
+    second: SkyLanceFall_Core_49
+  - first:
+      213: 576952786073081077
+    second: SkyLanceFall_Core_50
+  - first:
+      213: 1283158853652733801
+    second: SkyLanceFall_Core_51
+  - first:
+      213: 8114047864246022277
+    second: SkyLanceFall_Core_52
+  - first:
+      213: -3053932767469685245
+    second: SkyLanceFall_Core_53
+  - first:
+      213: 2393828030984426134
+    second: SkyLanceFall_Core_54
+  - first:
+      213: 135050023785017733
+    second: SkyLanceFall_Core_55
+  - first:
+      213: -2049423743876696197
+    second: SkyLanceFall_Core_56
+  - first:
+      213: 4462736749190078913
+    second: SkyLanceFall_Core_57
+  - first:
+      213: -5105577883096382982
+    second: SkyLanceFall_Core_58
+  - first:
+      213: 800638250790347726
+    second: SkyLanceFall_Core_59
+  - first:
+      213: -5671641301771434652
+    second: SkyLanceFall_Core_60
+  - first:
+      213: 9222813963065567538
+    second: SkyLanceFall_Core_61
+  - first:
+      213: 6366686476590819641
+    second: SkyLanceFall_Core_62
+  - first:
+      213: -632525874500026244
+    second: SkyLanceFall_Core_63
+  - first:
+      213: -1495242573393260034
+    second: SkyLanceFall_Core_64
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SkyLanceFall_Core_10
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 320
+        width: 192
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2398f6c6de141dbb0800000000000000
+      internalID: -4913073230502196942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceFall_Core_11
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 320
+        width: 192
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1ad95e1394aeb890800000000000000
+      internalID: -7440328582593127907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceFall_Core_12
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 320
+        width: 192
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c99d635c6fa2fa190800000000000000
+      internalID: -7949087577926608484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceFall_Core_13
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 320
+        width: 192
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 922ec7b49b89a95e0800000000000000
+      internalID: -1902039971007765975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceFall_Core_14
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 320
+        width: 192
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d881a107dfb7f510800000000000000
+      internalID: 1582944724210256087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceFall_Core_15
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 320
+        width: 192
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d5e0ebf5236aa30800000000000000
+      internalID: 4226120687125683615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceFall_Core_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428ad356d690be7a0800000000000000
+      internalID: -6346968884393957340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceFall_Core_17
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc00b5343f22dcb80800000000000000
+      internalID: -8372997704009449269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceFall_Core_18
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee03332a3740ace0800000000000000
+      internalID: -1396037569460629784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceFall_Core_19
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7940be3203c04a0800000000000000
+      internalID: -6625868020943906834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceFall_Core_20
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987821eaaa601f740800000000000000
+      internalID: 5183931976214808457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceFall_Core_21
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974aca89e86b483b0800000000000000
+      internalID: -5511079320431582087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceFall_Core_22
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 192
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a46a7e6806402680800000000000000
+      internalID: -8781942271345269591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceFall_Core_23
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 0
+        width: 192
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f491d8ab51a4f77b0800000000000000
+      internalID: -5224375585541908145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceFall_Core_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 192
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 399195f1e813c354caa6894d05c0c59e
+      internalID: 1439589285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceFall_Core_01
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 640
+        width: 192
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a32e23b32057e042824d1cf454e541d
+      internalID: -2094919606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceFall_Core_02
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 640
+        width: 192
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc3eb98bb4503c247b152a9f90229171
+      internalID: -1985461330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceFall_Core_03
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 640
+        width: 192
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a731c666eb674834f85611e877d6379b
+      internalID: 1478569088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceFall_Core_04
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 640
+        width: 192
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66ebb3733c60405499357596df132fe4
+      internalID: -1533093075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceFall_Core_05
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 640
+        width: 192
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5054fa9c5282930448cdf8f7975e3f7e
+      internalID: 136328361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceFall_Core_06
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 640
+        width: 192
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ac543d533c3edd4a98c7fb24af2dd59
+      internalID: 316514821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceFall_Core_07
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 640
+        width: 192
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f81fe882efc5fd4b9048f0d29b33a25
+      internalID: 67458439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceFall_Core_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 192
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6affee2e403a48f4fa1750be08a90cdc
+      internalID: -320259735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceFall_Core_09
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 320
+        width: 192
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6b05364e0c28284f92415f11da7de66
+      internalID: -305710848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bef4a3c5175feb64db329d3779e9c8e6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SkyLanceFall_Core_00: 1439589285
+      SkyLanceFall_Core_01: -2094919606
+      SkyLanceFall_Core_02: -1985461330
+      SkyLanceFall_Core_03: 1478569088
+      SkyLanceFall_Core_04: -1533093075
+      SkyLanceFall_Core_05: 136328361
+      SkyLanceFall_Core_06: 316514821
+      SkyLanceFall_Core_07: 67458439
+      SkyLanceFall_Core_08: -320259735
+      SkyLanceFall_Core_09: -305710848
+      SkyLanceFall_Core_10: -4913073230502196942
+      SkyLanceFall_Core_11: -7440328582593127907
+      SkyLanceFall_Core_12: -7949087577926608484
+      SkyLanceFall_Core_13: -1902039971007765975
+      SkyLanceFall_Core_14: 1582944724210256087
+      SkyLanceFall_Core_15: 4226120687125683615
+      SkyLanceFall_Core_16: -6346968884393957340
+      SkyLanceFall_Core_17: -8372997704009449269
+      SkyLanceFall_Core_18: -1396037569460629784
+      SkyLanceFall_Core_19: -6625868020943906834
+      SkyLanceFall_Core_20: 5183931976214808457
+      SkyLanceFall_Core_21: -5511079320431582087
+      SkyLanceFall_Core_22: -8781942271345269591
+      SkyLanceFall_Core_23: -5224375585541908145
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

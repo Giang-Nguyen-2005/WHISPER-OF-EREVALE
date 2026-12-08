@@ -1,0 +1,248 @@
+{
+  "generator": "built-in image_gen",
+  "artRevision": "Twelve new source sprites generated with the actual project camp/nature sheets as references.",
+  "retainedSources": [
+    "campfire_base",
+    "flame",
+    "lantern",
+    "portal_energy",
+    "stone_texture"
+  ],
+  "groundSource": "Read-only native32px crops from Unity project Assets/Art/Environment/GroundCleanA/clean-a-atlas.png; dusk palette adjusted only in this output.",
+  "postprocess": "Area-integrated native sampling to suppress source micro-grain, binary pixel silhouettes, shared material palette, detached masks, separate contact shadows and periodic lightweight animation.",
+  "humanAuthorship": "AI-generated art directed toward a handcrafted pixel style; not claimed to be hand-drawn by a human.",
+  "files": [
+    {
+      "file": "source/bush.png",
+      "dimensions": [
+        1499,
+        1049
+      ],
+      "sha256": "794e8d963a31bdddcfd59d0fa45cc4bc5866163cbd25e8a556d824337f976057"
+    },
+    {
+      "file": "source/campfire_base.png",
+      "dimensions": [
+        1607,
+        979
+      ],
+      "sha256": "2d13a3ba30a2b31e8ab32738a9893f9e86ccd2b9909234d00e53f1148f9b150f"
+    },
+    {
+      "file": "source/cliff.png",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "sha256": "d3bee59fd900c28038b41c95bc40c29130eff830b1911620a61f94949ffd350b"
+    },
+    {
+      "file": "source/crate.png",
+      "dimensions": [
+        1263,
+        1246
+      ],
+      "sha256": "4a224f098e89563b27df6a826455e177d874a4488444f82c71cf569a9fea0c24"
+    },
+    {
+      "file": "source/flame.png",
+      "dimensions": [
+        1074,
+        1464
+      ],
+      "sha256": "76317f5520cea987ec95a78aa6dc45aa2f80a13e8fc88e88a89868bd1881eaa5"
+    },
+    {
+      "file": "source/ground-originals/meadow-00.png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "sha256": "351c3d1764cace0dc41170adfeca46ab634b6b48c826e367942d3ba31a8fe0c2"
+    },
+    {
+      "file": "source/ground-originals/meadow-01.png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "sha256": "dcc720fca4621482ad454ef04af2e9e94b83feff2cca35e56d0ec1f5274088c0"
+    },
+    {
+      "file": "source/ground-originals/meadow-02.png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "sha256": "30a86c83e328fb317d907d293ed71b70ccff23746f02a5786870edd9cd2bf067"
+    },
+    {
+      "file": "source/ground-originals/meadow-03.png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "sha256": "03b95401a59a6154ca0f84b93cdf5b3ae24a253dafcd673ae2cfa179844953dc"
+    },
+    {
+      "file": "source/ground-originals/natural-earth-00.png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "sha256": "05113484d3d1f4850d6a39cc7db331aca671c6929b527db76532ad517076daac"
+    },
+    {
+      "file": "source/ground-originals/natural-earth-01.png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "sha256": "4b8eb291c5793db99089ebbb68379b62a2da025677de83072d3b818aefeb55b0"
+    },
+    {
+      "file": "source/ground-originals/natural-earth-02.png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "sha256": "f81a584aade50cd77ffa27aa4a56db94d6ffe63206b3dab0af2d8354ffd4fa45"
+    },
+    {
+      "file": "source/ground-originals/natural-earth-03.png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "sha256": "4b202ade8aaa069f31da50e7cae0575b5925fbb3ed9a6e42c0dcab7ac8b8d5f9"
+    },
+    {
+      "file": "source/ground-originals/shade-00.png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "sha256": "4937e316c5b40ef19152757cd429300aa05b9d8b42896d94fcb73323e5aedb50"
+    },
+    {
+      "file": "source/ground-originals/shade-01.png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "sha256": "0c8fb0cbe22fb0e570e2bf24e4810485dcb2ad8e5388f47f3cd772a6859f552e"
+    },
+    {
+      "file": "source/ground-originals/shade-02.png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "sha256": "f98e4d4b7cac240b2ed268853e69f0f756265f5ec504d270722ddeebb4ce5f4c"
+    },
+    {
+      "file": "source/ground-originals/shade-03.png",
+      "dimensions": [
+        32,
+        32
+      ],
+      "sha256": "84fd6976d6ec4956f830852b45d6b5486b83ec3473b890360d9fdf40e50185f3"
+    },
+    {
+      "file": "source/lantern.png",
+      "dimensions": [
+        793,
+        1983
+      ],
+      "sha256": "2ecd4cc136605f726214af30b98c4455f13e3688de36b2cac4feb3de64cdb320"
+    },
+    {
+      "file": "source/merchant_npc.png",
+      "dimensions": [
+        872,
+        1804
+      ],
+      "sha256": "d98371f438798206c1a5e5f1daed822881ce8da40c44a536314f3e728bdb18f7"
+    },
+    {
+      "file": "source/merchant_stall.png",
+      "dimensions": [
+        1385,
+        1136
+      ],
+      "sha256": "7ca7262cf5a2639c660c6668138047ab443b1d7c287de92b3a3cffb0d03597a6"
+    },
+    {
+      "file": "source/moss_rock.png",
+      "dimensions": [
+        1499,
+        1049
+      ],
+      "sha256": "01006610343deb52c6ce98e4985214535b9281876c771bedd78bea00d5cb2670"
+    },
+    {
+      "file": "source/portal.png",
+      "dimensions": [
+        1100,
+        1430
+      ],
+      "sha256": "abc53372b6809e2258793c8ba9de992f2b68a696cf2c2644a225391919f5504a"
+    },
+    {
+      "file": "source/portal_energy.png",
+      "dimensions": [
+        1115,
+        1411
+      ],
+      "sha256": "983064cf457e1be6733c9c402c04956b592b1121ffbbca2a9d35dda596e8ca26"
+    },
+    {
+      "file": "source/sacks.png",
+      "dimensions": [
+        1070,
+        1470
+      ],
+      "sha256": "c88a9c0bca4d1eb7ddd8fb48f1f2d1e8c721c4d1050bb9511eea29dad4006921"
+    },
+    {
+      "file": "source/signpost.png",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "sha256": "9b56f87854e5694e71192e5bdd8946e207da08619ccf64d5e2e30f9c0947850f"
+    },
+    {
+      "file": "source/stone_texture.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "6e86d17aba83304da268f03d0e4064d82f8be729af6c456d73bbd0957578d7f3"
+    },
+    {
+      "file": "source/tent.png",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sha256": "b73792775cb4abf41e69f8b703fa304fcc2799e3b4970983c1ee73ff38a0e339"
+    },
+    {
+      "file": "source/tree.png",
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "sha256": "a994965be83ebe6adbfae788bfdb43be11bc2f457443f0641c6fc08cad32a12f"
+    },
+    {
+      "file": "source/tree_02.png",
+      "dimensions": [
+        1145,
+        1374
+      ],
+      "sha256": "3afe968b446848f1d234c423d66a033e17ca9560b5773179c63bb2c559690634"
+    }
+  ]
+}

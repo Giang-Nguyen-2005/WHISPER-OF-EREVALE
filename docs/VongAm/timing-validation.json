@@ -1,0 +1,20 @@
+{
+  "Mark": {
+    "absoluteTimeMatchesSequential": true,
+    "reverseOrderIndependent": true,
+    "exactPeriodClosure": true
+  },
+  "ResonanceBurst": {
+    "absoluteTimeMatchesSequential": true,
+    "reverseOrderIndependent": true
+  },
+  "GuardLoop": {
+    "absoluteTimeMatchesSequential": true,
+    "reverseOrderIndependent": true,
+    "exactPeriodClosure": true
+  },
+  "GuardBreak": {
+    "absoluteTimeMatchesSequential": true,
+    "reverseOrderIndependent": true
+  }
+}

@@ -29,6 +29,8 @@ public class AudioManager : MonoBehaviour
     }
     void Start()
     {
+        var profile = PlayerProfile.Current;
+        PlayerProfile.ApplyAudio(profile.masterVolume, profile.musicVolume, profile.sfxVolume);
         if (backgroundMusic != null)
         {
             PlayMusic(backgroundMusic);
@@ -38,14 +40,19 @@ public class AudioManager : MonoBehaviour
 
     public void PlaySFX(AudioClip clip)
     {
-        if (clip == null) return;
+        if (clip == null || sfxSource == null) return;
         sfxSource.PlayOneShot(clip);
     }
     public void PlayMusic(AudioClip clip)
     {
-        if (clip == null) return;
+        if (clip == null || musicSource == null) return;
         musicSource.clip = clip;
         musicSource.loop = true;
         musicSource.Play();
+    }
+    public void SetVolumes(float music, float sfx)
+    {
+        if (musicSource != null) musicSource.volume = Mathf.Clamp01(music);
+        if (sfxSource != null) sfxSource.volume = Mathf.Clamp01(sfx);
     }
 }

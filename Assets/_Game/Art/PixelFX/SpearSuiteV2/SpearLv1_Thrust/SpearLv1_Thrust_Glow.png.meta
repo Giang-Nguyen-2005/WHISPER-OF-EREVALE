@@ -1,0 +1,751 @@
+fileFormatVersion: 2
+guid: 0b85ccae161b84640b6661242345cd85
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8526988652932444873
+    second: SpearLv1_Thrust_Glow_0
+  - first:
+      213: 2547055720470439670
+    second: SpearLv1_Thrust_Glow_1
+  - first:
+      213: -5619346994441201541
+    second: SpearLv1_Thrust_Glow_2
+  - first:
+      213: 7662197527578356672
+    second: SpearLv1_Thrust_Glow_3
+  - first:
+      213: -3483406443115590804
+    second: SpearLv1_Thrust_Glow_4
+  - first:
+      213: 4176190968579093452
+    second: SpearLv1_Thrust_Glow_5
+  - first:
+      213: 263345954205261317
+    second: SpearLv1_Thrust_Glow_6
+  - first:
+      213: -7113813802686899215
+    second: SpearLv1_Thrust_Glow_7
+  - first:
+      213: 7053570142024414389
+    second: SpearLv1_Thrust_Glow_8
+  - first:
+      213: 1766788701151566781
+    second: SpearLv1_Thrust_Glow_9
+  - first:
+      213: 7939794466874630248
+    second: SpearLv1_Thrust_Glow_10
+  - first:
+      213: -935555353378200680
+    second: SpearLv1_Thrust_Glow_11
+  - first:
+      213: 2905561687469743323
+    second: SpearLv1_Thrust_Glow_12
+  - first:
+      213: -6984484298595617750
+    second: SpearLv1_Thrust_Glow_13
+  - first:
+      213: 2950565954688826631
+    second: SpearLv1_Thrust_Glow_14
+  - first:
+      213: -7649264746478907032
+    second: SpearLv1_Thrust_Glow_15
+  - first:
+      213: -3117281635095801590
+    second: SpearLv1_Thrust_Glow_16
+  - first:
+      213: -5106868105194234968
+    second: SpearLv1_Thrust_Glow_17
+  - first:
+      213: -5314137809657271255
+    second: SpearLv1_Thrust_Glow_18
+  - first:
+      213: -2147189360807454099
+    second: SpearLv1_Thrust_Glow_19
+  - first:
+      213: 7207638443965259663
+    second: SpearLv1_Thrust_Glow_20
+  - first:
+      213: 6619015295134536183
+    second: SpearLv1_Thrust_Glow_21
+  - first:
+      213: 3175315350931587025
+    second: SpearLv1_Thrust_Glow_22
+  - first:
+      213: -8650434635687422103
+    second: SpearLv1_Thrust_Glow_23
+  - first:
+      213: -3784930999725976513
+    second: SpearLv1_Thrust_Glow_24
+  - first:
+      213: 1152819068734393557
+    second: SpearLv1_Thrust_Glow_25
+  - first:
+      213: -2978942452958620764
+    second: SpearLv1_Thrust_Glow_26
+  - first:
+      213: -4643653517031317601
+    second: SpearLv1_Thrust_Glow_27
+  - first:
+      213: 5998239844996573680
+    second: SpearLv1_Thrust_Glow_28
+  - first:
+      213: -8569221183301169976
+    second: SpearLv1_Thrust_Glow_29
+  - first:
+      213: -7723683621539325597
+    second: SpearLv1_Thrust_Glow_30
+  - first:
+      213: -8190378083005781704
+    second: SpearLv1_Thrust_Glow_31
+  - first:
+      213: 2284431184054580120
+    second: SpearLv1_Thrust_Glow_32
+  - first:
+      213: -8969342024313885310
+    second: SpearLv1_Thrust_Glow_33
+  - first:
+      213: 3149207207246858416
+    second: SpearLv1_Thrust_Glow_34
+  - first:
+      213: 97053620751600865
+    second: SpearLv1_Thrust_Glow_35
+  - first:
+      213: -3842752685293409575
+    second: SpearLv1_Thrust_Glow_36
+  - first:
+      213: 7711569008339680049
+    second: SpearLv1_Thrust_Glow_37
+  - first:
+      213: -5385862161516818067
+    second: SpearLv1_Thrust_Glow_38
+  - first:
+      213: 8970925356627803877
+    second: SpearLv1_Thrust_Glow_39
+  - first:
+      213: -3177217228350697366
+    second: SpearLv1_Thrust_Glow_40
+  - first:
+      213: -3553514362386262230
+    second: SpearLv1_Thrust_Glow_41
+  - first:
+      213: 5847145988746897121
+    second: SpearLv1_Thrust_Glow_42
+  - first:
+      213: 7700602197308684108
+    second: SpearLv1_Thrust_Glow_43
+  - first:
+      213: -6182216270322068092
+    second: SpearLv1_Thrust_Glow_44
+  - first:
+      213: 8311514687411547237
+    second: SpearLv1_Thrust_Glow_45
+  - first:
+      213: -3868568906482685862
+    second: SpearLv1_Thrust_Glow_46
+  - first:
+      213: 5513406599447016812
+    second: SpearLv1_Thrust_Glow_47
+  - first:
+      213: -609541951634284987
+    second: SpearLv1_Thrust_Glow_48
+  - first:
+      213: 7901076692784270529
+    second: SpearLv1_Thrust_Glow_49
+  - first:
+      213: 3556686646114635361
+    second: SpearLv1_Thrust_Glow_50
+  - first:
+      213: -2260398774889179096
+    second: SpearLv1_Thrust_Glow_51
+  - first:
+      213: -4718850973311270861
+    second: SpearLv1_Thrust_Glow_52
+  - first:
+      213: 8477655806381367256
+    second: SpearLv1_Thrust_Glow_53
+  - first:
+      213: 9047224301359602491
+    second: SpearLv1_Thrust_Glow_54
+  - first:
+      213: 463432505162111780
+    second: SpearLv1_Thrust_Glow_55
+  - first:
+      213: -188627642762754813
+    second: SpearLv1_Thrust_Glow_56
+  - first:
+      213: -2470726640826244147
+    second: SpearLv1_Thrust_Glow_57
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SpearLv1_Thrust_Glow_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 160
+        height: 96
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860aca33001df2e60800000000000000
+      internalID: 7939794466874630248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv1_Thrust_Glow_11
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 96
+        width: 160
+        height: 96
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8936d26ec5d3403f0800000000000000
+      internalID: -935555353378200680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv1_Thrust_Glow_12
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 96
+        width: 160
+        height: 96
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc5e9ed5f0a25820800000000000000
+      internalID: 2905561687469743323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv1_Thrust_Glow_13
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 96
+        width: 160
+        height: 96
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a243aea2980221f90800000000000000
+      internalID: -6984484298595617750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv1_Thrust_Glow_14
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 96
+        width: 160
+        height: 96
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70db69f5a1482f820800000000000000
+      internalID: 2950565954688826631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv1_Thrust_Glow_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 160
+        height: 96
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 861d4399d3a58d590800000000000000
+      internalID: -7649264746478907032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv1_Thrust_Glow_16
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 160
+        height: 96
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0114437ed03db4d0800000000000000
+      internalID: -3117281635095801590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv1_Thrust_Glow_17
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 160
+        height: 96
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab10230482c029b0800000000000000
+      internalID: -5106868105194234968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv1_Thrust_Glow_18
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 160
+        height: 96
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ce7ef41d36046b0800000000000000
+      internalID: -5314137809657271255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv1_Thrust_Glow_19
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 160
+        height: 96
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ad29317a6a332e0800000000000000
+      internalID: -2147189360807454099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv1_Thrust_Glow_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 160
+        height: 96
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 398b9823c3dc6ae48bdb427b1d112eab
+      internalID: 141912154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv1_Thrust_Glow_01
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 288
+        width: 160
+        height: 96
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6da8facf8facc64687f3c9e1db40c03
+      internalID: 136161657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv1_Thrust_Glow_02
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 288
+        width: 160
+        height: 96
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f5e2ead287f7724692bfd2c224b8629
+      internalID: 285854158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv1_Thrust_Glow_03
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 288
+        width: 160
+        height: 96
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 593e6cbcb0da5a04e8f6ead46ef02544
+      internalID: 1418279626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv1_Thrust_Glow_04
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 288
+        width: 160
+        height: 96
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16a7145fa51d3394381cd493dacd8c5c
+      internalID: -1326904955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv1_Thrust_Glow_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 160
+        height: 96
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e9081fcf81e9e4438f260aab84becac
+      internalID: -370985386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv1_Thrust_Glow_06
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 192
+        width: 160
+        height: 96
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b8011f2ca000c74c9ace069ce436761
+      internalID: -1933902259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv1_Thrust_Glow_07
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 192
+        width: 160
+        height: 96
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c137919a448050244a4c6be9b70554ce
+      internalID: 2075061959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv1_Thrust_Glow_08
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 192
+        width: 160
+        height: 96
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a736d87f29ec4bd43a909ee84d2c8ce2
+      internalID: -2094440205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearLv1_Thrust_Glow_09
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 192
+        width: 160
+        height: 96
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abe6f0ddfef00284e97c7f611c161903
+      internalID: -1631971078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d5012908ddab07b4b889f4f9fc3a20bf
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SpearLv1_Thrust_Glow_00: 141912154
+      SpearLv1_Thrust_Glow_01: 136161657
+      SpearLv1_Thrust_Glow_02: 285854158
+      SpearLv1_Thrust_Glow_03: 1418279626
+      SpearLv1_Thrust_Glow_04: -1326904955
+      SpearLv1_Thrust_Glow_05: -370985386
+      SpearLv1_Thrust_Glow_06: -1933902259
+      SpearLv1_Thrust_Glow_07: 2075061959
+      SpearLv1_Thrust_Glow_08: -2094440205
+      SpearLv1_Thrust_Glow_09: -1631971078
+      SpearLv1_Thrust_Glow_10: 7939794466874630248
+      SpearLv1_Thrust_Glow_11: -935555353378200680
+      SpearLv1_Thrust_Glow_12: 2905561687469743323
+      SpearLv1_Thrust_Glow_13: -6984484298595617750
+      SpearLv1_Thrust_Glow_14: 2950565954688826631
+      SpearLv1_Thrust_Glow_15: -7649264746478907032
+      SpearLv1_Thrust_Glow_16: -3117281635095801590
+      SpearLv1_Thrust_Glow_17: -5106868105194234968
+      SpearLv1_Thrust_Glow_18: -5314137809657271255
+      SpearLv1_Thrust_Glow_19: -2147189360807454099
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

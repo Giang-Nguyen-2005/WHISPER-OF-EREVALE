@@ -1,0 +1,522 @@
+{
+  "schema_version": 1,
+  "game": "Whisper of Erevale",
+  "kit": "Upgrade cards v2",
+  "coordinate_system": {
+    "origin": "top-left",
+    "units": "native pixels",
+    "rect_convention": "x and y inclusive; x+width and y+height exclusive"
+  },
+  "native_card_dimensions": {
+    "width": 320,
+    "height": 448
+  },
+  "assets": {
+    "background": {
+      "path": "public/erevale-ui-v2/upgrade-cards/CardBackground.png",
+      "native_dimensions": {
+        "width": 320,
+        "height": 448
+      },
+      "unity_9_slice_borders_left_bottom_right_top": [
+        28,
+        28,
+        28,
+        28
+      ],
+      "color_mode": "RGBA",
+      "pixels_per_unit": 100,
+      "alpha": "straight",
+      "pivot_normalized": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "frame_common": {
+      "path": "public/erevale-ui-v2/upgrade-cards/CardFrame_Common.png",
+      "native_dimensions": {
+        "width": 320,
+        "height": 448
+      },
+      "unity_9_slice_borders_left_bottom_right_top": [
+        28,
+        28,
+        28,
+        28
+      ],
+      "color_mode": "RGBA",
+      "pixels_per_unit": 100,
+      "alpha": "straight",
+      "pivot_normalized": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "emblem_common": {
+      "path": "public/erevale-ui-v2/upgrade-cards/RarityEmblem_Common.png",
+      "native_dimensions": {
+        "width": 32,
+        "height": 32
+      },
+      "unity_9_slice_borders_left_bottom_right_top": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "color_mode": "RGBA",
+      "pixels_per_unit": 100,
+      "alpha": "straight",
+      "pivot_normalized": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "frame_rare": {
+      "path": "public/erevale-ui-v2/upgrade-cards/CardFrame_Rare.png",
+      "native_dimensions": {
+        "width": 320,
+        "height": 448
+      },
+      "unity_9_slice_borders_left_bottom_right_top": [
+        28,
+        28,
+        28,
+        28
+      ],
+      "color_mode": "RGBA",
+      "pixels_per_unit": 100,
+      "alpha": "straight",
+      "pivot_normalized": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "emblem_rare": {
+      "path": "public/erevale-ui-v2/upgrade-cards/RarityEmblem_Rare.png",
+      "native_dimensions": {
+        "width": 32,
+        "height": 32
+      },
+      "unity_9_slice_borders_left_bottom_right_top": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "color_mode": "RGBA",
+      "pixels_per_unit": 100,
+      "alpha": "straight",
+      "pivot_normalized": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "frame_epic": {
+      "path": "public/erevale-ui-v2/upgrade-cards/CardFrame_Epic.png",
+      "native_dimensions": {
+        "width": 320,
+        "height": 448
+      },
+      "unity_9_slice_borders_left_bottom_right_top": [
+        28,
+        28,
+        28,
+        28
+      ],
+      "color_mode": "RGBA",
+      "pixels_per_unit": 100,
+      "alpha": "straight",
+      "pivot_normalized": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "emblem_epic": {
+      "path": "public/erevale-ui-v2/upgrade-cards/RarityEmblem_Epic.png",
+      "native_dimensions": {
+        "width": 32,
+        "height": 32
+      },
+      "unity_9_slice_borders_left_bottom_right_top": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "color_mode": "RGBA",
+      "pixels_per_unit": 100,
+      "alpha": "straight",
+      "pivot_normalized": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "frame_legendary": {
+      "path": "public/erevale-ui-v2/upgrade-cards/CardFrame_Legendary.png",
+      "native_dimensions": {
+        "width": 320,
+        "height": 448
+      },
+      "unity_9_slice_borders_left_bottom_right_top": [
+        28,
+        28,
+        28,
+        28
+      ],
+      "color_mode": "RGBA",
+      "pixels_per_unit": 100,
+      "alpha": "straight",
+      "pivot_normalized": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "emblem_legendary": {
+      "path": "public/erevale-ui-v2/upgrade-cards/RarityEmblem_Legendary.png",
+      "native_dimensions": {
+        "width": 32,
+        "height": 32
+      },
+      "unity_9_slice_borders_left_bottom_right_top": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "color_mode": "RGBA",
+      "pixels_per_unit": 100,
+      "alpha": "straight",
+      "pivot_normalized": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "focus_overlay": {
+      "path": "public/erevale-ui-v2/upgrade-cards/CardFocusOverlay.png",
+      "native_dimensions": {
+        "width": 320,
+        "height": 448
+      },
+      "unity_9_slice_borders_left_bottom_right_top": [
+        28,
+        28,
+        28,
+        28
+      ],
+      "color_mode": "RGBA",
+      "pixels_per_unit": 100,
+      "alpha": "straight",
+      "pivot_normalized": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "edge_ornament_common": {
+      "path": "public/erevale-ui-v2/upgrade-cards/CardEdgeOrnament_Common.png",
+      "native_dimensions": {
+        "width": 28,
+        "height": 80
+      },
+      "unity_9_slice_borders_left_bottom_right_top": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "color_mode": "RGBA",
+      "pixels_per_unit": 100,
+      "alpha": "straight",
+      "pivot_normalized": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "image_type": "Simple",
+      "reuse": "Use twice, mirrored horizontally on the right edge. Do not slice or stretch this ornament."
+    },
+    "edge_ornament_rare": {
+      "path": "public/erevale-ui-v2/upgrade-cards/CardEdgeOrnament_Rare.png",
+      "native_dimensions": {
+        "width": 28,
+        "height": 80
+      },
+      "unity_9_slice_borders_left_bottom_right_top": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "color_mode": "RGBA",
+      "pixels_per_unit": 100,
+      "alpha": "straight",
+      "pivot_normalized": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "image_type": "Simple",
+      "reuse": "Use twice, mirrored horizontally on the right edge. Do not slice or stretch this ornament."
+    },
+    "edge_ornament_epic": {
+      "path": "public/erevale-ui-v2/upgrade-cards/CardEdgeOrnament_Epic.png",
+      "native_dimensions": {
+        "width": 28,
+        "height": 80
+      },
+      "unity_9_slice_borders_left_bottom_right_top": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "color_mode": "RGBA",
+      "pixels_per_unit": 100,
+      "alpha": "straight",
+      "pivot_normalized": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "image_type": "Simple",
+      "reuse": "Use twice, mirrored horizontally on the right edge. Do not slice or stretch this ornament."
+    },
+    "edge_ornament_legendary": {
+      "path": "public/erevale-ui-v2/upgrade-cards/CardEdgeOrnament_Legendary.png",
+      "native_dimensions": {
+        "width": 28,
+        "height": 80
+      },
+      "unity_9_slice_borders_left_bottom_right_top": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "color_mode": "RGBA",
+      "pixels_per_unit": 100,
+      "alpha": "straight",
+      "pivot_normalized": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "image_type": "Simple",
+      "reuse": "Use twice, mirrored horizontally on the right edge. Do not slice or stretch this ornament."
+    }
+  },
+  "content_safe_regions": {
+    "rarity_label": {
+      "x": 36,
+      "y": 32,
+      "width": 160,
+      "height": 24
+    },
+    "level_label": {
+      "x": 216,
+      "y": 32,
+      "width": 68,
+      "height": 24
+    },
+    "skill_icon": {
+      "x": 112,
+      "y": 68,
+      "width": 96,
+      "height": 96
+    },
+    "skill_title": {
+      "x": 36,
+      "y": 180,
+      "width": 248,
+      "height": 52
+    },
+    "description": {
+      "x": 36,
+      "y": 246,
+      "width": 248,
+      "height": 158
+    }
+  },
+  "text_colors": {
+    "title": "#F1E5CD",
+    "description": "#E8E0D2",
+    "rarity_label": "use rarity_colors.<rarity>.text",
+    "level_label": "#CBBFAD",
+    "secondary": "#BCB5A7",
+    "surface": "#1B1B21"
+  },
+  "rarity_colors": {
+    "common": {
+      "primary": "#7D8387",
+      "highlight": "#D8DEDC",
+      "text": "#B1B4AF",
+      "gem": "#C3D6D4",
+      "shadow": "#303338",
+      "specular": "#F4F2E5",
+      "inner_pinstripe": "#A4B5B9"
+    },
+    "rare": {
+      "primary": "#608C81",
+      "highlight": "#C2E2D4",
+      "text": "#A0BCAA",
+      "gem": "#B5E6D3",
+      "shadow": "#263E3D",
+      "specular": "#EEF6E5",
+      "inner_pinstripe": "#8EC4B4"
+    },
+    "epic": {
+      "primary": "#9078A3",
+      "highlight": "#DDCBEA",
+      "text": "#BFA9C7",
+      "gem": "#DBC0ED",
+      "shadow": "#3B3047",
+      "specular": "#F8EBF7",
+      "inner_pinstripe": "#B8A2D1"
+    },
+    "legendary": {
+      "primary": "#A58A50",
+      "highlight": "#EAD69A",
+      "text": "#CCB477",
+      "gem": "#F5DE9D",
+      "shadow": "#493822",
+      "specular": "#FFF1CE",
+      "inner_pinstripe": "#D5BA78"
+    }
+  },
+  "rarity_silhouettes": {
+    "common": "Octagonal silver seal; compact chamfered corner clasps. Side detail: riveted silver clasp.",
+    "rare": "Pointed jade shield; angular corner runes. Side detail: angular jade rune clasp.",
+    "epic": "Winged amethyst spindle; branching corner filigree. Side detail: paired amethyst leaf branches.",
+    "legendary": "Antique-gold crown and open laurel; chased corner fans. Side detail: chased gold laurel and faceted jewel clasp."
+  },
+  "intended_layer_order_back_to_front": [
+    {
+      "layer": 0,
+      "asset": "background"
+    },
+    {
+      "layer": 1,
+      "asset": "one matching rarity frame"
+    },
+    {
+      "asset": "two copies of the matching rarity edge_ornament",
+      "placement_native": [
+        {
+          "side": "left",
+          "x": 0,
+          "y": 184,
+          "width": 28,
+          "height": 80,
+          "mirror_x": false,
+          "anchor": "middle-left",
+          "pivot_normalized": {
+            "x": 0,
+            "y": 0.5
+          }
+        },
+        {
+          "side": "right",
+          "x": 292,
+          "y": 184,
+          "width": 28,
+          "height": 80,
+          "mirror_x": true,
+          "anchor": "middle-right",
+          "pivot_normalized": {
+            "x": 1,
+            "y": 0.5
+          }
+        }
+      ],
+      "resize_behavior": "Keep 28x80 native dimensions; anchor to the left and right edges at vertical center. Uniform integer canvas scale is supported.",
+      "layer": 2
+    },
+    {
+      "layer": 3,
+      "asset": "Unity skill icon",
+      "region": "skill_icon",
+      "provided": false
+    },
+    {
+      "layer": 4,
+      "asset": "Unity text labels, title and description",
+      "regions": [
+        "rarity_label",
+        "level_label",
+        "skill_title",
+        "description"
+      ],
+      "provided": false
+    },
+    {
+      "layer": 5,
+      "asset": "one matching rarity emblem",
+      "placement": {
+        "x": 144,
+        "y": 410,
+        "width": 32,
+        "height": 32
+      },
+      "anchor": "bottom-center",
+      "bottom_margin_px": 6
+    },
+    {
+      "layer": 6,
+      "asset": "focus_overlay",
+      "visible": "when selected or focused"
+    }
+  ],
+  "unity_recommendations": {
+    "sprite_mesh_type": "Full Rect",
+    "texture_type": "Sprite (2D and UI)",
+    "filter_mode": "Point",
+    "compression": "None",
+    "generate_mipmaps": false,
+    "alpha_is_transparency": true,
+    "wrap_mode": "Clamp",
+    "image_type_background_frame_focus": "Sliced",
+    "image_type_emblems": "Simple",
+    "fill_center": true,
+    "preserve_native_border_thickness": true,
+    "sprite_pixels_per_unit": 100,
+    "canvas_reference_pixels_per_unit": 100,
+    "layout": "Use native dimensions or uniform integer scaling for crisp pixel clusters. When resizing a sliced card, position content and emblem with layout anchors; PNGs do not encode a responsive text layout.",
+    "corner_fixed_extent_px": 28,
+    "minimum_recommended_card_dimensions": {
+      "width": 320,
+      "height": 448
+    },
+    "image_type_edge_ornaments": "Simple; fixed dimensions, edge anchors; mirror horizontally on right"
+  },
+  "typography_recommendations": {
+    "font": "A readable serif or sans serif with full Vietnamese and Latin Extended Additional coverage; use the same font metrics for accented glyphs.",
+    "title": {
+      "font_size_px": 20,
+      "line_height_px": 26,
+      "max_lines": 2,
+      "wrapping": true,
+      "vertical_alignment": "middle"
+    },
+    "description": {
+      "font_size_px": 16,
+      "line_height_px": 22,
+      "max_lines_at_recommended_size": 7,
+      "wrapping": true,
+      "vertical_alignment": "top",
+      "overflow": "Never silently truncate. For unusually long localized copy, adjust layout or font size in Unity."
+    },
+    "labels": {
+      "font_size_px": 14,
+      "line_height_px": 20,
+      "max_lines": 1
+    },
+    "vietnamese": "Keep the full safe-region height available for stacked tone marks. No baked text, icon placeholders or artwork intrudes into the five safe regions."
+  },
+  "construction": {
+    "native_resolution": true,
+    "resampled": false,
+    "anti_aliasing": false,
+    "texture_location": "Fixed perimeter and corners only; content surface is a constant opaque #1B1B21.",
+    "frame_and_focus_content_regions": "Fully transparent.",
+    "background_transparency": "Transparent stepped silhouette exterior; opaque interior for reliable text contrast.",
+    "nine_slice": "Every ornamental corner stays inside a 28×28 fixed corner. Straight edge cross-sections are constant along their stretch axes; center background is flat and frame/overlay centers are transparent.",
+    "highlight_treatment": "Crisp one-pixel ivory-white upper lip, pale rarity-tinted left lip and coloured inner pinstripe. Sparse white corner catches; no blur, glow, resampling or content-region ornament.",
+    "edge_ornaments": "Four additional native 28x80 RGBA sprites, one per rarity. Each is reused at middle-left and mirrored at middle-right; all visible pixels stay within the 28px side borders. They remain separate so the frame and background retain undistorted Unity 9-slicing."
+  }
+}

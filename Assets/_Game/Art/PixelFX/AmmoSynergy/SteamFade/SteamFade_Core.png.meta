@@ -1,0 +1,971 @@
+fileFormatVersion: 2
+guid: 8257b2531d7060d47bdf066887e6e937
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4879601199478770326
+    second: SteamFade_Core_0
+  - first:
+      213: -7389146566412656432
+    second: SteamFade_Core_1
+  - first:
+      213: -6366647601929193943
+    second: SteamFade_Core_2
+  - first:
+      213: 6027727323461784272
+    second: SteamFade_Core_3
+  - first:
+      213: -1148219228659292861
+    second: SteamFade_Core_4
+  - first:
+      213: -7028964757445784245
+    second: SteamFade_Core_5
+  - first:
+      213: -7826630435203228111
+    second: SteamFade_Core_6
+  - first:
+      213: -7204412424262593949
+    second: SteamFade_Core_7
+  - first:
+      213: -1463324496821504191
+    second: SteamFade_Core_8
+  - first:
+      213: 273338224174687423
+    second: SteamFade_Core_9
+  - first:
+      213: -5254183265176605930
+    second: SteamFade_Core_10
+  - first:
+      213: -2654885142732596573
+    second: SteamFade_Core_11
+  - first:
+      213: 3916800189866899603
+    second: SteamFade_Core_12
+  - first:
+      213: 1987447600695241869
+    second: SteamFade_Core_13
+  - first:
+      213: 6875124352172530149
+    second: SteamFade_Core_14
+  - first:
+      213: 7157995483325702034
+    second: SteamFade_Core_15
+  - first:
+      213: 176526941769522612
+    second: SteamFade_Core_16
+  - first:
+      213: 3430033841359795964
+    second: SteamFade_Core_17
+  - first:
+      213: 4208142117903496822
+    second: SteamFade_Core_18
+  - first:
+      213: -4471893589371670079
+    second: SteamFade_Core_19
+  - first:
+      213: 8907591721031270379
+    second: SteamFade_Core_20
+  - first:
+      213: 6452876621251250782
+    second: SteamFade_Core_21
+  - first:
+      213: -5333034553571403303
+    second: SteamFade_Core_22
+  - first:
+      213: -6168275381848137816
+    second: SteamFade_Core_23
+  - first:
+      213: -1520853590088431057
+    second: SteamFade_Core_24
+  - first:
+      213: -8453902528419453213
+    second: SteamFade_Core_25
+  - first:
+      213: 3567347803400304288
+    second: SteamFade_Core_26
+  - first:
+      213: 159699985414024522
+    second: SteamFade_Core_27
+  - first:
+      213: 8155546963517562801
+    second: SteamFade_Core_28
+  - first:
+      213: 7433979225120597139
+    second: SteamFade_Core_29
+  - first:
+      213: 7336189878901868749
+    second: SteamFade_Core_30
+  - first:
+      213: -4210290730820261941
+    second: SteamFade_Core_31
+  - first:
+      213: -1699910913121205902
+    second: SteamFade_Core_32
+  - first:
+      213: 5201736984199029310
+    second: SteamFade_Core_33
+  - first:
+      213: 1381620775376543870
+    second: SteamFade_Core_34
+  - first:
+      213: -565733976907892895
+    second: SteamFade_Core_35
+  - first:
+      213: 214593128885381645
+    second: SteamFade_Core_36
+  - first:
+      213: 6492173824776056700
+    second: SteamFade_Core_37
+  - first:
+      213: -3988962336004388987
+    second: SteamFade_Core_38
+  - first:
+      213: 6253847510850599506
+    second: SteamFade_Core_39
+  - first:
+      213: -6287020235177976515
+    second: SteamFade_Core_40
+  - first:
+      213: -6308255150226217431
+    second: SteamFade_Core_41
+  - first:
+      213: -5932516402912494340
+    second: SteamFade_Core_42
+  - first:
+      213: -8904593727736703284
+    second: SteamFade_Core_43
+  - first:
+      213: 2209153325310696371
+    second: SteamFade_Core_44
+  - first:
+      213: 4646111279197743479
+    second: SteamFade_Core_45
+  - first:
+      213: 1605193403497435842
+    second: SteamFade_Core_46
+  - first:
+      213: -30696758552085648
+    second: SteamFade_Core_47
+  - first:
+      213: -7738800724309615717
+    second: SteamFade_Core_48
+  - first:
+      213: 7511571404430711676
+    second: SteamFade_Core_49
+  - first:
+      213: -3544008693408992007
+    second: SteamFade_Core_50
+  - first:
+      213: 1089810607258797119
+    second: SteamFade_Core_51
+  - first:
+      213: -139938271214391395
+    second: SteamFade_Core_52
+  - first:
+      213: -5751871404153635533
+    second: SteamFade_Core_53
+  - first:
+      213: -9199004678362865037
+    second: SteamFade_Core_54
+  - first:
+      213: -6671621359502127436
+    second: SteamFade_Core_55
+  - first:
+      213: 5209539310685297398
+    second: SteamFade_Core_56
+  - first:
+      213: 3273539811952395399
+    second: SteamFade_Core_57
+  - first:
+      213: -6880424829340667687
+    second: SteamFade_Core_58
+  - first:
+      213: 6516322752754379985
+    second: SteamFade_Core_59
+  - first:
+      213: -1645339335865163985
+    second: SteamFade_Core_60
+  - first:
+      213: -3257713124744644274
+    second: SteamFade_Core_61
+  - first:
+      213: 3357771104117103008
+    second: SteamFade_Core_62
+  - first:
+      213: -2673283517422696779
+    second: SteamFade_Core_63
+  - first:
+      213: -4079988166360717125
+    second: SteamFade_Core_64
+  - first:
+      213: -8108858044499369854
+    second: SteamFade_Core_65
+  - first:
+      213: 3721351778118691604
+    second: SteamFade_Core_66
+  - first:
+      213: 2307812485253964520
+    second: SteamFade_Core_67
+  - first:
+      213: 7098033503007999764
+    second: SteamFade_Core_68
+  - first:
+      213: 8585924793011724610
+    second: SteamFade_Core_69
+  - first:
+      213: 1365780151959839947
+    second: SteamFade_Core_70
+  - first:
+      213: 3716194390614067773
+    second: SteamFade_Core_71
+  - first:
+      213: -4045949118076847225
+    second: SteamFade_Core_72
+  - first:
+      213: -8304871403531444601
+    second: SteamFade_Core_73
+  - first:
+      213: -4480103753508882706
+    second: SteamFade_Core_74
+  - first:
+      213: -7542971336647212893
+    second: SteamFade_Core_75
+  - first:
+      213: -1766057555016906227
+    second: SteamFade_Core_76
+  - first:
+      213: 8827732827489381715
+    second: SteamFade_Core_77
+  - first:
+      213: 514808174411081290
+    second: SteamFade_Core_78
+  - first:
+      213: -6485965185365265853
+    second: SteamFade_Core_79
+  - first:
+      213: -3179506903220783009
+    second: SteamFade_Core_80
+  - first:
+      213: -6270198473201786199
+    second: SteamFade_Core_81
+  - first:
+      213: 5425042801326403533
+    second: SteamFade_Core_82
+  - first:
+      213: -5487206130337294185
+    second: SteamFade_Core_83
+  - first:
+      213: -5383077844355431347
+    second: SteamFade_Core_84
+  - first:
+      213: 3010982788083986223
+    second: SteamFade_Core_85
+  - first:
+      213: -2389187999343829200
+    second: SteamFade_Core_86
+  - first:
+      213: 8077197787276380824
+    second: SteamFade_Core_87
+  - first:
+      213: -4707153554648347412
+    second: SteamFade_Core_88
+  - first:
+      213: -3363961735303284635
+    second: SteamFade_Core_89
+  - first:
+      213: -3798878262455167720
+    second: SteamFade_Core_90
+  - first:
+      213: 2420980292084752130
+    second: SteamFade_Core_91
+  - first:
+      213: 3309320090563993638
+    second: SteamFade_Core_92
+  - first:
+      213: -7161480259124871587
+    second: SteamFade_Core_93
+  - first:
+      213: -4634779337571792573
+    second: SteamFade_Core_94
+  - first:
+      213: -5342974496552496458
+    second: SteamFade_Core_95
+  - first:
+      213: -4260902352725511727
+    second: SteamFade_Core_96
+  - first:
+      213: 4173268721556921420
+    second: SteamFade_Core_97
+  - first:
+      213: -4492088206264788786
+    second: SteamFade_Core_98
+  - first:
+      213: 1574446756973409288
+    second: SteamFade_Core_99
+  - first:
+      213: -6019386262316385769
+    second: SteamFade_Core_100
+  - first:
+      213: 9110836505651494543
+    second: SteamFade_Core_101
+  - first:
+      213: 2908561320194552637
+    second: SteamFade_Core_102
+  - first:
+      213: 3762752003581509171
+    second: SteamFade_Core_103
+  - first:
+      213: -4376991570048445314
+    second: SteamFade_Core_104
+  - first:
+      213: 4809887060708210587
+    second: SteamFade_Core_105
+  - first:
+      213: 1930997081645519979
+    second: SteamFade_Core_106
+  - first:
+      213: -8577469378694576581
+    second: SteamFade_Core_107
+  - first:
+      213: 3439784842601415495
+    second: SteamFade_Core_108
+  - first:
+      213: 2651296531968214558
+    second: SteamFade_Core_109
+  - first:
+      213: 5218918361607245436
+    second: SteamFade_Core_110
+  - first:
+      213: -417423383638521390
+    second: SteamFade_Core_111
+  - first:
+      213: -591272312619585685
+    second: SteamFade_Core_112
+  - first:
+      213: -7192714307029072340
+    second: SteamFade_Core_113
+  - first:
+      213: -8755639174243989502
+    second: SteamFade_Core_114
+  - first:
+      213: 9128632191296527496
+    second: SteamFade_Core_115
+  - first:
+      213: -5296697316473630835
+    second: SteamFade_Core_116
+  - first:
+      213: 6338965681979780175
+    second: SteamFade_Core_117
+  - first:
+      213: 1995000511530740141
+    second: SteamFade_Core_118
+  - first:
+      213: -3801380762129283396
+    second: SteamFade_Core_119
+  - first:
+      213: -4314733052682366567
+    second: SteamFade_Core_120
+  - first:
+      213: 5215917062603816450
+    second: SteamFade_Core_121
+  - first:
+      213: 7668102926285863449
+    second: SteamFade_Core_122
+  - first:
+      213: -8288289266257916726
+    second: SteamFade_Core_123
+  - first:
+      213: -9217110016125337473
+    second: SteamFade_Core_124
+  - first:
+      213: 3018245229550363403
+    second: SteamFade_Core_125
+  - first:
+      213: -1741653106935529768
+    second: SteamFade_Core_126
+  - first:
+      213: 5718685709653812028
+    second: SteamFade_Core_127
+  - first:
+      213: 1967965316755533779
+    second: SteamFade_Core_128
+  - first:
+      213: -8820214478851818330
+    second: SteamFade_Core_129
+  - first:
+      213: 6635411143191788461
+    second: SteamFade_Core_130
+  - first:
+      213: -8897518701194817783
+    second: SteamFade_Core_131
+  - first:
+      213: 3662458240606679747
+    second: SteamFade_Core_132
+  - first:
+      213: 6262690929912103749
+    second: SteamFade_Core_133
+  - first:
+      213: 7844572705506577963
+    second: SteamFade_Core_134
+  - first:
+      213: 3589762273403836481
+    second: SteamFade_Core_135
+  - first:
+      213: 7816019543597032017
+    second: SteamFade_Core_136
+  - first:
+      213: 7250305271314034766
+    second: SteamFade_Core_137
+  - first:
+      213: 8428974014280209836
+    second: SteamFade_Core_138
+  - first:
+      213: 9137337531982402286
+    second: SteamFade_Core_139
+  - first:
+      213: 9041164963560650079
+    second: SteamFade_Core_140
+  - first:
+      213: 1323798560157796343
+    second: SteamFade_Core_141
+  - first:
+      213: 1073752501153058742
+    second: SteamFade_Core_142
+  - first:
+      213: 2161843326296612465
+    second: SteamFade_Core_143
+  - first:
+      213: -4273518293967926071
+    second: SteamFade_Core_144
+  - first:
+      213: -8333736500090266362
+    second: SteamFade_Core_145
+  - first:
+      213: 131320936001258016
+    second: SteamFade_Core_146
+  - first:
+      213: 1092598354094926713
+    second: SteamFade_Core_147
+  - first:
+      213: 8556642612805426167
+    second: SteamFade_Core_148
+  - first:
+      213: 7000794546070653054
+    second: SteamFade_Core_149
+  - first:
+      213: -5199406573373115854
+    second: SteamFade_Core_150
+  - first:
+      213: -7441459410275704039
+    second: SteamFade_Core_151
+  - first:
+      213: 7946550426818908350
+    second: SteamFade_Core_152
+  - first:
+      213: 674154781528752337
+    second: SteamFade_Core_153
+  - first:
+      213: -1563319252877643931
+    second: SteamFade_Core_154
+  - first:
+      213: 1744709282597753596
+    second: SteamFade_Core_155
+  - first:
+      213: 105604260570970213
+    second: SteamFade_Core_156
+  - first:
+      213: -7954194213287914220
+    second: SteamFade_Core_157
+  - first:
+      213: -1341329854681726124
+    second: SteamFade_Core_158
+  - first:
+      213: 2776549261013991161
+    second: SteamFade_Core_159
+  - first:
+      213: -8419020165785040033
+    second: SteamFade_Core_160
+  - first:
+      213: -3488730121177146037
+    second: SteamFade_Core_161
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SteamFade_Core_10
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ba85e78246517b0800000000000000
+      internalID: -5254183265176605930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamFade_Core_11
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa16f36704f72bd0800000000000000
+      internalID: -2654885142732596573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamFade_Core_12
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 398f23545054b5630800000000000000
+      internalID: 3916800189866899603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamFade_Core_13
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c64291015d49b10800000000000000
+      internalID: 1987447600695241869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamFade_Core_14
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e991ed1c29596f50800000000000000
+      internalID: 6875124352172530149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamFade_Core_15
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f9a77a7fe465360800000000000000
+      internalID: 7157995483325702034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamFade_Core_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ead5b921b6376a418fe745c3883123d
+      internalID: -748597783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamFade_Core_01
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47affb8d789444e4bbea4fa43c748b5b
+      internalID: -455451697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamFade_Core_02
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60d4ef2d3f6710d478396ea9845cf500
+      internalID: -1705708978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamFade_Core_03
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5722ee019b8654468e1c6cce3d4b8c5
+      internalID: -1603425656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamFade_Core_04
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d1790ab83f581848bcc1abd26d3ae37
+      internalID: 642715080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamFade_Core_05
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2f4aba39cfc9904496232bb95822162
+      internalID: 715363942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamFade_Core_06
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e918dedd5d9c1ac4d9d48bb6326ec2c0
+      internalID: -1248739199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamFade_Core_07
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b204a84f216ad54aac919040c7c4198
+      internalID: 1063256806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamFade_Core_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8555242e918826a4387afc82c8a6a5bd
+      internalID: -1654055014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamFade_Core_09
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c56120ef48cfa474a996101dd598d2fc
+      internalID: -1512975305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8642f14d4ec05b94da0ab1e2ffeb6842
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SteamFade_Core_00: -748597783
+      SteamFade_Core_01: -455451697
+      SteamFade_Core_02: -1705708978
+      SteamFade_Core_03: -1603425656
+      SteamFade_Core_04: 642715080
+      SteamFade_Core_05: 715363942
+      SteamFade_Core_06: -1248739199
+      SteamFade_Core_07: 1063256806
+      SteamFade_Core_08: -1654055014
+      SteamFade_Core_09: -1512975305
+      SteamFade_Core_10: -5254183265176605930
+      SteamFade_Core_11: -2654885142732596573
+      SteamFade_Core_12: 3916800189866899603
+      SteamFade_Core_13: 1987447600695241869
+      SteamFade_Core_14: 6875124352172530149
+      SteamFade_Core_15: 7157995483325702034
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

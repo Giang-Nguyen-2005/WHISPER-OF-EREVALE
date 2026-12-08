@@ -1,0 +1,644 @@
+fileFormatVersion: 2
+guid: 423147cad1c6fb54eb7fbe1a980f3140
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6153961442053689833
+    second: CircuitLink_Glow_0
+  - first:
+      213: -2689352023518393096
+    second: CircuitLink_Glow_1
+  - first:
+      213: -2410951483221117818
+    second: CircuitLink_Glow_2
+  - first:
+      213: 9184601352866467266
+    second: CircuitLink_Glow_3
+  - first:
+      213: -1554515200716980746
+    second: CircuitLink_Glow_4
+  - first:
+      213: 9015948809013581389
+    second: CircuitLink_Glow_5
+  - first:
+      213: 7604926247503637864
+    second: CircuitLink_Glow_6
+  - first:
+      213: 6379753934315145502
+    second: CircuitLink_Glow_7
+  - first:
+      213: -8375211037104516027
+    second: CircuitLink_Glow_8
+  - first:
+      213: 7482912677977729756
+    second: CircuitLink_Glow_9
+  - first:
+      213: -8841189466108768302
+    second: CircuitLink_Glow_10
+  - first:
+      213: -3330803151364835700
+    second: CircuitLink_Glow_11
+  - first:
+      213: 5973363126011988683
+    second: CircuitLink_Glow_12
+  - first:
+      213: 1263290393649353224
+    second: CircuitLink_Glow_13
+  - first:
+      213: -9101955188179145405
+    second: CircuitLink_Glow_14
+  - first:
+      213: 7188159450644704024
+    second: CircuitLink_Glow_15
+  - first:
+      213: 191641247232486602
+    second: CircuitLink_Glow_16
+  - first:
+      213: -5254446711938479884
+    second: CircuitLink_Glow_17
+  - first:
+      213: 8600011423918041784
+    second: CircuitLink_Glow_18
+  - first:
+      213: -4986991503524151971
+    second: CircuitLink_Glow_19
+  - first:
+      213: -5038477551540229319
+    second: CircuitLink_Glow_20
+  - first:
+      213: -6208061589733189445
+    second: CircuitLink_Glow_21
+  - first:
+      213: 7931617480709707344
+    second: CircuitLink_Glow_22
+  - first:
+      213: -1335521692294398988
+    second: CircuitLink_Glow_23
+  - first:
+      213: -3795358996739107672
+    second: CircuitLink_Glow_24
+  - first:
+      213: 7094780293411962349
+    second: CircuitLink_Glow_25
+  - first:
+      213: -9021944804469494834
+    second: CircuitLink_Glow_26
+  - first:
+      213: -2218856139716620070
+    second: CircuitLink_Glow_27
+  - first:
+      213: 4168372836099245404
+    second: CircuitLink_Glow_28
+  - first:
+      213: 5088605645463790830
+    second: CircuitLink_Glow_29
+  - first:
+      213: 8108906104636979999
+    second: CircuitLink_Glow_30
+  - first:
+      213: 7857830428989124411
+    second: CircuitLink_Glow_31
+  - first:
+      213: -8673463312518732724
+    second: CircuitLink_Glow_32
+  - first:
+      213: 9171660752589025347
+    second: CircuitLink_Glow_33
+  - first:
+      213: 1961348045300564092
+    second: CircuitLink_Glow_34
+  - first:
+      213: 2365383982779517941
+    second: CircuitLink_Glow_35
+  - first:
+      213: 5510117011256684252
+    second: CircuitLink_Glow_36
+  - first:
+      213: 8941352121591572946
+    second: CircuitLink_Glow_37
+  - first:
+      213: -3850219722876530367
+    second: CircuitLink_Glow_38
+  - first:
+      213: -858711210770973161
+    second: CircuitLink_Glow_39
+  - first:
+      213: 2360103443665697733
+    second: CircuitLink_Glow_40
+  - first:
+      213: -8000903305237122621
+    second: CircuitLink_Glow_41
+  - first:
+      213: -3255174797645769085
+    second: CircuitLink_Glow_42
+  - first:
+      213: 8431555057164297318
+    second: CircuitLink_Glow_43
+  - first:
+      213: 9186394902909369596
+    second: CircuitLink_Glow_44
+  - first:
+      213: -6586991075943632939
+    second: CircuitLink_Glow_45
+  - first:
+      213: -5920958202703072403
+    second: CircuitLink_Glow_46
+  - first:
+      213: 8531317202907085047
+    second: CircuitLink_Glow_47
+  - first:
+      213: -7187494671420655291
+    second: CircuitLink_Glow_48
+  - first:
+      213: -2248990068625854662
+    second: CircuitLink_Glow_49
+  - first:
+      213: -5057034131540287428
+    second: CircuitLink_Glow_50
+  - first:
+      213: -7940146328124308448
+    second: CircuitLink_Glow_51
+  - first:
+      213: 7870927466738918977
+    second: CircuitLink_Glow_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CircuitLink_Glow_10
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 24
+        width: 96
+        height: 24
+      alignment: 9
+      pivot: {x: 0.083333336, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df49a0f509cd4580800000000000000
+      internalID: -8841189466108768302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitLink_Glow_11
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 24
+        width: 96
+        height: 24
+      alignment: 9
+      pivot: {x: 0.083333336, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c86b5226e2c96c1d0800000000000000
+      internalID: -3330803151364835700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitLink_Glow_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 96
+        height: 24
+      alignment: 9
+      pivot: {x: 0.083333336, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca8c586d16a5e250800000000000000
+      internalID: 5973363126011988683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitLink_Glow_13
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 96
+        height: 24
+      alignment: 9
+      pivot: {x: 0.083333336, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80212a97beb188110800000000000000
+      internalID: 1263290393649353224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitLink_Glow_14
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 96
+        height: 24
+      alignment: 9
+      pivot: {x: 0.083333336, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34dee070bfb5fa180800000000000000
+      internalID: -9101955188179145405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitLink_Glow_15
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 96
+        height: 24
+      alignment: 9
+      pivot: {x: 0.083333336, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b6b849fe871c360800000000000000
+      internalID: 7188159450644704024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitLink_Glow_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 72
+        width: 96
+        height: 24
+      alignment: 9
+      pivot: {x: 0.083333336, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 580e357e79a33d74fb37b9c451987a01
+      internalID: -88396936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitLink_Glow_01
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 72
+        width: 96
+        height: 24
+      alignment: 9
+      pivot: {x: 0.083333336, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50899005d5ad6c94a9e396a8dcdb475b
+      internalID: -1359884493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitLink_Glow_02
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 72
+        width: 96
+        height: 24
+      alignment: 9
+      pivot: {x: 0.083333336, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd7577c09a83d3143bf7716d77de8423
+      internalID: -298606864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitLink_Glow_03
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 72
+        width: 96
+        height: 24
+      alignment: 9
+      pivot: {x: 0.083333336, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14d7a6fa219d91a4583dae1bc51f59d6
+      internalID: -282568190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitLink_Glow_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 48
+        width: 96
+        height: 24
+      alignment: 9
+      pivot: {x: 0.083333336, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a3aaad90370ab24d8fca39538f5cdef
+      internalID: 1773393874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitLink_Glow_05
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 48
+        width: 96
+        height: 24
+      alignment: 9
+      pivot: {x: 0.083333336, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77dcec0980baed343906b48ac5cd6e6d
+      internalID: 2035104888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitLink_Glow_06
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 48
+        width: 96
+        height: 24
+      alignment: 9
+      pivot: {x: 0.083333336, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4bb5abae7dcbe449b5ebfe3d8df003d
+      internalID: 645165482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitLink_Glow_07
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 48
+        width: 96
+        height: 24
+      alignment: 9
+      pivot: {x: 0.083333336, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d91fef613c1073947ac3dc5d2d58a208
+      internalID: 1809281667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitLink_Glow_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 24
+        width: 96
+        height: 24
+      alignment: 9
+      pivot: {x: 0.083333336, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: daa873af1b9d66040b3605726b3b48ce
+      internalID: -122055234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CircuitLink_Glow_09
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 24
+        width: 96
+        height: 24
+      alignment: 9
+      pivot: {x: 0.083333336, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f70fa8ceedb7e5546861bbe6b1dd289d
+      internalID: 1139465624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f591245d3a490f948ae6bbfd11d3870a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CircuitLink_Glow_00: -88396936
+      CircuitLink_Glow_01: -1359884493
+      CircuitLink_Glow_02: -298606864
+      CircuitLink_Glow_03: -282568190
+      CircuitLink_Glow_04: 1773393874
+      CircuitLink_Glow_05: 2035104888
+      CircuitLink_Glow_06: 645165482
+      CircuitLink_Glow_07: 1809281667
+      CircuitLink_Glow_08: -122055234
+      CircuitLink_Glow_09: 1139465624
+      CircuitLink_Glow_10: -8841189466108768302
+      CircuitLink_Glow_11: -3330803151364835700
+      CircuitLink_Glow_12: 5973363126011988683
+      CircuitLink_Glow_13: 1263290393649353224
+      CircuitLink_Glow_14: -9101955188179145405
+      CircuitLink_Glow_15: 7188159450644704024
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

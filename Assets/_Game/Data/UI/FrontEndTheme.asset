@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1245f442561ac14db3a9c291348ed0d, type: 3}
+  m_Name: FrontEndTheme
+  m_EditorClassIdentifier: Assembly-CSharp::FrontEndTheme
+  panel: {fileID: 21300000, guid: 094a5c55d53855043bc0b1e1be29dcd0, type: 3}
+  button: {fileID: 21300000, guid: 8dbd7f165f3442e4d8c6193c0efd8943, type: 3}
+  ornament: {fileID: 4041595323842263105, guid: dab3d81dacf99bd488199a4e632399d6, type: 3}
+  coin: {fileID: -3602265618564033934, guid: b86a21811bb6b12489b0db0ab256a53c, type: 3}
+  vitalityIcon: {fileID: -4787381566174137110, guid: 9c4f74ac37c558447857d4c0c4039be2, type: 3}
+  gemIcon: {fileID: 8710723752907654049, guid: 43860dff689ea644aaee7f3d0321bd3f, type: 3}
+  manaIcon: {fileID: -7144568967892866918, guid: ea90ad9fa0a6dc447baba473a97a9c8d, type: 3}
+  spiritFrames:
+  - {fileID: -826740190, guid: dca54a6c93ae3b241acaec232a7ca394, type: 3}
+  - {fileID: 716029240, guid: dca54a6c93ae3b241acaec232a7ca394, type: 3}
+  - {fileID: -1232588029, guid: dca54a6c93ae3b241acaec232a7ca394, type: 3}
+  - {fileID: -1774574275, guid: dca54a6c93ae3b241acaec232a7ca394, type: 3}
+  - {fileID: -803088007, guid: dca54a6c93ae3b241acaec232a7ca394, type: 3}
+  - {fileID: 928267516, guid: dca54a6c93ae3b241acaec232a7ca394, type: 3}
+  - {fileID: 736273139, guid: dca54a6c93ae3b241acaec232a7ca394, type: 3}
+  - {fileID: -1027128288, guid: dca54a6c93ae3b241acaec232a7ca394, type: 3}
+  - {fileID: 23273719, guid: dca54a6c93ae3b241acaec232a7ca394, type: 3}
+  - {fileID: -372551557, guid: dca54a6c93ae3b241acaec232a7ca394, type: 3}
+  - {fileID: -7183117198165375127, guid: dca54a6c93ae3b241acaec232a7ca394, type: 3}
+  - {fileID: -2740619239565206044, guid: dca54a6c93ae3b241acaec232a7ca394, type: 3}
+  - {fileID: -482480700086729294, guid: dca54a6c93ae3b241acaec232a7ca394, type: 3}
+  - {fileID: -980040627129578912, guid: dca54a6c93ae3b241acaec232a7ca394, type: 3}
+  - {fileID: -6134626611721476560, guid: dca54a6c93ae3b241acaec232a7ca394, type: 3}
+  - {fileID: 825184187949601222, guid: dca54a6c93ae3b241acaec232a7ca394, type: 3}
+  purchaseFrames:
+  - {fileID: -615192294, guid: e2480bf3be9e0c749adfa4a467d4e5bb, type: 3}
+  - {fileID: 1025452864, guid: e2480bf3be9e0c749adfa4a467d4e5bb, type: 3}
+  - {fileID: -909614441, guid: e2480bf3be9e0c749adfa4a467d4e5bb, type: 3}
+  - {fileID: -982007652, guid: e2480bf3be9e0c749adfa4a467d4e5bb, type: 3}
+  - {fileID: 369925262, guid: e2480bf3be9e0c749adfa4a467d4e5bb, type: 3}
+  - {fileID: -2036939853, guid: e2480bf3be9e0c749adfa4a467d4e5bb, type: 3}
+  font: {fileID: 11400000, guid: dfc2e3006f8661f40ac1d7322f39185b, type: 2}
+  credits: 'WHISPER OF EREVALE
+
+
+    Unity 6 / TextMesh Pro
+
+    Thaleah Pixel Font
+
+    Liberation Sans (OFL)
+
+    Terrain: Ansimuz / Willosuna
+
+    VFX:
+    PixelFX / stylized-vfx-lab
+
+
+    UI, character, environment and audio assets:
+
+    imported
+    project packs
+
+    Source inventory: docs/ASSET_CREDITS.md'

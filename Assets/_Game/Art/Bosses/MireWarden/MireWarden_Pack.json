@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "bossId": "mire-warden",
+  "bossName": "Mire Warden — Cổ Vệ Đầm Lầy",
+  "artStyle": "Octopath Traveler II inspired top-down pixel art (64px-tier detail)",
+  "cellSize": {
+    "w": 128,
+    "h": 128
+  },
+  "standingHeightPixels": 80,
+  "heroReferenceHeightPixels": 28,
+  "pivot": {
+    "x": 64,
+    "y": 108
+  },
+  "pivotNormalized": {
+    "x": 0.5,
+    "y": 0.84375
+  },
+  "pivotOrigin": "top-left",
+  "ppu": 32,
+  "directions": [
+    "South",
+    "North",
+    "East",
+    "West"
+  ],
+  "enragedPhase": {
+    "hpThresholdRatio": 0.5,
+    "renderMode": "separate-overlay-sheet",
+    "notes": "Composite *_EnragedOverlay.png on top of base clip below 50% HP; no full clip redraw required."
+  },
+  "anatomicalHandedness": {
+    "slamBoulderArm": "anatomical-right (viewer-left facing South, viewer-right facing North, near facing East, far facing West)",
+    "rootClawArm": "anatomical-left (viewer-right facing South, viewer-left facing North, far facing East, near facing West)"
+  },
+  "clips": {
+    "Idle": {
+      "image": "MireWarden_Idle.png",
+      "metadata": "MireWarden_Idle.json",
+      "frameCount": 16,
+      "fps": 16,
+      "loop": true,
+      "impactFrame": null,
+      "directions": [
+        "South",
+        "North",
+        "East",
+        "West"
+      ],
+      "enragedOverlayImage": "MireWarden_Idle_EnragedOverlay.png"
+    },
+    "Walk": {
+      "image": "MireWarden_Walk.png",
+      "metadata": "MireWarden_Walk.json",
+      "frameCount": 16,
+      "fps": 16,
+      "loop": true,
+      "impactFrame": null,
+      "directions": [
+        "South",
+        "North",
+        "East",
+        "West"
+      ],
+      "enragedOverlayImage": "MireWarden_Walk_EnragedOverlay.png"
+    },
+    "ChargeWindup": {
+      "image": "MireWarden_ChargeWindup.png",
+      "metadata": "MireWarden_ChargeWindup.json",
+      "frameCount": 24,
+      "fps": 30,
+      "loop": false,
+      "impactFrame": null,
+      "directions": [
+        "South",
+        "North",
+        "East",
+        "West"
+      ],
+      "enragedOverlayImage": "MireWarden_ChargeWindup_EnragedOverlay.png"
+    },
+    "Charge": {
+      "image": "MireWarden_Charge.png",
+      "metadata": "MireWarden_Charge.json",
+      "frameCount": 16,
+      "fps": 30,
+      "loop": true,
+      "impactFrame": null,
+      "directions": [
+        "South",
+        "North",
+        "East",
+        "West"
+      ],
+      "enragedOverlayImage": "MireWarden_Charge_EnragedOverlay.png"
+    },
+    "SlamWindup": {
+      "image": "MireWarden_SlamWindup.png",
+      "metadata": "MireWarden_SlamWindup.json",
+      "frameCount": 24,
+      "fps": 30,
+      "loop": false,
+      "impactFrame": null,
+      "directions": [
+        "South",
+        "North",
+        "East",
+        "West"
+      ],
+      "enragedOverlayImage": "MireWarden_SlamWindup_EnragedOverlay.png"
+    },
+    "SlamImpact": {
+      "image": "MireWarden_SlamImpact.png",
+      "metadata": "MireWarden_SlamImpact.json",
+      "frameCount": 16,
+      "fps": 30,
+      "loop": false,
+      "impactFrame": 3,
+      "directions": [
+        "South",
+        "North",
+        "East",
+        "West"
+      ],
+      "enragedOverlayImage": "MireWarden_SlamImpact_EnragedOverlay.png",
+      "separateVfxImage": "MireWarden_SlamVFX.png"
+    },
+    "Recovery": {
+      "image": "MireWarden_Recovery.png",
+      "metadata": "MireWarden_Recovery.json",
+      "frameCount": 16,
+      "fps": 30,
+      "loop": false,
+      "impactFrame": null,
+      "directions": [
+        "South",
+        "North",
+        "East",
+        "West"
+      ],
+      "enragedOverlayImage": "MireWarden_Recovery_EnragedOverlay.png"
+    },
+    "Death": {
+      "image": "MireWarden_Death.png",
+      "metadata": "MireWarden_Death.json",
+      "frameCount": 24,
+      "fps": 30,
+      "loop": false,
+      "impactFrame": null,
+      "directions": [
+        "South",
+        "North",
+        "East",
+        "West"
+      ]
+    }
+  },
+  "separateVfx": {
+    "SlamVFX": {
+      "pairedClip": "SlamImpact",
+      "image": "MireWarden_SlamVFX.png",
+      "metadata": "MireWarden_SlamVFX.json",
+      "frameCount": 16,
+      "fps": 30,
+      "impactFrame": 3
+    }
+  }
+}

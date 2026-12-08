@@ -1,0 +1,563 @@
+fileFormatVersion: 2
+guid: a60cc3c35d2a00641ab0a4a7ba1227e2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7608743878630302654
+    second: SpearThrust_Grand_Core_0
+  - first:
+      213: -1215645631099196180
+    second: SpearThrust_Grand_Core_1
+  - first:
+      213: -4165934888390010096
+    second: SpearThrust_Grand_Core_2
+  - first:
+      213: 7971697750552539227
+    second: SpearThrust_Grand_Core_3
+  - first:
+      213: -2337047901112212174
+    second: SpearThrust_Grand_Core_4
+  - first:
+      213: -326078928971545183
+    second: SpearThrust_Grand_Core_5
+  - first:
+      213: -49790837172667790
+    second: SpearThrust_Grand_Core_6
+  - first:
+      213: -1233784143750935953
+    second: SpearThrust_Grand_Core_7
+  - first:
+      213: -7833482526499268243
+    second: SpearThrust_Grand_Core_8
+  - first:
+      213: -1295172124207551048
+    second: SpearThrust_Grand_Core_9
+  - first:
+      213: -8896884029128709526
+    second: SpearThrust_Grand_Core_10
+  - first:
+      213: -5153590537286763699
+    second: SpearThrust_Grand_Core_11
+  - first:
+      213: 2245483026597605743
+    second: SpearThrust_Grand_Core_12
+  - first:
+      213: 708551076813098479
+    second: SpearThrust_Grand_Core_13
+  - first:
+      213: 3060066958553282852
+    second: SpearThrust_Grand_Core_14
+  - first:
+      213: -6919730912441871658
+    second: SpearThrust_Grand_Core_15
+  - first:
+      213: -8957009908996354786
+    second: SpearThrust_Grand_Core_16
+  - first:
+      213: -195010826848876930
+    second: SpearThrust_Grand_Core_17
+  - first:
+      213: -8293833995053768558
+    second: SpearThrust_Grand_Core_18
+  - first:
+      213: -5995273505405586040
+    second: SpearThrust_Grand_Core_19
+  - first:
+      213: -7772516759784010888
+    second: SpearThrust_Grand_Core_20
+  - first:
+      213: -4439831098432289947
+    second: SpearThrust_Grand_Core_21
+  - first:
+      213: 4665511706214855831
+    second: SpearThrust_Grand_Core_22
+  - first:
+      213: 351556935779816796
+    second: SpearThrust_Grand_Core_23
+  - first:
+      213: 8291330237299798331
+    second: SpearThrust_Grand_Core_24
+  - first:
+      213: -4923182711080920852
+    second: SpearThrust_Grand_Core_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SpearThrust_Grand_Core_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 160
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.15, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6aefebfc1be78480800000000000000
+      internalID: -8896884029128709526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearThrust_Grand_Core_11
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 160
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.15, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b353316b4ca78b0800000000000000
+      internalID: -5153590537286763699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearThrust_Grand_Core_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.15, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61f4856aee892f10800000000000000
+      internalID: 2245483026597605743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearThrust_Grand_Core_13
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.15, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fed4aa6437745d900800000000000000
+      internalID: 708551076813098479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearThrust_Grand_Core_14
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.15, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4297a759faa877a20800000000000000
+      internalID: 3060066958553282852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearThrust_Grand_Core_15
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.15, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2dc9eb56d28ff90800000000000000
+      internalID: -6919730912441871658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearThrust_Grand_Core_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.15, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0e97646910c4ca448ed02ad739fa9f2
+      internalID: -578949364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearThrust_Grand_Core_01
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 480
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.15, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6501ab84645151741b7297ac2411bdf2
+      internalID: -856932553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearThrust_Grand_Core_02
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 480
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.15, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 882900cfc729f69419027a0bcb994d7e
+      internalID: -313661907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearThrust_Grand_Core_03
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 480
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.15, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc4462da231878943a2f6a080d3cfbdc
+      internalID: 1146227554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearThrust_Grand_Core_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.15, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 776c270db489ed343ae74bd9c165323b
+      internalID: 566829211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearThrust_Grand_Core_05
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 320
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.15, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae1e47d53b542754dadffa532ee04078
+      internalID: -1808657774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearThrust_Grand_Core_06
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 320
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.15, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12672f30fb9999d4098e5ef2f6456386
+      internalID: -2039133731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearThrust_Grand_Core_07
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 320
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.15, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 818db74a13b232a4c857ecaa450b8639
+      internalID: 666489329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearThrust_Grand_Core_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.15, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b83aef58595079d4aa9e1d3083235114
+      internalID: 1417159840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpearThrust_Grand_Core_09
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 160
+        width: 320
+        height: 160
+      alignment: 9
+      pivot: {x: 0.15, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30d1fccea9d8e204ebd3cc1780889188
+      internalID: -1455170701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c5d27b80fc5f1534a8b95103402dd779
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SpearThrust_Grand_Core_00: -578949364
+      SpearThrust_Grand_Core_01: -856932553
+      SpearThrust_Grand_Core_02: -313661907
+      SpearThrust_Grand_Core_03: 1146227554
+      SpearThrust_Grand_Core_04: 566829211
+      SpearThrust_Grand_Core_05: -1808657774
+      SpearThrust_Grand_Core_06: -2039133731
+      SpearThrust_Grand_Core_07: 666489329
+      SpearThrust_Grand_Core_08: 1417159840
+      SpearThrust_Grand_Core_09: -1455170701
+      SpearThrust_Grand_Core_10: -8896884029128709526
+      SpearThrust_Grand_Core_11: -5153590537286763699
+      SpearThrust_Grand_Core_12: 2245483026597605743
+      SpearThrust_Grand_Core_13: 708551076813098479
+      SpearThrust_Grand_Core_14: 3060066958553282852
+      SpearThrust_Grand_Core_15: -6919730912441871658
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,308 @@
+{
+  "passed": true,
+  "animations": {
+    "Mark": {
+      "sha256": "ba0433ef2c31a0c480866c3f1bcf94f5d32b138dd39bf8f80b4b0144f2dadcf8",
+      "sheetSize": [
+        256,
+        32
+      ],
+      "frameCount": 8,
+      "fps": 12,
+      "loop": true,
+      "boundsPerFrame": [
+        [
+          5,
+          7,
+          27,
+          25
+        ],
+        [
+          5,
+          7,
+          27,
+          25
+        ],
+        [
+          6,
+          4,
+          26,
+          28
+        ],
+        [
+          8,
+          4,
+          24,
+          28
+        ],
+        [
+          9,
+          4,
+          23,
+          28
+        ],
+        [
+          8,
+          4,
+          24,
+          28
+        ],
+        [
+          6,
+          4,
+          26,
+          28
+        ],
+        [
+          5,
+          7,
+          27,
+          25
+        ]
+      ],
+      "minimumClearMarginPx": 4,
+      "allNonEmptyBoundsCentred": true,
+      "paletteAndAlphaExact": true,
+      "lastFrameTransparent": false,
+      "maximumPeakWhitePixels": 0,
+      "effectPixelsPerFrame": [
+        128,
+        126,
+        122,
+        124,
+        124,
+        124,
+        122,
+        126
+      ],
+      "loopCheck": {
+        "cyclicFrameDifferences": [
+          23036,
+          26582,
+          23372,
+          21542,
+          21542,
+          23372,
+          26582,
+          23036
+        ],
+        "seamWithinNormalStep": true
+      }
+    },
+    "ResonanceBurst": {
+      "sha256": "a884dc156be834ba70b5ef123f7f59a7f7829599396067beb12f2baae0b51334",
+      "sheetSize": [
+        768,
+        96
+      ],
+      "frameCount": 8,
+      "fps": 24,
+      "loop": false,
+      "boundsPerFrame": [
+        [
+          44,
+          44,
+          52,
+          52
+        ],
+        [
+          32,
+          32,
+          64,
+          64
+        ],
+        [
+          8,
+          8,
+          88,
+          88
+        ],
+        [
+          8,
+          8,
+          88,
+          88
+        ],
+        [
+          9,
+          9,
+          87,
+          87
+        ],
+        [
+          12,
+          12,
+          84,
+          84
+        ],
+        [
+          11,
+          11,
+          85,
+          85
+        ],
+        null
+      ],
+      "minimumClearMarginPx": 8,
+      "allNonEmptyBoundsCentred": true,
+      "paletteAndAlphaExact": true,
+      "lastFrameTransparent": true,
+      "maximumPeakWhitePixels": 12,
+      "effectPixelsPerFrame": [
+        28,
+        360,
+        1144,
+        408,
+        184,
+        64,
+        40
+      ],
+      "loopCheck": null
+    },
+    "GuardLoop": {
+      "sha256": "b132501891bb70890138efa8627b7c4765280aaee53f8a4f65df370b234ebf6c",
+      "sheetSize": [
+        512,
+        64
+      ],
+      "frameCount": 8,
+      "fps": 12,
+      "loop": true,
+      "boundsPerFrame": [
+        [
+          10,
+          6,
+          54,
+          58
+        ],
+        [
+          10,
+          6,
+          54,
+          58
+        ],
+        [
+          10,
+          6,
+          54,
+          58
+        ],
+        [
+          10,
+          6,
+          54,
+          58
+        ],
+        [
+          10,
+          6,
+          54,
+          58
+        ],
+        [
+          10,
+          6,
+          54,
+          58
+        ],
+        [
+          10,
+          6,
+          54,
+          58
+        ],
+        [
+          10,
+          6,
+          54,
+          58
+        ]
+      ],
+      "minimumClearMarginPx": 6,
+      "allNonEmptyBoundsCentred": true,
+      "paletteAndAlphaExact": true,
+      "lastFrameTransparent": false,
+      "maximumPeakWhitePixels": 0,
+      "effectPixelsPerFrame": [
+        292,
+        292,
+        292,
+        292,
+        292,
+        292,
+        292,
+        292
+      ],
+      "loopCheck": {
+        "cyclicFrameDifferences": [
+          7224,
+          12106,
+          9244,
+          7690,
+          7690,
+          9244,
+          12106,
+          7224
+        ],
+        "seamWithinNormalStep": true
+      }
+    },
+    "GuardBreak": {
+      "sha256": "c978dd2ae80306064401c26b43acc3bedff116f019242a7b9893ec516d9d320b",
+      "sheetSize": [
+        384,
+        64
+      ],
+      "frameCount": 6,
+      "fps": 24,
+      "loop": false,
+      "boundsPerFrame": [
+        [
+          10,
+          6,
+          54,
+          58
+        ],
+        [
+          10,
+          6,
+          54,
+          58
+        ],
+        [
+          9,
+          5,
+          55,
+          59
+        ],
+        [
+          8,
+          5,
+          56,
+          59
+        ],
+        [
+          8,
+          4,
+          56,
+          60
+        ],
+        null
+      ],
+      "minimumClearMarginPx": 4,
+      "allNonEmptyBoundsCentred": true,
+      "paletteAndAlphaExact": true,
+      "lastFrameTransparent": true,
+      "maximumPeakWhitePixels": 12,
+      "effectPixelsPerFrame": [
+        292,
+        292,
+        160,
+        120,
+        72
+      ],
+      "loopCheck": null
+    }
+  },
+  "guardBreakFrame0MatchesGuardLoopFrame0": true
+}

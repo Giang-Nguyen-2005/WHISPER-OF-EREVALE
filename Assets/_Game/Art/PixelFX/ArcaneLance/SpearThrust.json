@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "name": "Thương Vọng Âm — Arcane Lance v1",
+  "frameSize": {
+    "w": 160,
+    "h": 96
+  },
+  "sheet": {
+    "w": 1920,
+    "h": 96,
+    "columns": 12,
+    "rows": 1,
+    "spacing": 0,
+    "border": 0
+  },
+  "frameCount": 12,
+  "fps": 30,
+  "duration": 0.4,
+  "durationMs": 400,
+  "loop": false,
+  "ppu": 32,
+  "pivot": {
+    "x": 48,
+    "y": 48
+  },
+  "pivotOrigin": "top-left",
+  "pivotNormalized": {
+    "x": 0.3,
+    "y": 0.5
+  },
+  "coordinateOrigin": "top-left",
+  "direction": "right",
+  "impactFrame": 4,
+  "impactTip": {
+    "x": 112,
+    "y": 48
+  },
+  "reachPixels": 64,
+  "reachWorldUnits": 2,
+  "alphaMode": "straight",
+  "trimmed": false,
+  "rotated": false,
+  "palette": [
+    "#233B54",
+    "#2F6380",
+    "#428699",
+    "#60AFB8",
+    "#88DDD5",
+    "#B8E8D9",
+    "#E0EED5",
+    "#FFF4DB",
+    "#806D50",
+    "#AB915E",
+    "#D8B975",
+    "#F1D99F",
+    "#457A89"
+  ],
+  "placeholdersExported": false,
+  "layers": [
+    {
+      "name": "Core",
+      "image": "SpearThrust_Core.png",
+      "filterMode": "Point",
+      "blendMode": "alpha",
+      "contents": "body + two delayed afterimages + shards"
+    },
+    {
+      "name": "Glow",
+      "image": "SpearThrust_Glow.png",
+      "filterMode": "Bilinear",
+      "blendMode": "additive",
+      "previewStrength": 0.7
+    }
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "timeMs": 0,
+      "durationMs": 33.333333333333336,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      }
+    },
+    {
+      "index": 1,
+      "timeMs": 33.333333333333336,
+      "durationMs": 33.333333333333336,
+      "rect": {
+        "x": 160,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      }
+    },
+    {
+      "index": 2,
+      "timeMs": 66.66666666666667,
+      "durationMs": 33.333333333333336,
+      "rect": {
+        "x": 320,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      }
+    },
+    {
+      "index": 3,
+      "timeMs": 100,
+      "durationMs": 33.333333333333336,
+      "rect": {
+        "x": 480,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      }
+    },
+    {
+      "index": 4,
+      "timeMs": 133.33333333333334,
+      "durationMs": 33.333333333333336,
+      "rect": {
+        "x": 640,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      }
+    },
+    {
+      "index": 5,
+      "timeMs": 166.66666666666666,
+      "durationMs": 33.333333333333336,
+      "rect": {
+        "x": 800,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      }
+    },
+    {
+      "index": 6,
+      "timeMs": 200,
+      "durationMs": 33.333333333333336,
+      "rect": {
+        "x": 960,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      }
+    },
+    {
+      "index": 7,
+      "timeMs": 233.33333333333334,
+      "durationMs": 33.333333333333336,
+      "rect": {
+        "x": 1120,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      }
+    },
+    {
+      "index": 8,
+      "timeMs": 266.6666666666667,
+      "durationMs": 33.333333333333336,
+      "rect": {
+        "x": 1280,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      }
+    },
+    {
+      "index": 9,
+      "timeMs": 300,
+      "durationMs": 33.333333333333336,
+      "rect": {
+        "x": 1440,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      }
+    },
+    {
+      "index": 10,
+      "timeMs": 333.3333333333333,
+      "durationMs": 33.333333333333336,
+      "rect": {
+        "x": 1600,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      }
+    },
+    {
+      "index": 11,
+      "timeMs": 366.6666666666667,
+      "durationMs": 33.333333333333336,
+      "rect": {
+        "x": 1760,
+        "y": 0,
+        "w": 160,
+        "h": 96
+      }
+    }
+  ]
+}

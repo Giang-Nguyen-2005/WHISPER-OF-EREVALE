@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 868b604f791b05140aa75b110cd36d56, type: 3}
+  m_Name: Demo_Damage_Bonus_Bullet
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeID: 01
+  upgradeName: Power Shot
+  icon: {fileID: -3442918164337222157, guid: 51db452e455b3274ba8706ddbb39912e, type: 3}
+  modifier: {fileID: 11400000, guid: e0a2b86d5d9f7d04e9e5397db4ea6c59, type: 2}
+  maxLevel: 5
+  valuesPerLevel:
+  - 5
+  - 10
+  - 15
+  - 20
+  - 25
+  descriptionsPerLevel:
+  - "+5 gun and spell damage"
+  - "+10 gun and spell damage"
+  - "+15 gun and spell damage"
+  - "+20 gun and spell damage"
+  - "+25 gun and spell damage"

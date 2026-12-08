@@ -11,7 +11,7 @@ public class PlayerAnimationEvent : MonoBehaviour
 
     public void AttackAnimationTrigger()
     {
-        if (player != null && player.combat.currentWeapon != null)
+        if (GameManager.AllowsGameplay && player != null && player.combat.currentWeapon != null)
         {
             player.combat.currentWeapon.OnAnimationAttackEvent();
         }

@@ -1,0 +1,421 @@
+{
+  "version": 1,
+  "name": "ChainBolt",
+  "group": "Storm Call / Chain Lightning",
+  "frameSize": {
+    "w": 96,
+    "h": 32
+  },
+  "sheet": {
+    "w": 576,
+    "h": 32,
+    "columns": 6,
+    "rows": 1,
+    "spacing": 0,
+    "border": 0
+  },
+  "frameCount": 6,
+  "fps": 30,
+  "duration": 0.2,
+  "durationMs": 200,
+  "loop": false,
+  "ppu": 32,
+  "pivot": {
+    "x": 8,
+    "y": 16
+  },
+  "pivotNormalized": {
+    "x": 0.08333333333333333,
+    "y": 0.5
+  },
+  "pivotOrigin": "top-left",
+  "coordinateOrigin": "top-left",
+  "impactFrame": 1,
+  "direction": "right",
+  "startAnchor": {
+    "x": 8,
+    "y": 16
+  },
+  "endAnchor": {
+    "x": 88,
+    "y": 16
+  },
+  "anchorSpace": "cell pixels",
+  "alphaMode": "straight",
+  "trimmed": false,
+  "rotated": false,
+  "placeholdersExported": false,
+  "palette": [
+    "#493A70",
+    "#68508F",
+    "#8E75BE",
+    "#BAA0DA",
+    "#8B6334",
+    "#DCA74A",
+    "#F7CB65",
+    "#FFE49A",
+    "#FFF4DB"
+  ],
+  "layers": [
+    {
+      "name": "Core",
+      "image": "ChainBolt_Core.png",
+      "filterMode": "Point",
+      "blendMode": "alpha",
+      "previewStrength": 1,
+      "frameSize": {
+        "w": 96,
+        "h": 32
+      },
+      "sheet": {
+        "w": 576,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16
+      },
+      "coordinateOrigin": "top-left",
+      "frameCount": 6,
+      "fps": 30,
+      "duration": 0.2,
+      "loop": false,
+      "frames": [
+        {
+          "index": 0,
+          "time": 0,
+          "timeMs": 0,
+          "duration": 0.03333333333333333,
+          "durationMs": 33.333333333333336,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 96,
+            "h": 32
+          },
+          "pivot": {
+            "x": 8,
+            "y": 16
+          }
+        },
+        {
+          "index": 1,
+          "time": 0.03333333333333333,
+          "timeMs": 33.333333333333336,
+          "duration": 0.03333333333333333,
+          "durationMs": 33.333333333333336,
+          "rect": {
+            "x": 96,
+            "y": 0,
+            "w": 96,
+            "h": 32
+          },
+          "pivot": {
+            "x": 8,
+            "y": 16
+          }
+        },
+        {
+          "index": 2,
+          "time": 0.06666666666666667,
+          "timeMs": 66.66666666666667,
+          "duration": 0.03333333333333333,
+          "durationMs": 33.333333333333336,
+          "rect": {
+            "x": 192,
+            "y": 0,
+            "w": 96,
+            "h": 32
+          },
+          "pivot": {
+            "x": 8,
+            "y": 16
+          }
+        },
+        {
+          "index": 3,
+          "time": 0.1,
+          "timeMs": 100,
+          "duration": 0.03333333333333333,
+          "durationMs": 33.333333333333336,
+          "rect": {
+            "x": 288,
+            "y": 0,
+            "w": 96,
+            "h": 32
+          },
+          "pivot": {
+            "x": 8,
+            "y": 16
+          }
+        },
+        {
+          "index": 4,
+          "time": 0.13333333333333333,
+          "timeMs": 133.33333333333334,
+          "duration": 0.03333333333333333,
+          "durationMs": 33.333333333333336,
+          "rect": {
+            "x": 384,
+            "y": 0,
+            "w": 96,
+            "h": 32
+          },
+          "pivot": {
+            "x": 8,
+            "y": 16
+          }
+        },
+        {
+          "index": 5,
+          "time": 0.16666666666666666,
+          "timeMs": 166.66666666666666,
+          "duration": 0.03333333333333333,
+          "durationMs": 33.333333333333336,
+          "rect": {
+            "x": 480,
+            "y": 0,
+            "w": 96,
+            "h": 32
+          },
+          "pivot": {
+            "x": 8,
+            "y": 16
+          }
+        }
+      ]
+    },
+    {
+      "name": "Glow",
+      "image": "ChainBolt_Glow.png",
+      "filterMode": "Bilinear",
+      "blendMode": "additive",
+      "previewStrength": 0.7,
+      "frameSize": {
+        "w": 96,
+        "h": 32
+      },
+      "sheet": {
+        "w": 576,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16
+      },
+      "coordinateOrigin": "top-left",
+      "frameCount": 6,
+      "fps": 30,
+      "duration": 0.2,
+      "loop": false,
+      "frames": [
+        {
+          "index": 0,
+          "time": 0,
+          "timeMs": 0,
+          "duration": 0.03333333333333333,
+          "durationMs": 33.333333333333336,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 96,
+            "h": 32
+          },
+          "pivot": {
+            "x": 8,
+            "y": 16
+          }
+        },
+        {
+          "index": 1,
+          "time": 0.03333333333333333,
+          "timeMs": 33.333333333333336,
+          "duration": 0.03333333333333333,
+          "durationMs": 33.333333333333336,
+          "rect": {
+            "x": 96,
+            "y": 0,
+            "w": 96,
+            "h": 32
+          },
+          "pivot": {
+            "x": 8,
+            "y": 16
+          }
+        },
+        {
+          "index": 2,
+          "time": 0.06666666666666667,
+          "timeMs": 66.66666666666667,
+          "duration": 0.03333333333333333,
+          "durationMs": 33.333333333333336,
+          "rect": {
+            "x": 192,
+            "y": 0,
+            "w": 96,
+            "h": 32
+          },
+          "pivot": {
+            "x": 8,
+            "y": 16
+          }
+        },
+        {
+          "index": 3,
+          "time": 0.1,
+          "timeMs": 100,
+          "duration": 0.03333333333333333,
+          "durationMs": 33.333333333333336,
+          "rect": {
+            "x": 288,
+            "y": 0,
+            "w": 96,
+            "h": 32
+          },
+          "pivot": {
+            "x": 8,
+            "y": 16
+          }
+        },
+        {
+          "index": 4,
+          "time": 0.13333333333333333,
+          "timeMs": 133.33333333333334,
+          "duration": 0.03333333333333333,
+          "durationMs": 33.333333333333336,
+          "rect": {
+            "x": 384,
+            "y": 0,
+            "w": 96,
+            "h": 32
+          },
+          "pivot": {
+            "x": 8,
+            "y": 16
+          }
+        },
+        {
+          "index": 5,
+          "time": 0.16666666666666666,
+          "timeMs": 166.66666666666666,
+          "duration": 0.03333333333333333,
+          "durationMs": 33.333333333333336,
+          "rect": {
+            "x": 480,
+            "y": 0,
+            "w": 96,
+            "h": 32
+          },
+          "pivot": {
+            "x": 8,
+            "y": 16
+          }
+        }
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "index": 0,
+      "time": 0,
+      "timeMs": 0,
+      "duration": 0.03333333333333333,
+      "durationMs": 33.333333333333336,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16
+      }
+    },
+    {
+      "index": 1,
+      "time": 0.03333333333333333,
+      "timeMs": 33.333333333333336,
+      "duration": 0.03333333333333333,
+      "durationMs": 33.333333333333336,
+      "rect": {
+        "x": 96,
+        "y": 0,
+        "w": 96,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16
+      }
+    },
+    {
+      "index": 2,
+      "time": 0.06666666666666667,
+      "timeMs": 66.66666666666667,
+      "duration": 0.03333333333333333,
+      "durationMs": 33.333333333333336,
+      "rect": {
+        "x": 192,
+        "y": 0,
+        "w": 96,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16
+      }
+    },
+    {
+      "index": 3,
+      "time": 0.1,
+      "timeMs": 100,
+      "duration": 0.03333333333333333,
+      "durationMs": 33.333333333333336,
+      "rect": {
+        "x": 288,
+        "y": 0,
+        "w": 96,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16
+      }
+    },
+    {
+      "index": 4,
+      "time": 0.13333333333333333,
+      "timeMs": 133.33333333333334,
+      "duration": 0.03333333333333333,
+      "durationMs": 33.333333333333336,
+      "rect": {
+        "x": 384,
+        "y": 0,
+        "w": 96,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16
+      }
+    },
+    {
+      "index": 5,
+      "time": 0.16666666666666666,
+      "timeMs": 166.66666666666666,
+      "duration": 0.03333333333333333,
+      "durationMs": 33.333333333333336,
+      "rect": {
+        "x": 480,
+        "y": 0,
+        "w": 96,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16
+      }
+    }
+  ]
+}

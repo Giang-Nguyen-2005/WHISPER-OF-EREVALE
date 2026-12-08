@@ -1,0 +1,680 @@
+fileFormatVersion: 2
+guid: fbd5a1b5517ec9a43a991d4ff4396cbf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1702875941004674755
+    second: IceShatter_Glow_0
+  - first:
+      213: 8049401856537805833
+    second: IceShatter_Glow_1
+  - first:
+      213: -8575856833133621257
+    second: IceShatter_Glow_2
+  - first:
+      213: 2681102138759978042
+    second: IceShatter_Glow_3
+  - first:
+      213: -1760641698816119776
+    second: IceShatter_Glow_4
+  - first:
+      213: 7485285992565044785
+    second: IceShatter_Glow_5
+  - first:
+      213: -5688799737359726279
+    second: IceShatter_Glow_6
+  - first:
+      213: 5077919689073523159
+    second: IceShatter_Glow_7
+  - first:
+      213: -4055665431711611565
+    second: IceShatter_Glow_8
+  - first:
+      213: -2171729422761102534
+    second: IceShatter_Glow_9
+  - first:
+      213: -1752566197173167044
+    second: IceShatter_Glow_10
+  - first:
+      213: -711497684575572438
+    second: IceShatter_Glow_11
+  - first:
+      213: 4792285780683857247
+    second: IceShatter_Glow_12
+  - first:
+      213: -256254099040973693
+    second: IceShatter_Glow_13
+  - first:
+      213: 372308919971892028
+    second: IceShatter_Glow_14
+  - first:
+      213: -4402543061349968408
+    second: IceShatter_Glow_15
+  - first:
+      213: -7592326736641927615
+    second: IceShatter_Glow_16
+  - first:
+      213: 5745574844785318758
+    second: IceShatter_Glow_17
+  - first:
+      213: -6824731222582344347
+    second: IceShatter_Glow_18
+  - first:
+      213: 984801169506859552
+    second: IceShatter_Glow_19
+  - first:
+      213: -4581958470761610020
+    second: IceShatter_Glow_20
+  - first:
+      213: 7873538299235493971
+    second: IceShatter_Glow_21
+  - first:
+      213: -7744264350739191828
+    second: IceShatter_Glow_22
+  - first:
+      213: 5651714535527258391
+    second: IceShatter_Glow_23
+  - first:
+      213: 6164213284622329492
+    second: IceShatter_Glow_24
+  - first:
+      213: 4658796894713332361
+    second: IceShatter_Glow_25
+  - first:
+      213: 4804496039585254464
+    second: IceShatter_Glow_26
+  - first:
+      213: 7828959089123290686
+    second: IceShatter_Glow_27
+  - first:
+      213: 5405474203181580689
+    second: IceShatter_Glow_28
+  - first:
+      213: 4562620930589761233
+    second: IceShatter_Glow_29
+  - first:
+      213: -3246492831318656965
+    second: IceShatter_Glow_30
+  - first:
+      213: -5381562327665144335
+    second: IceShatter_Glow_31
+  - first:
+      213: -4604656705809548739
+    second: IceShatter_Glow_32
+  - first:
+      213: -3344947810878311728
+    second: IceShatter_Glow_33
+  - first:
+      213: -342908366385197074
+    second: IceShatter_Glow_34
+  - first:
+      213: 7282579617018915688
+    second: IceShatter_Glow_35
+  - first:
+      213: 5682580348970333717
+    second: IceShatter_Glow_36
+  - first:
+      213: -5272292306805365872
+    second: IceShatter_Glow_37
+  - first:
+      213: 1572490930470914507
+    second: IceShatter_Glow_38
+  - first:
+      213: -2279346311681715952
+    second: IceShatter_Glow_39
+  - first:
+      213: -9198659426585992030
+    second: IceShatter_Glow_40
+  - first:
+      213: 2299228546723527431
+    second: IceShatter_Glow_41
+  - first:
+      213: 2680160969569140973
+    second: IceShatter_Glow_42
+  - first:
+      213: -2924464002295242379
+    second: IceShatter_Glow_43
+  - first:
+      213: 4409590389940005671
+    second: IceShatter_Glow_44
+  - first:
+      213: 1691215932909363061
+    second: IceShatter_Glow_45
+  - first:
+      213: -9132081953084326308
+    second: IceShatter_Glow_46
+  - first:
+      213: 5632488072528049609
+    second: IceShatter_Glow_47
+  - first:
+      213: 5946673078583287342
+    second: IceShatter_Glow_48
+  - first:
+      213: 2184366582480522767
+    second: IceShatter_Glow_49
+  - first:
+      213: -2983124325720198460
+    second: IceShatter_Glow_50
+  - first:
+      213: 1201587512214610535
+    second: IceShatter_Glow_51
+  - first:
+      213: -5379819324230331874
+    second: IceShatter_Glow_52
+  - first:
+      213: 5433807542037395095
+    second: IceShatter_Glow_53
+  - first:
+      213: 5613103685466976438
+    second: IceShatter_Glow_54
+  - first:
+      213: -4990663415913238679
+    second: IceShatter_Glow_55
+  - first:
+      213: -3551758110079596182
+    second: IceShatter_Glow_56
+  - first:
+      213: 8241617055396114074
+    second: IceShatter_Glow_57
+  - first:
+      213: 381320977351253803
+    second: IceShatter_Glow_58
+  - first:
+      213: 1430591837924105273
+    second: IceShatter_Glow_59
+  - first:
+      213: -6600452860645685472
+    second: IceShatter_Glow_60
+  - first:
+      213: 3746394874042505339
+    second: IceShatter_Glow_61
+  - first:
+      213: -1117248509299672111
+    second: IceShatter_Glow_62
+  - first:
+      213: 2295524152830675937
+    second: IceShatter_Glow_63
+  - first:
+      213: -2893405480969373789
+    second: IceShatter_Glow_64
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IceShatter_Glow_10
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3cd2244452ada7e0800000000000000
+      internalID: -1752566197173167044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Glow_11
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e2c5420a04026f0800000000000000
+      internalID: -711497684575572438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Glow_12
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d11d3e68e918240800000000000000
+      internalID: 4792285780683857247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Glow_13
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ccc6e214a917cf0800000000000000
+      internalID: -256254099040973693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Glow_14
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b42a97df4ba2500800000000000000
+      internalID: 372308919971892028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Glow_15
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e5dfdf496607e2c0800000000000000
+      internalID: -4402543061349968408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Glow_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90aa65732286cea42abbc9096157620d
+      internalID: 2014944163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Glow_01
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9023ea4258d0b043b0a1fba42b95d79
+      internalID: 647665715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Glow_02
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 068a489202e3134419b2c9f7e8b34c67
+      internalID: 428318227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Glow_03
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf5387e4b14b3fa4d8b601a35c7aac3d
+      internalID: -683418688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Glow_04
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7a0d994707ff014c952108ab1327468
+      internalID: 159478793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Glow_05
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0b3a01d9f161b845bc037f426107b8e
+      internalID: 1572318969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Glow_06
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc7cfea5f846b844d877fae9e2481e75
+      internalID: 444525299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Glow_07
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a04ba99238af8946aeeb29219498edb
+      internalID: 1447436877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Glow_08
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b427a1ccd41e7d4ab5515dae0935e2d
+      internalID: -676674112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IceShatter_Glow_09
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb27ae9826da96f4fbc657fc3fd6509f
+      internalID: 1423430141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2e9189fa441dbce48b7bd14e475b8eb1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IceShatter_Glow_00: 2014944163
+      IceShatter_Glow_01: 647665715
+      IceShatter_Glow_02: 428318227
+      IceShatter_Glow_03: -683418688
+      IceShatter_Glow_04: 159478793
+      IceShatter_Glow_05: 1572318969
+      IceShatter_Glow_06: 444525299
+      IceShatter_Glow_07: 1447436877
+      IceShatter_Glow_08: -676674112
+      IceShatter_Glow_09: 1423430141
+      IceShatter_Glow_10: -1752566197173167044
+      IceShatter_Glow_11: -711497684575572438
+      IceShatter_Glow_12: 4792285780683857247
+      IceShatter_Glow_13: -256254099040973693
+      IceShatter_Glow_14: 372308919971892028
+      IceShatter_Glow_15: -4402543061349968408
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

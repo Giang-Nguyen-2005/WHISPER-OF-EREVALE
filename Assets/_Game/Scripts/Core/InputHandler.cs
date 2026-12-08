@@ -1,5 +1,6 @@
 using UnityEngine;
 
+[DefaultExecutionOrder(-100)]
 public class InputHandler : MonoBehaviour
 {
     public Vector2 moveInput;
@@ -9,6 +10,8 @@ public class InputHandler : MonoBehaviour
     public bool isRunSkillDown;
     public bool isDashKeyDown;
     public bool isAttackKeyDown;
+    public bool isPrimaryAttackHeld;
+    public bool isSecondaryAttackDown;
 
     [Header("Weapon Switch")]
     public bool isWeapon1KeyDown;
@@ -17,6 +20,14 @@ public class InputHandler : MonoBehaviour
 
     void Update()
     {
+        if (!GameManager.AllowsGameplay)
+        {
+            moveInput = Vector2.zero;
+            isRunSkillDown = isDashKeyDown = isAttackKeyDown = false;
+            isPrimaryAttackHeld = isSecondaryAttackDown = false;
+            isWeapon1KeyDown = isWeapon2KeyDown = isWeapon3KeyDown = false;
+            return;
+        }
         float moveY = Input.GetAxisRaw("Vertical");
         float moveX = Input.GetAxisRaw("Horizontal");
         moveInput = new Vector2(moveX, moveY).normalized;
@@ -29,6 +40,8 @@ public class InputHandler : MonoBehaviour
         isRunSkillDown = Input.GetKeyDown(KeyCode.Z); 
         isDashKeyDown = Input.GetKeyDown(KeyCode.Space);
         isAttackKeyDown = Input.GetMouseButtonDown(0);
+        isPrimaryAttackHeld = Input.GetMouseButton(0);
+        isSecondaryAttackDown = Input.GetMouseButtonDown(1);
 
         HandleWeaponInput();
     }

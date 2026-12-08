@@ -1,0 +1,2212 @@
+{
+  "tileSize": 32,
+  "origin": "top-left",
+  "cornerBits": {
+    "NW": 1,
+    "NE": 2,
+    "SE": 4,
+    "SW": 8
+  },
+  "layerOrder": [
+    "grass",
+    "forest_grass",
+    "earth",
+    "stone"
+  ],
+  "atlas": {
+    "file": "tiles/ground_atlas.png",
+    "width": 512,
+    "height": 224,
+    "columns": 16,
+    "rows": 7,
+    "extrusion": 0,
+    "padding": 0
+  },
+  "transitionRule": "Mask bits mean covered corners. Mask 0 = empty; 15 = base tile. Intermediate tiles are overlays, not opaque replacements.",
+  "tiles": [
+    {
+      "id": "grass_00",
+      "file": "tiles/base/grass_00.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "grass",
+      "variant": 0,
+      "cornerMask": 15,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "atlasRectTopLeft": [
+        0,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "grass_01",
+      "file": "tiles/base/grass_01.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "grass",
+      "variant": 1,
+      "cornerMask": 15,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "atlasRectTopLeft": [
+        32,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "grass_02",
+      "file": "tiles/base/grass_02.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "grass",
+      "variant": 2,
+      "cornerMask": 15,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "atlasRectTopLeft": [
+        64,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "grass_03",
+      "file": "tiles/base/grass_03.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "grass",
+      "variant": 3,
+      "cornerMask": 15,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "atlasRectTopLeft": [
+        96,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_00",
+      "file": "tiles/base/forest_grass_00.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 0,
+      "cornerMask": 15,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "atlasRectTopLeft": [
+        128,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_01",
+      "file": "tiles/base/forest_grass_01.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 1,
+      "cornerMask": 15,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "atlasRectTopLeft": [
+        160,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_02",
+      "file": "tiles/base/forest_grass_02.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 2,
+      "cornerMask": 15,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "atlasRectTopLeft": [
+        192,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_03",
+      "file": "tiles/base/forest_grass_03.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 3,
+      "cornerMask": 15,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "atlasRectTopLeft": [
+        224,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_00",
+      "file": "tiles/base/earth_00.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 0,
+      "cornerMask": 15,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "atlasRectTopLeft": [
+        256,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_01",
+      "file": "tiles/base/earth_01.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 1,
+      "cornerMask": 15,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "atlasRectTopLeft": [
+        288,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_02",
+      "file": "tiles/base/earth_02.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 2,
+      "cornerMask": 15,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "atlasRectTopLeft": [
+        320,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_03",
+      "file": "tiles/base/earth_03.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 3,
+      "cornerMask": 15,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "atlasRectTopLeft": [
+        352,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_00",
+      "file": "tiles/base/stone_00.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 0,
+      "cornerMask": 15,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "atlasRectTopLeft": [
+        384,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_01",
+      "file": "tiles/base/stone_01.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 1,
+      "cornerMask": 15,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "atlasRectTopLeft": [
+        416,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_02",
+      "file": "tiles/base/stone_02.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 2,
+      "cornerMask": 15,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "atlasRectTopLeft": [
+        448,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_03",
+      "file": "tiles/base/stone_03.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 3,
+      "cornerMask": 15,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "atlasRectTopLeft": [
+        480,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_0_01",
+      "file": "tiles/transitions/forest_grass_edge_0_01.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 0,
+      "cornerMask": 1,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        0,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_0_02",
+      "file": "tiles/transitions/forest_grass_edge_0_02.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 0,
+      "cornerMask": 2,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        32,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_0_03",
+      "file": "tiles/transitions/forest_grass_edge_0_03.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 0,
+      "cornerMask": 3,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        64,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_0_04",
+      "file": "tiles/transitions/forest_grass_edge_0_04.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 0,
+      "cornerMask": 4,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        96,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_0_05",
+      "file": "tiles/transitions/forest_grass_edge_0_05.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 0,
+      "cornerMask": 5,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        128,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_0_06",
+      "file": "tiles/transitions/forest_grass_edge_0_06.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 0,
+      "cornerMask": 6,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        160,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_0_07",
+      "file": "tiles/transitions/forest_grass_edge_0_07.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 0,
+      "cornerMask": 7,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        192,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_0_08",
+      "file": "tiles/transitions/forest_grass_edge_0_08.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 0,
+      "cornerMask": 8,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        224,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_0_09",
+      "file": "tiles/transitions/forest_grass_edge_0_09.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 0,
+      "cornerMask": 9,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        256,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_0_10",
+      "file": "tiles/transitions/forest_grass_edge_0_10.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 0,
+      "cornerMask": 10,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        288,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_0_11",
+      "file": "tiles/transitions/forest_grass_edge_0_11.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 0,
+      "cornerMask": 11,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        320,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_0_12",
+      "file": "tiles/transitions/forest_grass_edge_0_12.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 0,
+      "cornerMask": 12,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        352,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_0_13",
+      "file": "tiles/transitions/forest_grass_edge_0_13.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 0,
+      "cornerMask": 13,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        384,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_0_14",
+      "file": "tiles/transitions/forest_grass_edge_0_14.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 0,
+      "cornerMask": 14,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        416,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_1_01",
+      "file": "tiles/transitions/forest_grass_edge_1_01.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 1,
+      "cornerMask": 1,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        448,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_1_02",
+      "file": "tiles/transitions/forest_grass_edge_1_02.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 1,
+      "cornerMask": 2,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        480,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_1_03",
+      "file": "tiles/transitions/forest_grass_edge_1_03.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 1,
+      "cornerMask": 3,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        0,
+        64,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_1_04",
+      "file": "tiles/transitions/forest_grass_edge_1_04.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 1,
+      "cornerMask": 4,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        32,
+        64,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_1_05",
+      "file": "tiles/transitions/forest_grass_edge_1_05.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 1,
+      "cornerMask": 5,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        64,
+        64,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_1_06",
+      "file": "tiles/transitions/forest_grass_edge_1_06.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 1,
+      "cornerMask": 6,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        96,
+        64,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_1_07",
+      "file": "tiles/transitions/forest_grass_edge_1_07.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 1,
+      "cornerMask": 7,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        128,
+        64,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_1_08",
+      "file": "tiles/transitions/forest_grass_edge_1_08.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 1,
+      "cornerMask": 8,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        160,
+        64,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_1_09",
+      "file": "tiles/transitions/forest_grass_edge_1_09.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 1,
+      "cornerMask": 9,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        192,
+        64,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_1_10",
+      "file": "tiles/transitions/forest_grass_edge_1_10.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 1,
+      "cornerMask": 10,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        224,
+        64,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_1_11",
+      "file": "tiles/transitions/forest_grass_edge_1_11.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 1,
+      "cornerMask": 11,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        256,
+        64,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_1_12",
+      "file": "tiles/transitions/forest_grass_edge_1_12.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 1,
+      "cornerMask": 12,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        288,
+        64,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_1_13",
+      "file": "tiles/transitions/forest_grass_edge_1_13.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 1,
+      "cornerMask": 13,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        320,
+        64,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "forest_grass_edge_1_14",
+      "file": "tiles/transitions/forest_grass_edge_1_14.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "forest_grass",
+      "variant": 1,
+      "cornerMask": 14,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        352,
+        64,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_0_01",
+      "file": "tiles/transitions/earth_edge_0_01.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 0,
+      "cornerMask": 1,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        384,
+        64,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_0_02",
+      "file": "tiles/transitions/earth_edge_0_02.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 0,
+      "cornerMask": 2,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        416,
+        64,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_0_03",
+      "file": "tiles/transitions/earth_edge_0_03.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 0,
+      "cornerMask": 3,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        448,
+        64,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_0_04",
+      "file": "tiles/transitions/earth_edge_0_04.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 0,
+      "cornerMask": 4,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        480,
+        64,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_0_05",
+      "file": "tiles/transitions/earth_edge_0_05.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 0,
+      "cornerMask": 5,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        0,
+        96,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_0_06",
+      "file": "tiles/transitions/earth_edge_0_06.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 0,
+      "cornerMask": 6,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        32,
+        96,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_0_07",
+      "file": "tiles/transitions/earth_edge_0_07.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 0,
+      "cornerMask": 7,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        64,
+        96,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_0_08",
+      "file": "tiles/transitions/earth_edge_0_08.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 0,
+      "cornerMask": 8,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        96,
+        96,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_0_09",
+      "file": "tiles/transitions/earth_edge_0_09.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 0,
+      "cornerMask": 9,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        128,
+        96,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_0_10",
+      "file": "tiles/transitions/earth_edge_0_10.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 0,
+      "cornerMask": 10,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        160,
+        96,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_0_11",
+      "file": "tiles/transitions/earth_edge_0_11.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 0,
+      "cornerMask": 11,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        192,
+        96,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_0_12",
+      "file": "tiles/transitions/earth_edge_0_12.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 0,
+      "cornerMask": 12,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        224,
+        96,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_0_13",
+      "file": "tiles/transitions/earth_edge_0_13.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 0,
+      "cornerMask": 13,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        256,
+        96,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_0_14",
+      "file": "tiles/transitions/earth_edge_0_14.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 0,
+      "cornerMask": 14,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        288,
+        96,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_1_01",
+      "file": "tiles/transitions/earth_edge_1_01.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 1,
+      "cornerMask": 1,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        320,
+        96,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_1_02",
+      "file": "tiles/transitions/earth_edge_1_02.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 1,
+      "cornerMask": 2,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        352,
+        96,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_1_03",
+      "file": "tiles/transitions/earth_edge_1_03.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 1,
+      "cornerMask": 3,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        384,
+        96,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_1_04",
+      "file": "tiles/transitions/earth_edge_1_04.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 1,
+      "cornerMask": 4,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        416,
+        96,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_1_05",
+      "file": "tiles/transitions/earth_edge_1_05.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 1,
+      "cornerMask": 5,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        448,
+        96,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_1_06",
+      "file": "tiles/transitions/earth_edge_1_06.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 1,
+      "cornerMask": 6,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        480,
+        96,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_1_07",
+      "file": "tiles/transitions/earth_edge_1_07.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 1,
+      "cornerMask": 7,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        0,
+        128,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_1_08",
+      "file": "tiles/transitions/earth_edge_1_08.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 1,
+      "cornerMask": 8,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        32,
+        128,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_1_09",
+      "file": "tiles/transitions/earth_edge_1_09.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 1,
+      "cornerMask": 9,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        64,
+        128,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_1_10",
+      "file": "tiles/transitions/earth_edge_1_10.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 1,
+      "cornerMask": 10,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        96,
+        128,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_1_11",
+      "file": "tiles/transitions/earth_edge_1_11.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 1,
+      "cornerMask": 11,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        128,
+        128,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_1_12",
+      "file": "tiles/transitions/earth_edge_1_12.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 1,
+      "cornerMask": 12,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        160,
+        128,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_1_13",
+      "file": "tiles/transitions/earth_edge_1_13.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 1,
+      "cornerMask": 13,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        192,
+        128,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "earth_edge_1_14",
+      "file": "tiles/transitions/earth_edge_1_14.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "earth",
+      "variant": 1,
+      "cornerMask": 14,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        224,
+        128,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_0_01",
+      "file": "tiles/transitions/stone_edge_0_01.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 0,
+      "cornerMask": 1,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        256,
+        128,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_0_02",
+      "file": "tiles/transitions/stone_edge_0_02.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 0,
+      "cornerMask": 2,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        288,
+        128,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_0_03",
+      "file": "tiles/transitions/stone_edge_0_03.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 0,
+      "cornerMask": 3,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        320,
+        128,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_0_04",
+      "file": "tiles/transitions/stone_edge_0_04.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 0,
+      "cornerMask": 4,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        352,
+        128,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_0_05",
+      "file": "tiles/transitions/stone_edge_0_05.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 0,
+      "cornerMask": 5,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        384,
+        128,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_0_06",
+      "file": "tiles/transitions/stone_edge_0_06.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 0,
+      "cornerMask": 6,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        416,
+        128,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_0_07",
+      "file": "tiles/transitions/stone_edge_0_07.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 0,
+      "cornerMask": 7,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        448,
+        128,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_0_08",
+      "file": "tiles/transitions/stone_edge_0_08.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 0,
+      "cornerMask": 8,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        480,
+        128,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_0_09",
+      "file": "tiles/transitions/stone_edge_0_09.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 0,
+      "cornerMask": 9,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        0,
+        160,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_0_10",
+      "file": "tiles/transitions/stone_edge_0_10.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 0,
+      "cornerMask": 10,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        32,
+        160,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_0_11",
+      "file": "tiles/transitions/stone_edge_0_11.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 0,
+      "cornerMask": 11,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        64,
+        160,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_0_12",
+      "file": "tiles/transitions/stone_edge_0_12.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 0,
+      "cornerMask": 12,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        96,
+        160,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_0_13",
+      "file": "tiles/transitions/stone_edge_0_13.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 0,
+      "cornerMask": 13,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        128,
+        160,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_0_14",
+      "file": "tiles/transitions/stone_edge_0_14.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 0,
+      "cornerMask": 14,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        160,
+        160,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_1_01",
+      "file": "tiles/transitions/stone_edge_1_01.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 1,
+      "cornerMask": 1,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        192,
+        160,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_1_02",
+      "file": "tiles/transitions/stone_edge_1_02.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 1,
+      "cornerMask": 2,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        224,
+        160,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_1_03",
+      "file": "tiles/transitions/stone_edge_1_03.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 1,
+      "cornerMask": 3,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        256,
+        160,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_1_04",
+      "file": "tiles/transitions/stone_edge_1_04.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 1,
+      "cornerMask": 4,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        288,
+        160,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_1_05",
+      "file": "tiles/transitions/stone_edge_1_05.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 1,
+      "cornerMask": 5,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        320,
+        160,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_1_06",
+      "file": "tiles/transitions/stone_edge_1_06.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 1,
+      "cornerMask": 6,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        352,
+        160,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_1_07",
+      "file": "tiles/transitions/stone_edge_1_07.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 1,
+      "cornerMask": 7,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        384,
+        160,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_1_08",
+      "file": "tiles/transitions/stone_edge_1_08.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 1,
+      "cornerMask": 8,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        416,
+        160,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_1_09",
+      "file": "tiles/transitions/stone_edge_1_09.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 1,
+      "cornerMask": 9,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        448,
+        160,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_1_10",
+      "file": "tiles/transitions/stone_edge_1_10.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 1,
+      "cornerMask": 10,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        480,
+        160,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_1_11",
+      "file": "tiles/transitions/stone_edge_1_11.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 1,
+      "cornerMask": 11,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        0,
+        192,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_1_12",
+      "file": "tiles/transitions/stone_edge_1_12.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 1,
+      "cornerMask": 12,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        32,
+        192,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_1_13",
+      "file": "tiles/transitions/stone_edge_1_13.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 1,
+      "cornerMask": 13,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        64,
+        192,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "stone_edge_1_14",
+      "file": "tiles/transitions/stone_edge_1_14.png",
+      "width": 32,
+      "height": 32,
+      "layer": "ground",
+      "material": "stone",
+      "variant": 1,
+      "cornerMask": 14,
+      "pivotPixelsTopLeft": [
+        16,
+        16
+      ],
+      "footprintColliders": [],
+      "compositing": "transparent overlay over previous ground layer",
+      "atlasRectTopLeft": [
+        96,
+        192,
+        32,
+        32
+      ]
+    }
+  ]
+}

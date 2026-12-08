@@ -1,81 +1,107 @@
 using System.Collections;
 using UnityEngine;
+
 public class GunWeapon : WeaponBase
 {
     [SerializeField] private GunData data;
-    private PlayerManager player;
-    private float nextAttackTime;
-
     [SerializeField] private string tagBullet;
+    private PlayerManager player;
+    private VongAmCombat resonance;
+    private AmmoLoadout loadout;
+    private readonly int[] magazines = { -1, -1, -1 };
+    private float nextAttackTime;
     private int currentAmmo;
-    private bool isReloading = false;
+    private bool initialized;
+    private Coroutine reloadRoutine;
+    public int CurrentAmmo => currentAmmo;
+    public int MagazineSize => loadout != null ? loadout.MagazineSize : data.magSize;
+    public bool IsReloading => reloadRoutine != null;
+    public float ReloadTimeMultiplier { get; set; } = 1f;
+    // bonusFireRate is now an attack-speed fraction: 0.9 means +90% shots/second.
+    public float ShotInterval => Mathf.Max(0.05f, data.fireRate / (1f + Mathf.Max(0f, player.combat.bonusFireRate)));
 
-    public override void Setup(PlayerManager _player)
+    public override void Setup(PlayerManager owner)
     {
-        player = _player;
-        currentAmmo=data.magSize;
+        player = owner;
+        resonance = owner.GetComponent<VongAmCombat>();
+        loadout = owner.GetComponent<AmmoLoadout>();
+        if (!initialized) { currentAmmo = MagazineSize; initialized = true; }
+        PublishAmmo();
     }
-
     public override void Attack()
     {
-        if(isReloading) return;
-
-        if (currentAmmo <= 0)
-        {
-            StartCoroutine(Reload());
-            return;
-        }
+        if (!GameManager.AllowsGameplay || player == null || player.combat.currentWeapon != this || IsReloading) return;
+        if (currentAmmo <= 0) { reloadRoutine = StartCoroutine(Reload()); return; }
         player.anim.SetShootBool(true);
-
         if (Time.time < nextAttackTime) return;
-        nextAttackTime = Time.time + (data.fireRate - player.combat.bonusFireRate);
-
-
+        nextAttackTime = Time.time + ShotInterval;
         Shoot();
     }
-
     public override void StopAttack()
     {
-        player.anim.SetShootBool(false);
+        if (player != null) player.anim.SetShootBool(false);
     }
+    public override void OnUnequip()
+    {
+        StopAttack();
+        if (reloadRoutine != null) StopCoroutine(reloadRoutine);
+        reloadRoutine = null;
+        if (player != null) player.anim.SetReloadBool(false);
+    }
+    private void OnDisable() => OnUnequip();
 
     private void Shoot()
     {
-        currentAmmo--;
-        // pos của đạn
-        Vector2 spawnPos = (Vector2)player.transform.position + player.movement.lastDirection * 0.4f;
-
-        // góc xoay dựa trên last direction của player
-        float angle = Mathf.Atan2(player.movement.lastDirection.y, player.movement.lastDirection.x) * Mathf.Rad2Deg;
-        Quaternion spawnRot = Quaternion.Euler(0, 0, angle);
-
-        GameObject bulletObj=ObjectPooler.Instance.GetFromPool(tagBullet, spawnPos, spawnRot);
-
-        if(bulletObj.TryGetComponent(out Bullet bullet))
+        Vector2 direction = player.movement.lastDirection;
+        Vector2 position = (Vector2)player.transform.position + direction * 0.4f;
+        float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
+        if (loadout != null)
         {
-            LayerMask playerLayer = LayerMask.GetMask("Player");
-            bullet.Init(player.combat.bonusDamage + data.damage, data.speed,playerLayer,data.bulletLifeTime);
+            if (!loadout.Shoot(position, direction, data.damage + player.combat.bonusDamage, data.speed)) return;
         }
-
+        else
+        {
+            GameObject obj = ObjectPooler.Instance.GetFromPool(tagBullet, position, Quaternion.Euler(0, 0, angle));
+            if (obj == null) return;
+            if (obj.TryGetComponent(out Bullet bullet))
+                bullet.Init(player.combat.bonusDamage + data.damage, data.speed, LayerMask.GetMask("Player"), data.bulletLifeTime, markSource: resonance);
+        }
+        currentAmmo--;
         player.anim.TriggerShoot();
-        ManualCameraControl.Instance.RequestShake(data.fireShake);
-
-        AudioManager.Instance.PlaySFX(AudioManager.Instance.shootSFX);
-
-        PlayerEvents.OnAmmoChanged?.Invoke(currentAmmo, data.magSize);
+        ManualCameraControl.Instance?.RequestShake(data.fireShake);
+        AudioManager.Instance?.PlaySFX(AudioManager.Instance.shootSFX);
+        PublishAmmo();
     }
-
-    IEnumerator Reload()
+    private IEnumerator Reload()
     {
-        isReloading=true;
-        player.GetComponentInChildren<Animator>().ResetTrigger("TriggerShoot");
+        loadout?.OnReload();
+        player.anim.SetShootBool(false);
         player.anim.SetReloadBool(true);
-        AudioManager.Instance.PlaySFX(AudioManager.Instance.reloadSFX);
-        yield return new WaitForSeconds(data.reloadTime);
-        currentAmmo =data.magSize;
-        isReloading=false;
+        AudioManager.Instance?.PlaySFX(AudioManager.Instance.reloadSFX);
+        yield return new WaitForSeconds(data.reloadTime * Mathf.Clamp(ReloadTimeMultiplier, 0.4f, 1f));
+        currentAmmo = MagazineSize;
+        reloadRoutine = null;
         player.anim.SetReloadBool(false);
-
-        PlayerEvents.OnAmmoChanged?.Invoke(currentAmmo, data.magSize);
+        PublishAmmo();
+    }
+    public void PublishAmmo()
+    {
+        if (player != null && player.combat.currentWeapon == this)
+            PlayerEvents.OnAmmoChanged?.Invoke(currentAmmo, MagazineSize);
+    }
+    public void SwitchAmmo(AmmoLoadout.AmmoKind kind)
+    {
+        if (loadout == null) return;
+        magazines[(int)loadout.Kind] = currentAmmo;
+        OnUnequip();
+        loadout.SetKind(kind);
+        currentAmmo = magazines[(int)kind] < 0 ? MagazineSize : magazines[(int)kind];
+        nextAttackTime = Mathf.Max(nextAttackTime, Time.time + 0.15f);
+        PublishAmmo();
+    }
+    public void RequestReload()
+    {
+        if (!GameManager.AllowsGameplay || player == null || player.combat.currentWeapon != this || IsReloading || currentAmmo >= MagazineSize) return;
+        reloadRoutine = StartCoroutine(Reload());
     }
 }

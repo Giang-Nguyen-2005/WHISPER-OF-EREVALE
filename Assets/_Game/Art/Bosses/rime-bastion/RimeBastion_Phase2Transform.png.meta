@@ -1,0 +1,3237 @@
+fileFormatVersion: 2
+guid: 69aafe9042f52fb44a8b3a83dd460a63
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4058983188310568685
+    second: RimeBastion_Phase2Transform_0
+  - first:
+      213: 8891491257614147262
+    second: RimeBastion_Phase2Transform_1
+  - first:
+      213: 6992143039687459858
+    second: RimeBastion_Phase2Transform_2
+  - first:
+      213: -7556806289886760961
+    second: RimeBastion_Phase2Transform_3
+  - first:
+      213: 643290033210560613
+    second: RimeBastion_Phase2Transform_4
+  - first:
+      213: 1220753691501230294
+    second: RimeBastion_Phase2Transform_5
+  - first:
+      213: -781528198652163694
+    second: RimeBastion_Phase2Transform_6
+  - first:
+      213: 2314237727457925935
+    second: RimeBastion_Phase2Transform_7
+  - first:
+      213: 6625675311538739276
+    second: RimeBastion_Phase2Transform_8
+  - first:
+      213: -4935222712661298094
+    second: RimeBastion_Phase2Transform_9
+  - first:
+      213: 933027504276725595
+    second: RimeBastion_Phase2Transform_10
+  - first:
+      213: 6741078700132797256
+    second: RimeBastion_Phase2Transform_11
+  - first:
+      213: -5311547287359602791
+    second: RimeBastion_Phase2Transform_12
+  - first:
+      213: 430778877237681115
+    second: RimeBastion_Phase2Transform_13
+  - first:
+      213: -4058828271674307604
+    second: RimeBastion_Phase2Transform_14
+  - first:
+      213: -1288355109286827474
+    second: RimeBastion_Phase2Transform_15
+  - first:
+      213: 3867334614785390778
+    second: RimeBastion_Phase2Transform_16
+  - first:
+      213: 7882041848317957193
+    second: RimeBastion_Phase2Transform_17
+  - first:
+      213: 4846694167959247476
+    second: RimeBastion_Phase2Transform_18
+  - first:
+      213: -8294966706784645533
+    second: RimeBastion_Phase2Transform_19
+  - first:
+      213: 42609846133726692
+    second: RimeBastion_Phase2Transform_20
+  - first:
+      213: 8993354304001870488
+    second: RimeBastion_Phase2Transform_21
+  - first:
+      213: -455579225907900755
+    second: RimeBastion_Phase2Transform_22
+  - first:
+      213: 2567400061929503522
+    second: RimeBastion_Phase2Transform_23
+  - first:
+      213: 4585418264519703720
+    second: RimeBastion_Phase2Transform_24
+  - first:
+      213: 3278681107543791479
+    second: RimeBastion_Phase2Transform_25
+  - first:
+      213: -614481539635814984
+    second: RimeBastion_Phase2Transform_26
+  - first:
+      213: 4942616166032853555
+    second: RimeBastion_Phase2Transform_27
+  - first:
+      213: -3371400752635229559
+    second: RimeBastion_Phase2Transform_28
+  - first:
+      213: -4378823448568638780
+    second: RimeBastion_Phase2Transform_29
+  - first:
+      213: -5208215811749978074
+    second: RimeBastion_Phase2Transform_30
+  - first:
+      213: 4229458018755799841
+    second: RimeBastion_Phase2Transform_31
+  - first:
+      213: -3845061822606309677
+    second: RimeBastion_Phase2Transform_32
+  - first:
+      213: 7991733103428303198
+    second: RimeBastion_Phase2Transform_33
+  - first:
+      213: -8797007905982245247
+    second: RimeBastion_Phase2Transform_34
+  - first:
+      213: 6056257433724034650
+    second: RimeBastion_Phase2Transform_35
+  - first:
+      213: -3752435421187632636
+    second: RimeBastion_Phase2Transform_36
+  - first:
+      213: -977307522748290629
+    second: RimeBastion_Phase2Transform_37
+  - first:
+      213: -3471461686303357660
+    second: RimeBastion_Phase2Transform_38
+  - first:
+      213: -245029417662554477
+    second: RimeBastion_Phase2Transform_39
+  - first:
+      213: 1418037385005874637
+    second: RimeBastion_Phase2Transform_40
+  - first:
+      213: 1212779727374478856
+    second: RimeBastion_Phase2Transform_41
+  - first:
+      213: -2699331122569107722
+    second: RimeBastion_Phase2Transform_42
+  - first:
+      213: -3148467299609075440
+    second: RimeBastion_Phase2Transform_43
+  - first:
+      213: -5534796015286036512
+    second: RimeBastion_Phase2Transform_44
+  - first:
+      213: -9047904002143839921
+    second: RimeBastion_Phase2Transform_45
+  - first:
+      213: -2361941736465582567
+    second: RimeBastion_Phase2Transform_46
+  - first:
+      213: 6413844721362645559
+    second: RimeBastion_Phase2Transform_47
+  - first:
+      213: 7136476796261249558
+    second: RimeBastion_Phase2Transform_48
+  - first:
+      213: 6762879692313256949
+    second: RimeBastion_Phase2Transform_49
+  - first:
+      213: 4893263071859054669
+    second: RimeBastion_Phase2Transform_50
+  - first:
+      213: 7431782248623796406
+    second: RimeBastion_Phase2Transform_51
+  - first:
+      213: -4441106801797907140
+    second: RimeBastion_Phase2Transform_52
+  - first:
+      213: -7144144654758380586
+    second: RimeBastion_Phase2Transform_53
+  - first:
+      213: 3931786579466419993
+    second: RimeBastion_Phase2Transform_54
+  - first:
+      213: -4844702458498305234
+    second: RimeBastion_Phase2Transform_55
+  - first:
+      213: -2914254749970277572
+    second: RimeBastion_Phase2Transform_56
+  - first:
+      213: 2386877651399748841
+    second: RimeBastion_Phase2Transform_57
+  - first:
+      213: 6854796244527093726
+    second: RimeBastion_Phase2Transform_58
+  - first:
+      213: 6338929280602445132
+    second: RimeBastion_Phase2Transform_59
+  - first:
+      213: 5982408686376306508
+    second: RimeBastion_Phase2Transform_60
+  - first:
+      213: 8287656687563270774
+    second: RimeBastion_Phase2Transform_61
+  - first:
+      213: 2221420977169725774
+    second: RimeBastion_Phase2Transform_62
+  - first:
+      213: 3976454965871731297
+    second: RimeBastion_Phase2Transform_63
+  - first:
+      213: -4249818086791577842
+    second: RimeBastion_Phase2Transform_64
+  - first:
+      213: 98324293056970594
+    second: RimeBastion_Phase2Transform_65
+  - first:
+      213: 4701704710781858654
+    second: RimeBastion_Phase2Transform_66
+  - first:
+      213: -7525855783948094761
+    second: RimeBastion_Phase2Transform_67
+  - first:
+      213: -8086904532971609114
+    second: RimeBastion_Phase2Transform_68
+  - first:
+      213: -3822850842709311912
+    second: RimeBastion_Phase2Transform_69
+  - first:
+      213: -5729508648348371007
+    second: RimeBastion_Phase2Transform_70
+  - first:
+      213: 4645778717709317186
+    second: RimeBastion_Phase2Transform_71
+  - first:
+      213: -7767215791581250191
+    second: RimeBastion_Phase2Transform_72
+  - first:
+      213: -6456203164340951775
+    second: RimeBastion_Phase2Transform_73
+  - first:
+      213: -8506423108855356395
+    second: RimeBastion_Phase2Transform_74
+  - first:
+      213: -8782745974954052788
+    second: RimeBastion_Phase2Transform_75
+  - first:
+      213: -2998278222268614851
+    second: RimeBastion_Phase2Transform_76
+  - first:
+      213: 6863538596584110135
+    second: RimeBastion_Phase2Transform_77
+  - first:
+      213: -9128725131155781510
+    second: RimeBastion_Phase2Transform_78
+  - first:
+      213: -9096056584818618458
+    second: RimeBastion_Phase2Transform_79
+  - first:
+      213: 6859809656465125482
+    second: RimeBastion_Phase2Transform_80
+  - first:
+      213: -3667142848936699465
+    second: RimeBastion_Phase2Transform_81
+  - first:
+      213: -2324521334417031577
+    second: RimeBastion_Phase2Transform_82
+  - first:
+      213: -8701964517492118036
+    second: RimeBastion_Phase2Transform_83
+  - first:
+      213: 2690966532361120622
+    second: RimeBastion_Phase2Transform_84
+  - first:
+      213: 5985759003216386838
+    second: RimeBastion_Phase2Transform_85
+  - first:
+      213: -1713301560022742261
+    second: RimeBastion_Phase2Transform_86
+  - first:
+      213: 731165761652081611
+    second: RimeBastion_Phase2Transform_87
+  - first:
+      213: -2370253883122874174
+    second: RimeBastion_Phase2Transform_88
+  - first:
+      213: -3110250398890215639
+    second: RimeBastion_Phase2Transform_89
+  - first:
+      213: -8879467735925829498
+    second: RimeBastion_Phase2Transform_90
+  - first:
+      213: 9043838693313780391
+    second: RimeBastion_Phase2Transform_91
+  - first:
+      213: 6440105357128552046
+    second: RimeBastion_Phase2Transform_92
+  - first:
+      213: -56498608963106069
+    second: RimeBastion_Phase2Transform_93
+  - first:
+      213: -996242497507780904
+    second: RimeBastion_Phase2Transform_94
+  - first:
+      213: -2202865258687438229
+    second: RimeBastion_Phase2Transform_95
+  - first:
+      213: -7611116489219010455
+    second: RimeBastion_Phase2Transform_96
+  - first:
+      213: -1669453232996733927
+    second: RimeBastion_Phase2Transform_97
+  - first:
+      213: 8525827694134287337
+    second: RimeBastion_Phase2Transform_98
+  - first:
+      213: 1746419348689096944
+    second: RimeBastion_Phase2Transform_99
+  - first:
+      213: -4088936983028313316
+    second: RimeBastion_Phase2Transform_100
+  - first:
+      213: 5344380337470528061
+    second: RimeBastion_Phase2Transform_101
+  - first:
+      213: 8494172836301504411
+    second: RimeBastion_Phase2Transform_102
+  - first:
+      213: 9143098339615361806
+    second: RimeBastion_Phase2Transform_103
+  - first:
+      213: 8712506263779072214
+    second: RimeBastion_Phase2Transform_104
+  - first:
+      213: 7755905625294043668
+    second: RimeBastion_Phase2Transform_105
+  - first:
+      213: 3748068140082762979
+    second: RimeBastion_Phase2Transform_106
+  - first:
+      213: -1372701248810966636
+    second: RimeBastion_Phase2Transform_107
+  - first:
+      213: -8657945684230438416
+    second: RimeBastion_Phase2Transform_108
+  - first:
+      213: -5270130939462775759
+    second: RimeBastion_Phase2Transform_109
+  - first:
+      213: 9166539113952366951
+    second: RimeBastion_Phase2Transform_110
+  - first:
+      213: 6523988676245109179
+    second: RimeBastion_Phase2Transform_111
+  - first:
+      213: 2720161742125603362
+    second: RimeBastion_Phase2Transform_112
+  - first:
+      213: -3638503769590447457
+    second: RimeBastion_Phase2Transform_113
+  - first:
+      213: 300552613842026188
+    second: RimeBastion_Phase2Transform_114
+  - first:
+      213: -3827000641139955381
+    second: RimeBastion_Phase2Transform_115
+  - first:
+      213: 6278153843375616606
+    second: RimeBastion_Phase2Transform_116
+  - first:
+      213: 962745903972219655
+    second: RimeBastion_Phase2Transform_117
+  - first:
+      213: -762870077720823550
+    second: RimeBastion_Phase2Transform_118
+  - first:
+      213: 772356624714925636
+    second: RimeBastion_Phase2Transform_119
+  - first:
+      213: 4719034927849658228
+    second: RimeBastion_Phase2Transform_120
+  - first:
+      213: 1709785535198696308
+    second: RimeBastion_Phase2Transform_121
+  - first:
+      213: 3575519826338028603
+    second: RimeBastion_Phase2Transform_122
+  - first:
+      213: -2290124274177313824
+    second: RimeBastion_Phase2Transform_123
+  - first:
+      213: -9099436727991056872
+    second: RimeBastion_Phase2Transform_124
+  - first:
+      213: -7203888180684224395
+    second: RimeBastion_Phase2Transform_125
+  - first:
+      213: -6094588684747836056
+    second: RimeBastion_Phase2Transform_126
+  - first:
+      213: 4680787403418110719
+    second: RimeBastion_Phase2Transform_127
+  - first:
+      213: -6857629264745833441
+    second: RimeBastion_Phase2Transform_128
+  - first:
+      213: 1277744618624097420
+    second: RimeBastion_Phase2Transform_129
+  - first:
+      213: -7423676744719846597
+    second: RimeBastion_Phase2Transform_130
+  - first:
+      213: 5482299606269163251
+    second: RimeBastion_Phase2Transform_131
+  - first:
+      213: 4882522533753771414
+    second: RimeBastion_Phase2Transform_132
+  - first:
+      213: 4969650276607247771
+    second: RimeBastion_Phase2Transform_133
+  - first:
+      213: -5511665433753143842
+    second: RimeBastion_Phase2Transform_134
+  - first:
+      213: 62725677308380602
+    second: RimeBastion_Phase2Transform_135
+  - first:
+      213: -669776103711936700
+    second: RimeBastion_Phase2Transform_136
+  - first:
+      213: -7673288619818694689
+    second: RimeBastion_Phase2Transform_137
+  - first:
+      213: -7600229572189471884
+    second: RimeBastion_Phase2Transform_138
+  - first:
+      213: 3720520371145203110
+    second: RimeBastion_Phase2Transform_139
+  - first:
+      213: -357108801610501055
+    second: RimeBastion_Phase2Transform_140
+  - first:
+      213: 3555072335698667422
+    second: RimeBastion_Phase2Transform_141
+  - first:
+      213: 2914162011929761454
+    second: RimeBastion_Phase2Transform_142
+  - first:
+      213: -8880575163231753073
+    second: RimeBastion_Phase2Transform_143
+  - first:
+      213: -7629651823111667077
+    second: RimeBastion_Phase2Transform_144
+  - first:
+      213: 1692333753647973078
+    second: RimeBastion_Phase2Transform_145
+  - first:
+      213: -1183526792943136175
+    second: RimeBastion_Phase2Transform_146
+  - first:
+      213: -3524514014113475882
+    second: RimeBastion_Phase2Transform_147
+  - first:
+      213: 7743610786538853424
+    second: RimeBastion_Phase2Transform_148
+  - first:
+      213: -7374359063377595035
+    second: RimeBastion_Phase2Transform_149
+  - first:
+      213: -7800058200874176409
+    second: RimeBastion_Phase2Transform_150
+  - first:
+      213: -5885223446594124625
+    second: RimeBastion_Phase2Transform_151
+  - first:
+      213: -2450153925773544784
+    second: RimeBastion_Phase2Transform_152
+  - first:
+      213: 9077845556569311989
+    second: RimeBastion_Phase2Transform_153
+  - first:
+      213: -6681709738242372055
+    second: RimeBastion_Phase2Transform_154
+  - first:
+      213: -3394169521036996454
+    second: RimeBastion_Phase2Transform_155
+  - first:
+      213: 5678513513853252139
+    second: RimeBastion_Phase2Transform_156
+  - first:
+      213: -4806966722141553264
+    second: RimeBastion_Phase2Transform_157
+  - first:
+      213: -1460969212722612694
+    second: RimeBastion_Phase2Transform_158
+  - first:
+      213: -1816296063415237962
+    second: RimeBastion_Phase2Transform_159
+  - first:
+      213: 2497155044330549040
+    second: RimeBastion_Phase2Transform_160
+  - first:
+      213: -4714418298717467959
+    second: RimeBastion_Phase2Transform_161
+  - first:
+      213: -2729474883828068042
+    second: RimeBastion_Phase2Transform_162
+  - first:
+      213: -8767393973285410748
+    second: RimeBastion_Phase2Transform_163
+  - first:
+      213: -7202551904610782095
+    second: RimeBastion_Phase2Transform_164
+  - first:
+      213: 165577950081819741
+    second: RimeBastion_Phase2Transform_165
+  - first:
+      213: 3790015826796102938
+    second: RimeBastion_Phase2Transform_166
+  - first:
+      213: -5880520869132728934
+    second: RimeBastion_Phase2Transform_167
+  - first:
+      213: 8304693259988540562
+    second: RimeBastion_Phase2Transform_168
+  - first:
+      213: 360299212151134596
+    second: RimeBastion_Phase2Transform_169
+  - first:
+      213: -5555700775402142219
+    second: RimeBastion_Phase2Transform_170
+  - first:
+      213: -1685388382801044637
+    second: RimeBastion_Phase2Transform_171
+  - first:
+      213: -1513925311838920996
+    second: RimeBastion_Phase2Transform_172
+  - first:
+      213: 6763305973529226485
+    second: RimeBastion_Phase2Transform_173
+  - first:
+      213: 374699024084377053
+    second: RimeBastion_Phase2Transform_174
+  - first:
+      213: -5037104568321435827
+    second: RimeBastion_Phase2Transform_175
+  - first:
+      213: -5421617583030320146
+    second: RimeBastion_Phase2Transform_176
+  - first:
+      213: 5428160776604786424
+    second: RimeBastion_Phase2Transform_177
+  - first:
+      213: -6066023576780545244
+    second: RimeBastion_Phase2Transform_178
+  - first:
+      213: 5430380029349304682
+    second: RimeBastion_Phase2Transform_179
+  - first:
+      213: 6061052504403462005
+    second: RimeBastion_Phase2Transform_180
+  - first:
+      213: -6649532177370397561
+    second: RimeBastion_Phase2Transform_181
+  - first:
+      213: -8632598540818828108
+    second: RimeBastion_Phase2Transform_182
+  - first:
+      213: 8544941701120591066
+    second: RimeBastion_Phase2Transform_183
+  - first:
+      213: 1367156131431058153
+    second: RimeBastion_Phase2Transform_184
+  - first:
+      213: -2750188372479664386
+    second: RimeBastion_Phase2Transform_185
+  - first:
+      213: -8229165922140875207
+    second: RimeBastion_Phase2Transform_186
+  - first:
+      213: -1338735613840857373
+    second: RimeBastion_Phase2Transform_187
+  - first:
+      213: -3434622738871062216
+    second: RimeBastion_Phase2Transform_188
+  - first:
+      213: -6292157409251302420
+    second: RimeBastion_Phase2Transform_189
+  - first:
+      213: 5952525534974299745
+    second: RimeBastion_Phase2Transform_190
+  - first:
+      213: 3574663461697925625
+    second: RimeBastion_Phase2Transform_191
+  - first:
+      213: 30272809968408687
+    second: RimeBastion_Phase2Transform_192
+  - first:
+      213: 5611582841750349435
+    second: RimeBastion_Phase2Transform_193
+  - first:
+      213: -1017144077240769399
+    second: RimeBastion_Phase2Transform_194
+  - first:
+      213: -5408216598870233153
+    second: RimeBastion_Phase2Transform_195
+  - first:
+      213: 9026759543081284847
+    second: RimeBastion_Phase2Transform_196
+  - first:
+      213: -8348595075341279497
+    second: RimeBastion_Phase2Transform_197
+  - first:
+      213: 5382870180664499547
+    second: RimeBastion_Phase2Transform_198
+  - first:
+      213: -2649183218536024171
+    second: RimeBastion_Phase2Transform_199
+  - first:
+      213: 7133493387018550484
+    second: RimeBastion_Phase2Transform_200
+  - first:
+      213: -9186876664947302467
+    second: RimeBastion_Phase2Transform_201
+  - first:
+      213: -1158597294153301349
+    second: RimeBastion_Phase2Transform_202
+  - first:
+      213: 7626475207294216837
+    second: RimeBastion_Phase2Transform_203
+  - first:
+      213: 1569941442830648033
+    second: RimeBastion_Phase2Transform_204
+  - first:
+      213: -8116846356665308090
+    second: RimeBastion_Phase2Transform_205
+  - first:
+      213: -1170851694865405674
+    second: RimeBastion_Phase2Transform_206
+  - first:
+      213: -6197590596164238018
+    second: RimeBastion_Phase2Transform_207
+  - first:
+      213: 3806953066650074537
+    second: RimeBastion_Phase2Transform_208
+  - first:
+      213: -436513974615155209
+    second: RimeBastion_Phase2Transform_209
+  - first:
+      213: -6609397673759699456
+    second: RimeBastion_Phase2Transform_210
+  - first:
+      213: 6266908287120143770
+    second: RimeBastion_Phase2Transform_211
+  - first:
+      213: 6885011922264426684
+    second: RimeBastion_Phase2Transform_212
+  - first:
+      213: -7584937369872084876
+    second: RimeBastion_Phase2Transform_213
+  - first:
+      213: 821869205331565416
+    second: RimeBastion_Phase2Transform_214
+  - first:
+      213: 7465373304314106129
+    second: RimeBastion_Phase2Transform_215
+  - first:
+      213: 8819241478283170211
+    second: RimeBastion_Phase2Transform_216
+  - first:
+      213: -4442609071740869510
+    second: RimeBastion_Phase2Transform_217
+  - first:
+      213: -5396168504490148477
+    second: RimeBastion_Phase2Transform_218
+  - first:
+      213: 6128614794406589390
+    second: RimeBastion_Phase2Transform_219
+  - first:
+      213: 1521760993246855563
+    second: RimeBastion_Phase2Transform_220
+  - first:
+      213: -8797435003080401249
+    second: RimeBastion_Phase2Transform_221
+  - first:
+      213: -1742513459942764904
+    second: RimeBastion_Phase2Transform_222
+  - first:
+      213: -1340836123602720540
+    second: RimeBastion_Phase2Transform_223
+  - first:
+      213: -2862468145362522279
+    second: RimeBastion_Phase2Transform_224
+  - first:
+      213: 7359931482059721773
+    second: RimeBastion_Phase2Transform_225
+  - first:
+      213: -4237962297311550565
+    second: RimeBastion_Phase2Transform_226
+  - first:
+      213: -6712248001085424305
+    second: RimeBastion_Phase2Transform_227
+  - first:
+      213: 6474161329228424223
+    second: RimeBastion_Phase2Transform_228
+  - first:
+      213: -9076223210394795222
+    second: RimeBastion_Phase2Transform_229
+  - first:
+      213: -7230163394681909882
+    second: RimeBastion_Phase2Transform_230
+  - first:
+      213: 3206532086089539332
+    second: RimeBastion_Phase2Transform_231
+  - first:
+      213: -1502053441885612496
+    second: RimeBastion_Phase2Transform_232
+  - first:
+      213: -7333970535996879044
+    second: RimeBastion_Phase2Transform_233
+  - first:
+      213: -7782232721637311066
+    second: RimeBastion_Phase2Transform_234
+  - first:
+      213: -1886453240369276802
+    second: RimeBastion_Phase2Transform_235
+  - first:
+      213: -326679764169364735
+    second: RimeBastion_Phase2Transform_236
+  - first:
+      213: 7786222374418718044
+    second: RimeBastion_Phase2Transform_237
+  - first:
+      213: -1937924098780987047
+    second: RimeBastion_Phase2Transform_238
+  - first:
+      213: 4165045882861966907
+    second: RimeBastion_Phase2Transform_239
+  - first:
+      213: -3727707128260514131
+    second: RimeBastion_Phase2Transform_240
+  - first:
+      213: -5942274592278418339
+    second: RimeBastion_Phase2Transform_241
+  - first:
+      213: 8058854226767027800
+    second: RimeBastion_Phase2Transform_242
+  - first:
+      213: 6133806038547311318
+    second: RimeBastion_Phase2Transform_243
+  - first:
+      213: 6247300358520197987
+    second: RimeBastion_Phase2Transform_244
+  - first:
+      213: 4057424332799878340
+    second: RimeBastion_Phase2Transform_245
+  - first:
+      213: 5167675711782892337
+    second: RimeBastion_Phase2Transform_246
+  - first:
+      213: -3983003442961127523
+    second: RimeBastion_Phase2Transform_247
+  - first:
+      213: 4012885579447299587
+    second: RimeBastion_Phase2Transform_248
+  - first:
+      213: 1511042193222983874
+    second: RimeBastion_Phase2Transform_249
+  - first:
+      213: 4089908194499237348
+    second: RimeBastion_Phase2Transform_250
+  - first:
+      213: -7107179479997422840
+    second: RimeBastion_Phase2Transform_251
+  - first:
+      213: -2911492341981880925
+    second: RimeBastion_Phase2Transform_252
+  - first:
+      213: 2922456342042823109
+    second: RimeBastion_Phase2Transform_253
+  - first:
+      213: 6627277228885673781
+    second: RimeBastion_Phase2Transform_254
+  - first:
+      213: -1240912800133679306
+    second: RimeBastion_Phase2Transform_255
+  - first:
+      213: -4846741089703343729
+    second: RimeBastion_Phase2Transform_256
+  - first:
+      213: -1973140930781695904
+    second: RimeBastion_Phase2Transform_257
+  - first:
+      213: 6644729632674242490
+    second: RimeBastion_Phase2Transform_258
+  - first:
+      213: 8306894287855595263
+    second: RimeBastion_Phase2Transform_259
+  - first:
+      213: 7513453872433160940
+    second: RimeBastion_Phase2Transform_260
+  - first:
+      213: 2080792998743991383
+    second: RimeBastion_Phase2Transform_261
+  - first:
+      213: -4546737996086753064
+    second: RimeBastion_Phase2Transform_262
+  - first:
+      213: -6562977328294874458
+    second: RimeBastion_Phase2Transform_263
+  - first:
+      213: -3985771063694754416
+    second: RimeBastion_Phase2Transform_264
+  - first:
+      213: 5785981789286784431
+    second: RimeBastion_Phase2Transform_265
+  - first:
+      213: 1818333599664612081
+    second: RimeBastion_Phase2Transform_266
+  - first:
+      213: 825208450587394751
+    second: RimeBastion_Phase2Transform_267
+  - first:
+      213: 4155129928642369678
+    second: RimeBastion_Phase2Transform_268
+  - first:
+      213: -8773846160400559340
+    second: RimeBastion_Phase2Transform_269
+  - first:
+      213: -2549697554498472704
+    second: RimeBastion_Phase2Transform_270
+  - first:
+      213: 638779344986671612
+    second: RimeBastion_Phase2Transform_271
+  - first:
+      213: -7559752402821670163
+    second: RimeBastion_Phase2Transform_272
+  - first:
+      213: -6657165699927861252
+    second: RimeBastion_Phase2Transform_273
+  - first:
+      213: -1820297495984767290
+    second: RimeBastion_Phase2Transform_274
+  - first:
+      213: -303188771144557830
+    second: RimeBastion_Phase2Transform_275
+  - first:
+      213: -8158832999561468700
+    second: RimeBastion_Phase2Transform_276
+  - first:
+      213: -1062439503830953193
+    second: RimeBastion_Phase2Transform_277
+  - first:
+      213: 7622343561686728172
+    second: RimeBastion_Phase2Transform_278
+  - first:
+      213: -6073346781330998980
+    second: RimeBastion_Phase2Transform_279
+  - first:
+      213: 3747028286158842968
+    second: RimeBastion_Phase2Transform_280
+  - first:
+      213: -2904547842075178194
+    second: RimeBastion_Phase2Transform_281
+  - first:
+      213: -5316189298903191333
+    second: RimeBastion_Phase2Transform_282
+  - first:
+      213: 1925193555171122114
+    second: RimeBastion_Phase2Transform_283
+  - first:
+      213: -7160188462007730163
+    second: RimeBastion_Phase2Transform_284
+  - first:
+      213: 7866312839907234525
+    second: RimeBastion_Phase2Transform_285
+  - first:
+      213: 6537295223031379634
+    second: RimeBastion_Phase2Transform_286
+  - first:
+      213: 7638233991494589488
+    second: RimeBastion_Phase2Transform_287
+  - first:
+      213: 5623817984841132003
+    second: RimeBastion_Phase2Transform_288
+  - first:
+      213: -8224017780177373430
+    second: RimeBastion_Phase2Transform_289
+  - first:
+      213: 5294893244710303893
+    second: RimeBastion_Phase2Transform_290
+  - first:
+      213: -5965304281622876869
+    second: RimeBastion_Phase2Transform_291
+  - first:
+      213: -3060428977674544527
+    second: RimeBastion_Phase2Transform_292
+  - first:
+      213: 5590945594551523542
+    second: RimeBastion_Phase2Transform_293
+  - first:
+      213: -1446135908104646
+    second: RimeBastion_Phase2Transform_294
+  - first:
+      213: -5518634047896199396
+    second: RimeBastion_Phase2Transform_295
+  - first:
+      213: -3659144146965019269
+    second: RimeBastion_Phase2Transform_296
+  - first:
+      213: -9096957198899403191
+    second: RimeBastion_Phase2Transform_297
+  - first:
+      213: 5875955952247479202
+    second: RimeBastion_Phase2Transform_298
+  - first:
+      213: 4547981299496569655
+    second: RimeBastion_Phase2Transform_299
+  - first:
+      213: -5451502343643614712
+    second: RimeBastion_Phase2Transform_300
+  - first:
+      213: 2517461290843613905
+    second: RimeBastion_Phase2Transform_301
+  - first:
+      213: 6721022431574575534
+    second: RimeBastion_Phase2Transform_302
+  - first:
+      213: 4994117089855637688
+    second: RimeBastion_Phase2Transform_303
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_0_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a93588d1822d8f548a1882c32c6a150b
+      internalID: 994135440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_0_01
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7546ffeebf3d9649a7c98c442922455
+      internalID: 1509027056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_0_02
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5a49d5e2422d154da5b9d5648ccd7f0
+      internalID: 150371905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_0_03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 003cb6d93b7ce724e83c15fca93b8dc0
+      internalID: 1749161823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_0_04
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c216094fec09324190884c0fe7f11e9
+      internalID: 831771299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_0_05
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 702152eda977cc94c998a8c72ce1bca2
+      internalID: -909407905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_0_06
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76ca5bc8a148a3a4ba8a3f9d902974b5
+      internalID: 377327431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_0_07
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 910afc7fb2930d247bb1367cc16fd5ea
+      internalID: -423748943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_0_08
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dac8647bde4484b41ad417a619aaffbb
+      internalID: -465277856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_0_09
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81a8d4a092674514c9125d0529e84a5c
+      internalID: -714455073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_0_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df3eedef95a927844bdeafd599af3054
+      internalID: -2058118723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_0_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eca29950ec2253c419fc8604bf5aa8c8
+      internalID: 764519246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_0_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b348835492655c438131a2753a9843c
+      internalID: -78762783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_0_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 575fd76c9be8d454a82587e338e4d889
+      internalID: -630834759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_0_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 535b4880e386ff649aaaeb98be4282b3
+      internalID: 577372681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_0_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b07526e95782b1f438eaff7c59f1ca2c
+      internalID: -23532824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_0_16
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e204fa363c750a940929a0fb941eaf5a
+      internalID: 215484484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_0_17
+      rect:
+        serializedVersion: 2
+        x: 2176
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8ce92bc749f258418f781a5bc64ea72
+      internalID: -921116704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_0_18
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0253485676617964e8b34939d2594f23
+      internalID: 158397116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_0_19
+      rect:
+        serializedVersion: 2
+        x: 2432
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da4d64640852c3142bd645725651ce9d
+      internalID: 1815027390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_0_20
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2591fea8139cfa447ab4d5d3d962a8e6
+      internalID: -984491643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_0_21
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f14cf2adb34d08458d3fde92015033c
+      internalID: -2037402622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_0_22
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8d28c258c2dcc448a9b8b0d81d06c47
+      internalID: -478030877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_0_23
+      rect:
+        serializedVersion: 2
+        x: 2944
+        y: 384
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee9c6606692b1dc42b08a8f60f8d8a47
+      internalID: 1017599866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_1_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dde33d6833be3674883b701bf15cdb63
+      internalID: -446683875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_1_01
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13dc445e3c75fe6498b7dd492204b6bf
+      internalID: 1516157761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_1_02
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4177bf09830b6c47b545c8ad0d012d2
+      internalID: 598162408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_1_03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5606edaf3457bf04e9d54c9d7692e325
+      internalID: -1707589901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_1_04
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ce3dd8aa418e6e45ac400d592fd69f0
+      internalID: 816610895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_1_05
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b8c85fc6570de649bb7de752bce6317
+      internalID: 1910567459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_1_06
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fa447d3b5a5db545afcb6693c59bbb9
+      internalID: -1449074996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_1_07
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a244f01d64a4b6f42b8c22112992209a
+      internalID: 905389820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_1_08
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2421f4cce949869459e122e92cc99391
+      internalID: -824396881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_1_09
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e2900b1e4ca0f74cb8dfe4a676ab37b
+      internalID: -43124576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_1_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b1ce861fa470bd4895a825f423ede45
+      internalID: 875914084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_1_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec6c2b6b2b4895240a1a939e58698f43
+      internalID: 156571073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_1_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1eb753a2162251459a3e78b6009c3ff
+      internalID: -1143678902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_1_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31b85edb663d509459f974ce823211b4
+      internalID: -1543929088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_1_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06f952eff88817f4cb2cc0608fde2ecd
+      internalID: 1957769835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_1_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d456f1e58335ab479baf12de3f2891d
+      internalID: 911660744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_1_16
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dd289bf0f2f91040bbe6bb214835a3e
+      internalID: -147974644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_1_17
+      rect:
+        serializedVersion: 2
+        x: 2176
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3af6c89facf3ad4baa51618b5460427
+      internalID: -1525339107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_1_18
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c5889307ef39fc429605e97de4659c8
+      internalID: 918559928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_1_19
+      rect:
+        serializedVersion: 2
+        x: 2432
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0339ebc6fd04e764fbdbe561a073128e
+      internalID: -399657690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_1_20
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69de53f466c9ffc4e8b61719247839b7
+      internalID: -1430938788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_1_21
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 588a1258968046741ad86e0092cd17e2
+      internalID: 1266853692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_1_22
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9386da9b486e4084584d28b7ada32625
+      internalID: -1735393902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_1_23
+      rect:
+        serializedVersion: 2
+        x: 2944
+        y: 256
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72f0d9c462d97824d80c6e2935657a1d
+      internalID: -896462985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_2_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2822c78d8c22d6d4987d7846edcdee75
+      internalID: 2016274201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_2_01
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acfa862e09212f64f88c1972fb103ac8
+      internalID: 126407134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_2_02
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40603f040efa52840b6239194be50205
+      internalID: 1616789072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_2_03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e459e178c694b1042bbaf663967597ae
+      internalID: 542769801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_2_04
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54b69012f7e045f49b3ac5a03cb59eab
+      internalID: -1929841136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_2_05
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b237d1fc3a7d7cb4bba37bdd4ec9d35c
+      internalID: -1600496993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_2_06
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0fbee464daf5864ca0e76d31b917faf
+      internalID: 68344554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_2_07
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae8e3a377140c4543a1b7278614620e2
+      internalID: 1436746556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_2_08
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 000e3ba848a2cdc49996cc44b50edaa8
+      internalID: -2037751662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_2_09
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 021e9a3777aa7a940847251f2a44a960
+      internalID: 806513101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_2_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8eaa337def512f42be4518f8a28a215
+      internalID: -551746325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_2_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df6bfd63ef6db3247a06a65334705987
+      internalID: 780247023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_2_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 450bc645642ce2b43b59a1e91e366e01
+      internalID: 2087606260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_2_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fc4daadf458da244986a90e91c33a8e
+      internalID: -2143108758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_2_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82093214e4e987d408e4d77c18dedee3
+      internalID: -1241042377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_2_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee2b1eabfecd23d4185e87348fdb6634
+      internalID: 770575276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_2_16
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 564326a2503b5fc4f98b7ed4d623984c
+      internalID: 885748130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_2_17
+      rect:
+        serializedVersion: 2
+        x: 2176
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7202e46c209ecb4a9f2975ae1e4371c
+      internalID: -887639273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_2_18
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58b864e2d1eaf134f89800fc44196c04
+      internalID: 959619843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_2_19
+      rect:
+        serializedVersion: 2
+        x: 2432
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d4d44458f449704e8cb9ce3bf49605b
+      internalID: 291918107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_2_20
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57a50b87e8c258c41b9ebde8926d5bea
+      internalID: -1020922381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_2_21
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c924650400b54b4cb7f61d75931f5e3
+      internalID: 462366186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_2_22
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c236512852ea3dc41b6e57d3fe25a3cd
+      internalID: -613567989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_2_23
+      rect:
+        serializedVersion: 2
+        x: 2944
+        y: 128
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c54b790cd4b52746b8a52c24948c9dd
+      internalID: 117163997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_3_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b990a381b16d5214397452e9e794c131
+      internalID: -312784827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_3_01
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9bee192352301f41b27c46d25066987
+      internalID: -325862033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_3_02
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc99aabd043491a408fd63a805d2f51c
+      internalID: 1804096172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_3_03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2afa6f89fa787ee41b0b732b1f7eb79a
+      internalID: 2026423249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_3_04
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54d3df49c4930aa46a85258e199c6387
+      internalID: 684138642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_3_05
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b97f327b764b60148ab03f0f129ff23e
+      internalID: -959140207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_3_06
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 700a845be4c4e6649b43e018be80e2d3
+      internalID: 1631402339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_3_07
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a9306fc68408ad41b3262e01807c821
+      internalID: -1694800604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_3_08
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68a5aa2dbed71b346a0f6e32b32d6467
+      internalID: -1363421280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_3_09
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb2bd4651b0962c4f9c2944a36bfb71f
+      internalID: 546967970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_3_10
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26e40c1b4b82ee240aba8b94e1f8f63a
+      internalID: -1782497216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_3_11
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3d121040f8157142ba969de9b52d405
+      internalID: -74296097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_3_12
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f43859bb08c9b6542b1ee0ba6ec3d5e0
+      internalID: -345616265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_3_13
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aae8ef63477b63946878906523e91bf7
+      internalID: 3626058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_3_14
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35369fb1530cdad4cbe07c594de25c0c
+      internalID: 1801040442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_3_15
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17c4a68ff1526d04b82080d010b08d85
+      internalID: 129022204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_3_16
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 955bf9bb240932947a5b1a457a058e99
+      internalID: 866155307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_3_17
+      rect:
+        serializedVersion: 2
+        x: 2176
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f60d9393a093b804bb8c9afb733f12fc
+      internalID: -473588639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_3_18
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 035d513817a3c6442bc60de0d25af1e3
+      internalID: 1613667998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_3_19
+      rect:
+        serializedVersion: 2
+        x: 2432
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d19a31f65ed5a4149b446d9869328bcf
+      internalID: -640638265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_3_20
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5702c552c4a8c624b90f7ac1e8f37634
+      internalID: -889884780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_3_21
+      rect:
+        serializedVersion: 2
+        x: 2688
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66b0615ba8cadd9439298de4b60dc3e0
+      internalID: -828954128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_3_22
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93c9bea918d7f2e48af119d534a735b1
+      internalID: -742025137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RimeBastion_Phase2Transform_3_23
+      rect:
+        serializedVersion: 2
+        x: 2944
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8522e403bb4bafd47a41fb82a0709058
+      internalID: 821790410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 80aab6ea0fb541d4c9d7742658f0aa70
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RimeBastion_Phase2Transform_0_00: 994135440
+      RimeBastion_Phase2Transform_0_01: 1509027056
+      RimeBastion_Phase2Transform_0_02: 150371905
+      RimeBastion_Phase2Transform_0_03: 1749161823
+      RimeBastion_Phase2Transform_0_04: 831771299
+      RimeBastion_Phase2Transform_0_05: -909407905
+      RimeBastion_Phase2Transform_0_06: 377327431
+      RimeBastion_Phase2Transform_0_07: -423748943
+      RimeBastion_Phase2Transform_0_08: -465277856
+      RimeBastion_Phase2Transform_0_09: -714455073
+      RimeBastion_Phase2Transform_0_10: -2058118723
+      RimeBastion_Phase2Transform_0_11: 764519246
+      RimeBastion_Phase2Transform_0_12: -78762783
+      RimeBastion_Phase2Transform_0_13: -630834759
+      RimeBastion_Phase2Transform_0_14: 577372681
+      RimeBastion_Phase2Transform_0_15: -23532824
+      RimeBastion_Phase2Transform_0_16: 215484484
+      RimeBastion_Phase2Transform_0_17: -921116704
+      RimeBastion_Phase2Transform_0_18: 158397116
+      RimeBastion_Phase2Transform_0_19: 1815027390
+      RimeBastion_Phase2Transform_0_20: -984491643
+      RimeBastion_Phase2Transform_0_21: -2037402622
+      RimeBastion_Phase2Transform_0_22: -478030877
+      RimeBastion_Phase2Transform_0_23: 1017599866
+      RimeBastion_Phase2Transform_1_00: -446683875
+      RimeBastion_Phase2Transform_1_01: 1516157761
+      RimeBastion_Phase2Transform_1_02: 598162408
+      RimeBastion_Phase2Transform_1_03: -1707589901
+      RimeBastion_Phase2Transform_1_04: 816610895
+      RimeBastion_Phase2Transform_1_05: 1910567459
+      RimeBastion_Phase2Transform_1_06: -1449074996
+      RimeBastion_Phase2Transform_1_07: 905389820
+      RimeBastion_Phase2Transform_1_08: -824396881
+      RimeBastion_Phase2Transform_1_09: -43124576
+      RimeBastion_Phase2Transform_1_10: 875914084
+      RimeBastion_Phase2Transform_1_11: 156571073
+      RimeBastion_Phase2Transform_1_12: -1143678902
+      RimeBastion_Phase2Transform_1_13: -1543929088
+      RimeBastion_Phase2Transform_1_14: 1957769835
+      RimeBastion_Phase2Transform_1_15: 911660744
+      RimeBastion_Phase2Transform_1_16: -147974644
+      RimeBastion_Phase2Transform_1_17: -1525339107
+      RimeBastion_Phase2Transform_1_18: 918559928
+      RimeBastion_Phase2Transform_1_19: -399657690
+      RimeBastion_Phase2Transform_1_20: -1430938788
+      RimeBastion_Phase2Transform_1_21: 1266853692
+      RimeBastion_Phase2Transform_1_22: -1735393902
+      RimeBastion_Phase2Transform_1_23: -896462985
+      RimeBastion_Phase2Transform_2_00: 2016274201
+      RimeBastion_Phase2Transform_2_01: 126407134
+      RimeBastion_Phase2Transform_2_02: 1616789072
+      RimeBastion_Phase2Transform_2_03: 542769801
+      RimeBastion_Phase2Transform_2_04: -1929841136
+      RimeBastion_Phase2Transform_2_05: -1600496993
+      RimeBastion_Phase2Transform_2_06: 68344554
+      RimeBastion_Phase2Transform_2_07: 1436746556
+      RimeBastion_Phase2Transform_2_08: -2037751662
+      RimeBastion_Phase2Transform_2_09: 806513101
+      RimeBastion_Phase2Transform_2_10: -551746325
+      RimeBastion_Phase2Transform_2_11: 780247023
+      RimeBastion_Phase2Transform_2_12: 2087606260
+      RimeBastion_Phase2Transform_2_13: -2143108758
+      RimeBastion_Phase2Transform_2_14: -1241042377
+      RimeBastion_Phase2Transform_2_15: 770575276
+      RimeBastion_Phase2Transform_2_16: 885748130
+      RimeBastion_Phase2Transform_2_17: -887639273
+      RimeBastion_Phase2Transform_2_18: 959619843
+      RimeBastion_Phase2Transform_2_19: 291918107
+      RimeBastion_Phase2Transform_2_20: -1020922381
+      RimeBastion_Phase2Transform_2_21: 462366186
+      RimeBastion_Phase2Transform_2_22: -613567989
+      RimeBastion_Phase2Transform_2_23: 117163997
+      RimeBastion_Phase2Transform_3_00: -312784827
+      RimeBastion_Phase2Transform_3_01: -325862033
+      RimeBastion_Phase2Transform_3_02: 1804096172
+      RimeBastion_Phase2Transform_3_03: 2026423249
+      RimeBastion_Phase2Transform_3_04: 684138642
+      RimeBastion_Phase2Transform_3_05: -959140207
+      RimeBastion_Phase2Transform_3_06: 1631402339
+      RimeBastion_Phase2Transform_3_07: -1694800604
+      RimeBastion_Phase2Transform_3_08: -1363421280
+      RimeBastion_Phase2Transform_3_09: 546967970
+      RimeBastion_Phase2Transform_3_10: -1782497216
+      RimeBastion_Phase2Transform_3_11: -74296097
+      RimeBastion_Phase2Transform_3_12: -345616265
+      RimeBastion_Phase2Transform_3_13: 3626058
+      RimeBastion_Phase2Transform_3_14: 1801040442
+      RimeBastion_Phase2Transform_3_15: 129022204
+      RimeBastion_Phase2Transform_3_16: 866155307
+      RimeBastion_Phase2Transform_3_17: -473588639
+      RimeBastion_Phase2Transform_3_18: 1613667998
+      RimeBastion_Phase2Transform_3_19: -640638265
+      RimeBastion_Phase2Transform_3_20: -889884780
+      RimeBastion_Phase2Transform_3_21: -828954128
+      RimeBastion_Phase2Transform_3_22: -742025137
+      RimeBastion_Phase2Transform_3_23: 821790410
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

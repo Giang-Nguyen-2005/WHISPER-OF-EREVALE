@@ -1,107 +1,86 @@
-using UnityEngine;
 using System.Collections;
+using UnityEngine;
 
 public class PlayerHealth : MonoBehaviour, IDamageable
 {
-    [Header("Settings")]
     public PlayerData data;
     private int currentHealth;
-    private bool isDead = false;
-    private bool isInvincible = false;
-
+    private bool isDead;
+    private bool isInvincible;
+    private float bonusMaxHealth;
     private PlayerManager player;
-
-    private float bonusMaxHealth =0;
-
+    private VongAmCombat resonance;
+    public int CurrentHealth => currentHealth;
     public bool IsDead => isDead;
     public int GetTotalMaxHealth() => data.maxHealth + Mathf.RoundToInt(bonusMaxHealth);
 
-    void Start()
+    private void Awake()
     {
         player = GetComponent<PlayerManager>();
+        resonance = GetComponent<VongAmCombat>();
         currentHealth = GetTotalMaxHealth();
-        PlayerEvents.OnHealthChanged?.Invoke(currentHealth, GetTotalMaxHealth());
     }
-
-    public void UpdateMaxHealth(float value, StatModifier.StatOperation op)
+    private void Start() => PublishHealth();
+    private void PublishHealth() => PlayerEvents.OnHealthChanged?.Invoke(currentHealth, GetTotalMaxHealth());
+    public int Heal(int amount)
+    {
+        if (!GameManager.AllowsGameplay || isDead || amount <= 0) return 0;
+        int before = currentHealth;
+        currentHealth = Mathf.Min(GetTotalMaxHealth(), currentHealth + amount);
+        if (currentHealth != before) PublishHealth();
+        return currentHealth - before;
+    }
+    public void UpdateMaxHealth(float value, StatModifier.StatOperation operation)
     {
         int oldMax = GetTotalMaxHealth();
-        
-        if (op == StatModifier.StatOperation.Add) 
-        {
-            bonusMaxHealth += value;
-        }
-        else if (op == StatModifier.StatOperation.Multiply) 
-        {
-            bonusMaxHealth = (oldMax * value) - data.maxHealth;
-        }
-
-        int healthIncrease = GetTotalMaxHealth() - oldMax;
-        if (healthIncrease > 0)
-        {
-            currentHealth += healthIncrease;
-        }
-        
-        PlayerEvents.OnHealthChanged?.Invoke(currentHealth, GetTotalMaxHealth());
+        if (operation == StatModifier.StatOperation.Add) bonusMaxHealth += value;
+        else bonusMaxHealth = oldMax * value - data.maxHealth;
+        currentHealth = Mathf.Clamp(currentHealth + Mathf.Max(0, GetTotalMaxHealth() - oldMax), 0, GetTotalMaxHealth());
+        PublishHealth();
     }
-
     public void TakeDamage(int damage)
     {
-        if (isDead || isInvincible) return;
-
-        currentHealth -= damage;
-        PlayerEvents.OnHealthChanged?.Invoke(currentHealth, GetTotalMaxHealth());
-        StartCoroutine(HitFlashRoutine());
-        if (currentHealth <= 0)
+        if (!GameManager.AllowsGameplay || isDead || isInvincible || damage <= 0) return;
+        if (resonance != null && resonance.TryBlockDamage())
         {
-            Die();
+            StartCoroutine(Invincibility());
+            return;
         }
-        else
-        {
-            // Bắt đầu thời gian bất tử để không bị "bốc hơi" quá nhanh
-            StartCoroutine(InvincibilityRoutine());
-        }
+        currentHealth = Mathf.Max(0, currentHealth - damage);
+        PublishHealth();
+        StartCoroutine(HitFlash());
+        AudioManager.Instance?.PlaySFX(AudioManager.Instance.hitSFX);
+        if (currentHealth == 0) Die();
+        else StartCoroutine(Invincibility());
     }
-
-    private IEnumerator InvincibilityRoutine()
+    private IEnumerator Invincibility()
     {
         isInvincible = true;
         yield return new WaitForSeconds(data.invincibilityDuration);
         isInvincible = false;
     }
-
-    private IEnumerator HitFlashRoutine()
+    private IEnumerator HitFlash()
     {
-        SpriteRenderer sr = player.anim.GetComponentInChildren<SpriteRenderer>();
-        Transform t = sr.transform;
-
-        Color originalColor = sr.color;
-        Vector3 originalScale = t.localScale;
-
-        // Flash trắng
-        sr.color = new Color(2f,2f,2f,1f);
-        t.localScale = originalScale * 1.15f;
-
-        yield return new WaitForSeconds(0.08f);
-
-        // Đỏ nhẹ
-        sr.color = new Color(2.4f, 0.6f, 0.6f, 1f);
-        t.localScale = originalScale;
-
-        yield return new WaitForSeconds(0.075f);
-
-        sr.color = originalColor;
+        SpriteRenderer sprite = player.anim.GetComponentInChildren<SpriteRenderer>();
+        if (sprite == null) yield break;
+        Transform visual = sprite.transform;
+        Color color = sprite.color;
+        Vector3 scale = visual.localScale;
+        sprite.color = new Color(2f, 2f, 2f, 1f);
+        visual.localScale = scale * 1.15f;
+        yield return new WaitForSecondsRealtime(0.08f);
+        sprite.color = new Color(2.4f, 0.6f, 0.6f, 1f);
+        visual.localScale = scale;
+        yield return new WaitForSecondsRealtime(0.075f);
+        sprite.color = color;
     }
-
     private void Die()
     {
         if (isDead) return;
         isDead = true;
+        player.movement.StopMovement();
         player.anim.TriggerDeath();
-        Debug.Log("Chết");
-        // Ngừng di chuyển
-        player.rb.linearVelocity = Vector2.zero;
-        this.enabled = false;
-        GameManager.Instance.EndGame();
+        PlayerEvents.OnPlayerDeath?.Invoke();
+        GameManager.Instance?.EndGame();
     }
 }

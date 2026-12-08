@@ -1,0 +1,425 @@
+fileFormatVersion: 2
+guid: ac95932862261ac4989f4c4bec8382db
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5088884208601682776
+    second: FlameExplosion_Glow_0
+  - first:
+      213: 8554178028095762600
+    second: FlameExplosion_Glow_1
+  - first:
+      213: 6136482399278362273
+    second: FlameExplosion_Glow_2
+  - first:
+      213: -6108320538986818118
+    second: FlameExplosion_Glow_3
+  - first:
+      213: -5407037286656602479
+    second: FlameExplosion_Glow_4
+  - first:
+      213: 4321260352513988998
+    second: FlameExplosion_Glow_5
+  - first:
+      213: 4214084703431700359
+    second: FlameExplosion_Glow_6
+  - first:
+      213: 5115253322013219439
+    second: FlameExplosion_Glow_7
+  - first:
+      213: -8995013717126990094
+    second: FlameExplosion_Glow_8
+  - first:
+      213: 8629352110085721673
+    second: FlameExplosion_Glow_9
+  - first:
+      213: 2701709638243456400
+    second: FlameExplosion_Glow_10
+  - first:
+      213: 1327697524028678644
+    second: FlameExplosion_Glow_11
+  - first:
+      213: 331136861695812028
+    second: FlameExplosion_Glow_12
+  - first:
+      213: 3179075495741281252
+    second: FlameExplosion_Glow_13
+  - first:
+      213: -6193313468623947715
+    second: FlameExplosion_Glow_14
+  - first:
+      213: -7741743260376714046
+    second: FlameExplosion_Glow_15
+  - first:
+      213: 8803402557363943419
+    second: FlameExplosion_Glow_16
+  - first:
+      213: 8459830102714698485
+    second: FlameExplosion_Glow_17
+  - first:
+      213: -1386398270018209654
+    second: FlameExplosion_Glow_18
+  - first:
+      213: -6567159503462036547
+    second: FlameExplosion_Glow_19
+  - first:
+      213: -117552962182795667
+    second: FlameExplosion_Glow_20
+  - first:
+      213: 7170121498903516832
+    second: FlameExplosion_Glow_21
+  - first:
+      213: 8843247567687715159
+    second: FlameExplosion_Glow_22
+  - first:
+      213: -6981599101561879559
+    second: FlameExplosion_Glow_23
+  - first:
+      213: -1348547388513042218
+    second: FlameExplosion_Glow_24
+  - first:
+      213: -3741558344177079255
+    second: FlameExplosion_Glow_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FlameExplosion_Glow_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 108a5ac1931bfb345b367c24a1c9dca8
+      internalID: 249716935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlameExplosion_Glow_01
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d417b9bbfdf2204a9bee9f7d3f26087
+      internalID: 884348748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlameExplosion_Glow_02
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25589554022e6354cb17e7d046dfd14e
+      internalID: -472824510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlameExplosion_Glow_03
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6efd9be9a79a7040b2f1bf28bd576c4
+      internalID: 1856710431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlameExplosion_Glow_04
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9079becea89b624ca3aabc5cbc1ca6b
+      internalID: -2026188403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlameExplosion_Glow_05
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49b317d5fda05684eab10cc13040b043
+      internalID: 791277182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlameExplosion_Glow_06
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3eab3177991506c42841a0cfdde1598b
+      internalID: -935974295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlameExplosion_Glow_07
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b934e5f90084dc14b8ef13193e3c0760
+      internalID: 1696826651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlameExplosion_Glow_08
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3366b8fd2b0b3e4facf075641e000eb
+      internalID: 1271593627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlameExplosion_Glow_09
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 128
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9722ea12cdff62649b734ca6a692e3a1
+      internalID: -456457210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f8f8a700d1eaebf4e9a6f63c6e4ab084
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FlameExplosion_Glow_00: 249716935
+      FlameExplosion_Glow_01: 884348748
+      FlameExplosion_Glow_02: -472824510
+      FlameExplosion_Glow_03: 1856710431
+      FlameExplosion_Glow_04: -2026188403
+      FlameExplosion_Glow_05: 791277182
+      FlameExplosion_Glow_06: -935974295
+      FlameExplosion_Glow_07: 1696826651
+      FlameExplosion_Glow_08: 1271593627
+      FlameExplosion_Glow_09: -456457210
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

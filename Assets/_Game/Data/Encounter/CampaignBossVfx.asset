@@ -1,0 +1,219 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a7af0d6be51a2b04e821bfebba79c08c, type: 3}
+  m_Name: CampaignBossVfx
+  m_EditorClassIdentifier: Assembly-CSharp::SkillVfxLibrary
+  entries:
+  - name: BlightMatriarch_AcidPuddle
+    poolTag: BossFX_BlightMatriarch_AcidPuddle
+    prefab: {fileID: 5245996289888333560, guid: 756c78a4b2920e947a375baaaa7499bd, type: 3}
+    duration: 1
+    impactDelay: 0
+    emitOffset: {x: 0, y: 0}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 1.0625, y: 0.6875}
+    visualOnly: 0
+  - name: BlightMatriarch_BroodMite
+    poolTag: BossFX_BlightMatriarch_BroodMite
+    prefab: {fileID: 1601211145318873549, guid: 7f3daa3a355007f4cbc2872cf20a9b53, type: 3}
+    duration: 0.33333334
+    impactDelay: 0
+    emitOffset: {x: 0, y: 0}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: BlightMatriarch_ChitinSpine
+    poolTag: BossFX_BlightMatriarch_ChitinSpine
+    prefab: {fileID: 1806055116678524128, guid: bee8f9e090803f74a9a98f37da1f1a02, type: 3}
+    duration: 0.33333334
+    impactDelay: 0
+    emitOffset: {x: 0, y: 0}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: BlightMatriarch_MutagenPool
+    poolTag: BossFX_BlightMatriarch_MutagenPool
+    prefab: {fileID: 4181772913071890031, guid: 9e42b4e512d8fbf46ae30e8906e54b4e, type: 3}
+    duration: 1
+    impactDelay: 0
+    emitOffset: {x: 0, y: 0}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 1.0625, y: 0.6875}
+    visualOnly: 0
+  - name: BlightMatriarch_VenomGlob
+    poolTag: BossFX_BlightMatriarch_VenomGlob
+    prefab: {fileID: 6623023480143509089, guid: 36ead30a35fd0444faa66be7ecacd6b7, type: 3}
+    duration: 0.5
+    impactDelay: 0
+    emitOffset: {x: 0, y: 0}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: BlightMatriarch_VenomSplash
+    poolTag: BossFX_BlightMatriarch_VenomSplash
+    prefab: {fileID: 8509932613274542890, guid: f92bc8c9694a6a74187e02373f68b0c1, type: 3}
+    duration: 0.4
+    impactDelay: 0.06666667
+    emitOffset: {x: 0, y: 0}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: RimeBastion_CryoShard
+    poolTag: BossFX_RimeBastion_CryoShard
+    prefab: {fileID: 1647662435295458751, guid: 6e78797d9498dbb4eb7911e3d8ea4efa, type: 3}
+    duration: 0.33333334
+    impactDelay: 0
+    emitOffset: {x: 0, y: 0}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: RimeBastion_FrostChakram
+    poolTag: BossFX_RimeBastion_FrostChakram
+    prefab: {fileID: 4752738759548380572, guid: 5c8bdb1b3094152409bf4c0708c53df0, type: 3}
+    duration: 0.33333334
+    impactDelay: 0
+    emitOffset: {x: 0, y: 0}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: RimeBastion_FrostImpact
+    poolTag: BossFX_RimeBastion_FrostImpact
+    prefab: {fileID: 8186551187665582986, guid: d1d6da0535e75cd45baa1833b8223964, type: 3}
+    duration: 0.4
+    impactDelay: 0.06666667
+    emitOffset: {x: 0, y: 0}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: RimeBastion_FrostNova
+    poolTag: BossFX_RimeBastion_FrostNova
+    prefab: {fileID: 4341328613374845685, guid: fbc24cec93441c249a303c7b20f8ace4, type: 3}
+    duration: 0.53333336
+    impactDelay: 0.13333334
+    emitOffset: {x: 0, y: 0}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 1.5, y: 0.9375}
+    visualOnly: 0
+  - name: RimeBastion_GlacialSpire
+    poolTag: BossFX_RimeBastion_GlacialSpire
+    prefab: {fileID: 1696609244297640461, guid: 0f2a1d6fb3de3684ab34ed38b3f4286e, type: 3}
+    duration: 0.6
+    impactDelay: 0.2
+    emitOffset: {x: 0, y: 0}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: EclipseArchon_CastMuzzle
+    poolTag: BossFX_EclipseArchon_CastMuzzle
+    prefab: {fileID: 8522466578633921362, guid: 9c26121432d6a2949b06bc64579d66a3, type: 3}
+    duration: 0.4
+    impactDelay: 0.06666667
+    emitOffset: {x: 0, y: 0}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: EclipseArchon_EclipseBeam
+    poolTag: BossFX_EclipseArchon_EclipseBeam
+    prefab: {fileID: 1176655067982171374, guid: 93503164d391062408f2196323170ab5, type: 3}
+    duration: 0.6666667
+    impactDelay: 0
+    emitOffset: {x: 0, y: 0}
+    boltLength: 3.5
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: EclipseArchon_MeteorZone
+    poolTag: BossFX_EclipseArchon_MeteorZone
+    prefab: {fileID: 4897078230116911432, guid: fe9449bc4e031654fba1f5bb0a369ea6, type: 3}
+    duration: 0.8
+    impactDelay: 0.46666667
+    emitOffset: {x: 0, y: 0}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 1.1875, y: 0.8125}
+    visualOnly: 0
+  - name: EclipseArchon_OrbHit
+    poolTag: BossFX_EclipseArchon_OrbHit
+    prefab: {fileID: 3418726662845563131, guid: 14df78de2ac963545bacd248fde5e8ef, type: 3}
+    duration: 0.33333334
+    impactDelay: 0.06666667
+    emitOffset: {x: 0, y: 0}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: EclipseArchon_OrbProjectile
+    poolTag: BossFX_EclipseArchon_OrbProjectile
+    prefab: {fileID: 8901820339100129540, guid: d1531fcfbe3341047950a1cc9d9d3542, type: 3}
+    duration: 0.5
+    impactDelay: 0
+    emitOffset: {x: 0, y: 0}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0
+  - name: EclipseArchon_SolarLance
+    poolTag: BossFX_EclipseArchon_SolarLance
+    prefab: {fileID: 338916037340333297, guid: 27479d5ae5c7d1949880cd1fad039e51, type: 3}
+    duration: 0.33333334
+    impactDelay: 0
+    emitOffset: {x: 0, y: 0}
+    boltLength: 0
+    range: 0
+    coneAngle: 0
+    radius: 0
+    ellipse: {x: 0, y: 0}
+    visualOnly: 0

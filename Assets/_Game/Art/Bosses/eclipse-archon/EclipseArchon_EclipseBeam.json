@@ -1,0 +1,276 @@
+{
+  "version": 2,
+  "name": "EclipseArchon_EclipseBeam",
+  "bossId": "eclipse-archon",
+  "role": "Phase 2 Totality Seraph sweeping Black-Sun Corona laser beam (rotatable & stretchable along +X)",
+  "image": "EclipseArchon_EclipseBeam.png",
+  "frameSize": {
+    "w": 128,
+    "h": 32
+  },
+  "sheet": {
+    "w": 2048,
+    "h": 32,
+    "columns": 16,
+    "rows": 1,
+    "spacing": 0,
+    "border": 0
+  },
+  "frameCount": 16,
+  "fps": 24,
+  "duration": 0.6666666666666666,
+  "durationMs": 667,
+  "loop": true,
+  "impactFrame": null,
+  "ppu": 32,
+  "pivot": {
+    "x": 8,
+    "y": 16
+  },
+  "pivotNormalized": {
+    "x": 0.0625,
+    "y": 0.5
+  },
+  "pivotOrigin": "top-left",
+  "coordinateOrigin": "top-left",
+  "startAnchor": {
+    "x": 8,
+    "y": 16
+  },
+  "endAnchor": {
+    "x": 120,
+    "y": 16
+  },
+  "anchorSpace": "cell pixels",
+  "stretchableX": true,
+  "direction": "right",
+  "filterMode": "Point",
+  "alphaMode": "straight",
+  "terminalTransparent": false,
+  "frames": [
+    {
+      "index": 0,
+      "time": 0,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16
+      }
+    },
+    {
+      "index": 1,
+      "time": 0.041666666666666664,
+      "rect": {
+        "x": 128,
+        "y": 0,
+        "w": 128,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16
+      }
+    },
+    {
+      "index": 2,
+      "time": 0.08333333333333333,
+      "rect": {
+        "x": 256,
+        "y": 0,
+        "w": 128,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16
+      }
+    },
+    {
+      "index": 3,
+      "time": 0.125,
+      "rect": {
+        "x": 384,
+        "y": 0,
+        "w": 128,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16
+      }
+    },
+    {
+      "index": 4,
+      "time": 0.16666666666666666,
+      "rect": {
+        "x": 512,
+        "y": 0,
+        "w": 128,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16
+      }
+    },
+    {
+      "index": 5,
+      "time": 0.20833333333333334,
+      "rect": {
+        "x": 640,
+        "y": 0,
+        "w": 128,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16
+      }
+    },
+    {
+      "index": 6,
+      "time": 0.25,
+      "rect": {
+        "x": 768,
+        "y": 0,
+        "w": 128,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16
+      }
+    },
+    {
+      "index": 7,
+      "time": 0.2916666666666667,
+      "rect": {
+        "x": 896,
+        "y": 0,
+        "w": 128,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16
+      }
+    },
+    {
+      "index": 8,
+      "time": 0.3333333333333333,
+      "rect": {
+        "x": 1024,
+        "y": 0,
+        "w": 128,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16
+      }
+    },
+    {
+      "index": 9,
+      "time": 0.375,
+      "rect": {
+        "x": 1152,
+        "y": 0,
+        "w": 128,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16
+      }
+    },
+    {
+      "index": 10,
+      "time": 0.4166666666666667,
+      "rect": {
+        "x": 1280,
+        "y": 0,
+        "w": 128,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16
+      }
+    },
+    {
+      "index": 11,
+      "time": 0.4583333333333333,
+      "rect": {
+        "x": 1408,
+        "y": 0,
+        "w": 128,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16
+      }
+    },
+    {
+      "index": 12,
+      "time": 0.5,
+      "rect": {
+        "x": 1536,
+        "y": 0,
+        "w": 128,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16
+      }
+    },
+    {
+      "index": 13,
+      "time": 0.5416666666666666,
+      "rect": {
+        "x": 1664,
+        "y": 0,
+        "w": 128,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16
+      }
+    },
+    {
+      "index": 14,
+      "time": 0.5833333333333334,
+      "rect": {
+        "x": 1792,
+        "y": 0,
+        "w": 128,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16
+      }
+    },
+    {
+      "index": 15,
+      "time": 0.625,
+      "rect": {
+        "x": 1920,
+        "y": 0,
+        "w": 128,
+        "h": 32
+      },
+      "pivot": {
+        "x": 8,
+        "y": 16
+      }
+    }
+  ]
+}

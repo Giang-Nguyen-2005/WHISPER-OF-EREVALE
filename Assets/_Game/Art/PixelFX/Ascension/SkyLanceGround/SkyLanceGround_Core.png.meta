@@ -1,0 +1,975 @@
+fileFormatVersion: 2
+guid: cd8896dbd22143e4191c5dcbb4959935
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6279595170630229385
+    second: SkyLanceGround_Core_0
+  - first:
+      213: 1772480484249869900
+    second: SkyLanceGround_Core_1
+  - first:
+      213: 8269025664211931688
+    second: SkyLanceGround_Core_2
+  - first:
+      213: 7809047112700062283
+    second: SkyLanceGround_Core_3
+  - first:
+      213: 7207560690128466223
+    second: SkyLanceGround_Core_4
+  - first:
+      213: -811946250719802576
+    second: SkyLanceGround_Core_5
+  - first:
+      213: -3023247261500619426
+    second: SkyLanceGround_Core_6
+  - first:
+      213: -7076109648695657524
+    second: SkyLanceGround_Core_7
+  - first:
+      213: 204013923797930721
+    second: SkyLanceGround_Core_8
+  - first:
+      213: -4913410856456686210
+    second: SkyLanceGround_Core_9
+  - first:
+      213: 7647713993263101805
+    second: SkyLanceGround_Core_10
+  - first:
+      213: -2170236776847442899
+    second: SkyLanceGround_Core_11
+  - first:
+      213: -8780184709666590174
+    second: SkyLanceGround_Core_12
+  - first:
+      213: -4093231511376224687
+    second: SkyLanceGround_Core_13
+  - first:
+      213: 6641630650657349847
+    second: SkyLanceGround_Core_14
+  - first:
+      213: 6344036238739872622
+    second: SkyLanceGround_Core_15
+  - first:
+      213: -597086738894304558
+    second: SkyLanceGround_Core_16
+  - first:
+      213: 5380100372144015805
+    second: SkyLanceGround_Core_17
+  - first:
+      213: 6754655188303223271
+    second: SkyLanceGround_Core_18
+  - first:
+      213: -764307290492326382
+    second: SkyLanceGround_Core_19
+  - first:
+      213: -8098074692036369350
+    second: SkyLanceGround_Core_20
+  - first:
+      213: -343905365190311027
+    second: SkyLanceGround_Core_21
+  - first:
+      213: 1912403395491056485
+    second: SkyLanceGround_Core_22
+  - first:
+      213: -7216111743920636810
+    second: SkyLanceGround_Core_23
+  - first:
+      213: -5155966025160813930
+    second: SkyLanceGround_Core_24
+  - first:
+      213: -410824254765318514
+    second: SkyLanceGround_Core_25
+  - first:
+      213: 8444906412764199849
+    second: SkyLanceGround_Core_26
+  - first:
+      213: 4221842255969310464
+    second: SkyLanceGround_Core_27
+  - first:
+      213: 2923296298029974356
+    second: SkyLanceGround_Core_28
+  - first:
+      213: -6595797356872784109
+    second: SkyLanceGround_Core_29
+  - first:
+      213: 8846439613008309483
+    second: SkyLanceGround_Core_30
+  - first:
+      213: -6294533126658264855
+    second: SkyLanceGround_Core_31
+  - first:
+      213: -6959997619027580791
+    second: SkyLanceGround_Core_32
+  - first:
+      213: -6284988203118934540
+    second: SkyLanceGround_Core_33
+  - first:
+      213: 7913464737239975099
+    second: SkyLanceGround_Core_34
+  - first:
+      213: -6555677995919689966
+    second: SkyLanceGround_Core_35
+  - first:
+      213: 3220026083016824643
+    second: SkyLanceGround_Core_36
+  - first:
+      213: 2568437419066716450
+    second: SkyLanceGround_Core_37
+  - first:
+      213: -3974538811810574396
+    second: SkyLanceGround_Core_38
+  - first:
+      213: -928687076695989889
+    second: SkyLanceGround_Core_39
+  - first:
+      213: -5124857979679497116
+    second: SkyLanceGround_Core_40
+  - first:
+      213: 481586646216109912
+    second: SkyLanceGround_Core_41
+  - first:
+      213: -721827087148461320
+    second: SkyLanceGround_Core_42
+  - first:
+      213: -415711450203875557
+    second: SkyLanceGround_Core_43
+  - first:
+      213: 5809773643495750141
+    second: SkyLanceGround_Core_44
+  - first:
+      213: 4263881620768894553
+    second: SkyLanceGround_Core_45
+  - first:
+      213: -3650326661590090279
+    second: SkyLanceGround_Core_46
+  - first:
+      213: -6645826560540961108
+    second: SkyLanceGround_Core_47
+  - first:
+      213: 3390724349067696737
+    second: SkyLanceGround_Core_48
+  - first:
+      213: -5963635720744608198
+    second: SkyLanceGround_Core_49
+  - first:
+      213: -973795571817183192
+    second: SkyLanceGround_Core_50
+  - first:
+      213: 7018013670962143049
+    second: SkyLanceGround_Core_51
+  - first:
+      213: 4491133845920600769
+    second: SkyLanceGround_Core_52
+  - first:
+      213: 1911224272807808402
+    second: SkyLanceGround_Core_53
+  - first:
+      213: 997550470490658046
+    second: SkyLanceGround_Core_54
+  - first:
+      213: 726606271794379663
+    second: SkyLanceGround_Core_55
+  - first:
+      213: -1555080679849440277
+    second: SkyLanceGround_Core_56
+  - first:
+      213: -8692983666692958067
+    second: SkyLanceGround_Core_57
+  - first:
+      213: 731048582058495575
+    second: SkyLanceGround_Core_58
+  - first:
+      213: 1905392959146075303
+    second: SkyLanceGround_Core_59
+  - first:
+      213: -179177387390065691
+    second: SkyLanceGround_Core_60
+  - first:
+      213: 1042737280270518173
+    second: SkyLanceGround_Core_61
+  - first:
+      213: 6768106667801265084
+    second: SkyLanceGround_Core_62
+  - first:
+      213: 2164522418825422392
+    second: SkyLanceGround_Core_63
+  - first:
+      213: -5753980538251670657
+    second: SkyLanceGround_Core_64
+  - first:
+      213: -871826173620048093
+    second: SkyLanceGround_Core_65
+  - first:
+      213: 2894234286313084146
+    second: SkyLanceGround_Core_66
+  - first:
+      213: -5350025097582029408
+    second: SkyLanceGround_Core_67
+  - first:
+      213: 3663834184703372176
+    second: SkyLanceGround_Core_68
+  - first:
+      213: -2563229246271902434
+    second: SkyLanceGround_Core_69
+  - first:
+      213: -176202204563785336
+    second: SkyLanceGround_Core_70
+  - first:
+      213: -2643518542636950059
+    second: SkyLanceGround_Core_71
+  - first:
+      213: 7830867643883023550
+    second: SkyLanceGround_Core_72
+  - first:
+      213: 5073134334555560989
+    second: SkyLanceGround_Core_73
+  - first:
+      213: 6058549772712332505
+    second: SkyLanceGround_Core_74
+  - first:
+      213: 5061657312384542000
+    second: SkyLanceGround_Core_75
+  - first:
+      213: 882258827737735125
+    second: SkyLanceGround_Core_76
+  - first:
+      213: 755833923187879379
+    second: SkyLanceGround_Core_77
+  - first:
+      213: -6627275514110350148
+    second: SkyLanceGround_Core_78
+  - first:
+      213: -3246014558930034046
+    second: SkyLanceGround_Core_79
+  - first:
+      213: 5796129585986386875
+    second: SkyLanceGround_Core_80
+  - first:
+      213: -4164494629732799124
+    second: SkyLanceGround_Core_81
+  - first:
+      213: -2118029314259276548
+    second: SkyLanceGround_Core_82
+  - first:
+      213: -5103821506451691632
+    second: SkyLanceGround_Core_83
+  - first:
+      213: 4595362372381583142
+    second: SkyLanceGround_Core_84
+  - first:
+      213: 1917558839380995575
+    second: SkyLanceGround_Core_85
+  - first:
+      213: 6010944435861799696
+    second: SkyLanceGround_Core_86
+  - first:
+      213: -7691094383944171104
+    second: SkyLanceGround_Core_87
+  - first:
+      213: 4255902672722406559
+    second: SkyLanceGround_Core_88
+  - first:
+      213: -21153753108736190
+    second: SkyLanceGround_Core_89
+  - first:
+      213: -2837507282886187125
+    second: SkyLanceGround_Core_90
+  - first:
+      213: 1864464015080550542
+    second: SkyLanceGround_Core_91
+  - first:
+      213: -4862768039223710515
+    second: SkyLanceGround_Core_92
+  - first:
+      213: 2418589917444264033
+    second: SkyLanceGround_Core_93
+  - first:
+      213: 2847709886402358408
+    second: SkyLanceGround_Core_94
+  - first:
+      213: -2821578395042853927
+    second: SkyLanceGround_Core_95
+  - first:
+      213: -1705952606935466746
+    second: SkyLanceGround_Core_96
+  - first:
+      213: -2259587167105597895
+    second: SkyLanceGround_Core_97
+  - first:
+      213: -7067319773942346647
+    second: SkyLanceGround_Core_98
+  - first:
+      213: 3673671348158827963
+    second: SkyLanceGround_Core_99
+  - first:
+      213: 76758210028406448
+    second: SkyLanceGround_Core_100
+  - first:
+      213: 4832230158616182817
+    second: SkyLanceGround_Core_101
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SkyLanceGround_Core_10
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d673b388b53222a60800000000000000
+      internalID: 7647713993263101805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceGround_Core_11
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2cf48d5625c1e1e0800000000000000
+      internalID: -2170236776847442899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceGround_Core_12
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222b106a684862680800000000000000
+      internalID: -8780184709666590174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceGround_Core_13
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15e1cf490abe137c0800000000000000
+      internalID: -4093231511376224687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceGround_Core_14
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d027cd43efcb2c50800000000000000
+      internalID: 6641630650657349847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceGround_Core_15
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b9b44d85b8a0850800000000000000
+      internalID: 6344036238739872622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceGround_Core_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dacb1446c8b6b7f0800000000000000
+      internalID: -597086738894304558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceGround_Core_17
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9479198c4f9aa40800000000000000
+      internalID: 5380100372144015805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceGround_Core_18
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e910172b1b5dbd50800000000000000
+      internalID: 6754655188303223271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceGround_Core_19
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ea6fa9192a465f0800000000000000
+      internalID: -764307290492326382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceGround_Core_20
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a34679819fbdd9f80800000000000000
+      internalID: -8098074692036369350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceGround_Core_21
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d830b7774e33a3bf0800000000000000
+      internalID: -343905365190311027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceGround_Core_22
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56bce7f71c83a8a10800000000000000
+      internalID: 1912403395491056485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceGround_Core_23
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67cf51cf9983bdb90800000000000000
+      internalID: -7216111743920636810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceGround_Core_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f23b179f39f4ff94cb6658444f2b4369
+      internalID: -1341275288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceGround_Core_01
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c752e9d36f614d04ca294bc08368cde0
+      internalID: -1715078274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceGround_Core_02
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ff0d7ec345d6d24eb46f125e20eaa61
+      internalID: 836429398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceGround_Core_03
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 797fe710d25171749a6cc262ff6c5eb6
+      internalID: -1369436220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceGround_Core_04
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a68c9469e8feb364986aeef6ed60a1ec
+      internalID: 2032900527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceGround_Core_05
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e929de07114a544ca7c9d8cd294bc09
+      internalID: 1823948194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceGround_Core_06
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 541152e7a9bb4f740bd7d19ac85b6bba
+      internalID: 855429423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceGround_Core_07
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79179d6aa9d04784799a326a8dc17e8e
+      internalID: -875036870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceGround_Core_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a79d87eae2d757043b25f1feb21a3dc4
+      internalID: 223859960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkyLanceGround_Core_09
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8844785793ec6f468e8d370aa18cbf2
+      internalID: -538462971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 568ab2671d8bba5469fa25d0f2c38c5a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SkyLanceGround_Core_00: -1341275288
+      SkyLanceGround_Core_01: -1715078274
+      SkyLanceGround_Core_02: 836429398
+      SkyLanceGround_Core_03: -1369436220
+      SkyLanceGround_Core_04: 2032900527
+      SkyLanceGround_Core_05: 1823948194
+      SkyLanceGround_Core_06: 855429423
+      SkyLanceGround_Core_07: -875036870
+      SkyLanceGround_Core_08: 223859960
+      SkyLanceGround_Core_09: -538462971
+      SkyLanceGround_Core_10: 7647713993263101805
+      SkyLanceGround_Core_11: -2170236776847442899
+      SkyLanceGround_Core_12: -8780184709666590174
+      SkyLanceGround_Core_13: -4093231511376224687
+      SkyLanceGround_Core_14: 6641630650657349847
+      SkyLanceGround_Core_15: 6344036238739872622
+      SkyLanceGround_Core_16: -597086738894304558
+      SkyLanceGround_Core_17: 5380100372144015805
+      SkyLanceGround_Core_18: 6754655188303223271
+      SkyLanceGround_Core_19: -764307290492326382
+      SkyLanceGround_Core_20: -8098074692036369350
+      SkyLanceGround_Core_21: -343905365190311027
+      SkyLanceGround_Core_22: 1912403395491056485
+      SkyLanceGround_Core_23: -7216111743920636810
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

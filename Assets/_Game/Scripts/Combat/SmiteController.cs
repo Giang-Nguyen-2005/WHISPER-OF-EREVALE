@@ -16,25 +16,32 @@ public class SmiteController : MonoBehaviour
 
     private float nextSmiteTime;
     private PlayerManager player;
+    private ElementalSkills elemental;
 
     void Start()
     {
         player = GetComponent<PlayerManager>();
+        elemental = GetComponent<ElementalSkills>();
     }
 
     void Update()
     {
-        if (!isUnlocked) return;
+        if (!GameManager.AllowsGameplay || !isUnlocked) return;
 
         if (Time.time >= nextSmiteTime)
         {
             CastSmite();
-            nextSmiteTime = Time.time + cooldown;
+            nextSmiteTime = Time.time + Mathf.Max(0.25f, cooldown);
         }
     }
 
     private void CastSmite()
     {
+        if (elemental != null)
+        {
+            elemental.CastLightning(baseDamage, strikeCount, isChainLightning);
+            return;
+        }
         // Tìm trong 10m
         Collider2D[] hitEnemies = Physics2D.OverlapCircleAll(transform.position, 15f, enemyLayer);
         

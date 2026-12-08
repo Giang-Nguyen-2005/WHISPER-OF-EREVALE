@@ -1,0 +1,939 @@
+fileFormatVersion: 2
+guid: 1a3e86c8a3debf34daea52face3655da
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1084687964355279915
+    second: BlizzardArrival_Core_0
+  - first:
+      213: -4531131658404624165
+    second: BlizzardArrival_Core_1
+  - first:
+      213: 2186456538983916373
+    second: BlizzardArrival_Core_2
+  - first:
+      213: -4138225344669380790
+    second: BlizzardArrival_Core_3
+  - first:
+      213: -3029645804125045324
+    second: BlizzardArrival_Core_4
+  - first:
+      213: 5438284650419765596
+    second: BlizzardArrival_Core_5
+  - first:
+      213: 1965463918494887472
+    second: BlizzardArrival_Core_6
+  - first:
+      213: -4235682906182139780
+    second: BlizzardArrival_Core_7
+  - first:
+      213: -5335386994104091398
+    second: BlizzardArrival_Core_8
+  - first:
+      213: -7511455126722926537
+    second: BlizzardArrival_Core_9
+  - first:
+      213: 1472720469351224654
+    second: BlizzardArrival_Core_10
+  - first:
+      213: 875102239659508982
+    second: BlizzardArrival_Core_11
+  - first:
+      213: -7162582871897812981
+    second: BlizzardArrival_Core_12
+  - first:
+      213: -5344091112702739381
+    second: BlizzardArrival_Core_13
+  - first:
+      213: 6525659479415294361
+    second: BlizzardArrival_Core_14
+  - first:
+      213: -3439889267215238725
+    second: BlizzardArrival_Core_15
+  - first:
+      213: -7742492649103771142
+    second: BlizzardArrival_Core_16
+  - first:
+      213: -3970073111452742684
+    second: BlizzardArrival_Core_17
+  - first:
+      213: -680978912743791285
+    second: BlizzardArrival_Core_18
+  - first:
+      213: -3077106297961360679
+    second: BlizzardArrival_Core_19
+  - first:
+      213: -5349195535670584332
+    second: BlizzardArrival_Core_20
+  - first:
+      213: -5310059161771317835
+    second: BlizzardArrival_Core_21
+  - first:
+      213: 3556151742215617487
+    second: BlizzardArrival_Core_22
+  - first:
+      213: 1440255231803517060
+    second: BlizzardArrival_Core_23
+  - first:
+      213: 1082586455773371037
+    second: BlizzardArrival_Core_24
+  - first:
+      213: -343049802743038879
+    second: BlizzardArrival_Core_25
+  - first:
+      213: -8513480264697363301
+    second: BlizzardArrival_Core_26
+  - first:
+      213: 2668935502339469692
+    second: BlizzardArrival_Core_27
+  - first:
+      213: 8711933645141942676
+    second: BlizzardArrival_Core_28
+  - first:
+      213: 4664039413440569051
+    second: BlizzardArrival_Core_29
+  - first:
+      213: -5340339214687682649
+    second: BlizzardArrival_Core_30
+  - first:
+      213: -3111542240980456042
+    second: BlizzardArrival_Core_31
+  - first:
+      213: -4531694946475795580
+    second: BlizzardArrival_Core_32
+  - first:
+      213: 3881813741683998147
+    second: BlizzardArrival_Core_33
+  - first:
+      213: -8855849241359403610
+    second: BlizzardArrival_Core_34
+  - first:
+      213: -8676683066283536666
+    second: BlizzardArrival_Core_35
+  - first:
+      213: 8577875243370463426
+    second: BlizzardArrival_Core_36
+  - first:
+      213: 898886452740338233
+    second: BlizzardArrival_Core_37
+  - first:
+      213: -7511488241762340488
+    second: BlizzardArrival_Core_38
+  - first:
+      213: 4126174003438223052
+    second: BlizzardArrival_Core_39
+  - first:
+      213: -8012317962572892206
+    second: BlizzardArrival_Core_40
+  - first:
+      213: -1422635201066177
+    second: BlizzardArrival_Core_41
+  - first:
+      213: 1952313427647305200
+    second: BlizzardArrival_Core_42
+  - first:
+      213: 9042044682985585573
+    second: BlizzardArrival_Core_43
+  - first:
+      213: 8093410821788134657
+    second: BlizzardArrival_Core_44
+  - first:
+      213: 7555813456691295465
+    second: BlizzardArrival_Core_45
+  - first:
+      213: 1704290001278367966
+    second: BlizzardArrival_Core_46
+  - first:
+      213: -4658363284545603316
+    second: BlizzardArrival_Core_47
+  - first:
+      213: -2091106740328348015
+    second: BlizzardArrival_Core_48
+  - first:
+      213: 3743574582324103408
+    second: BlizzardArrival_Core_49
+  - first:
+      213: -7971419471487463366
+    second: BlizzardArrival_Core_50
+  - first:
+      213: 2606109711913353150
+    second: BlizzardArrival_Core_51
+  - first:
+      213: 1846082038258130296
+    second: BlizzardArrival_Core_52
+  - first:
+      213: 8648020837077086097
+    second: BlizzardArrival_Core_53
+  - first:
+      213: -6819917663010399690
+    second: BlizzardArrival_Core_54
+  - first:
+      213: 537955443849281801
+    second: BlizzardArrival_Core_55
+  - first:
+      213: -8862294324936321588
+    second: BlizzardArrival_Core_56
+  - first:
+      213: 1426904544795895103
+    second: BlizzardArrival_Core_57
+  - first:
+      213: -5146319580333038526
+    second: BlizzardArrival_Core_58
+  - first:
+      213: -1522615769556976293
+    second: BlizzardArrival_Core_59
+  - first:
+      213: -246680709844797260
+    second: BlizzardArrival_Core_60
+  - first:
+      213: -3965196151011701828
+    second: BlizzardArrival_Core_61
+  - first:
+      213: 8912837136276021040
+    second: BlizzardArrival_Core_62
+  - first:
+      213: -6552647746764719495
+    second: BlizzardArrival_Core_63
+  - first:
+      213: -7094071830984610680
+    second: BlizzardArrival_Core_64
+  - first:
+      213: 3703611410798620856
+    second: BlizzardArrival_Core_65
+  - first:
+      213: 2857048080966794022
+    second: BlizzardArrival_Core_66
+  - first:
+      213: 2759700476172178530
+    second: BlizzardArrival_Core_67
+  - first:
+      213: -6273423325519712225
+    second: BlizzardArrival_Core_68
+  - first:
+      213: -4319380873775680020
+    second: BlizzardArrival_Core_69
+  - first:
+      213: 3227106438024944076
+    second: BlizzardArrival_Core_70
+  - first:
+      213: 7618770547543707984
+    second: BlizzardArrival_Core_71
+  - first:
+      213: 1749037962337869046
+    second: BlizzardArrival_Core_72
+  - first:
+      213: 5806166836727276252
+    second: BlizzardArrival_Core_73
+  - first:
+      213: 6377618210822460948
+    second: BlizzardArrival_Core_74
+  - first:
+      213: 1189153659820830530
+    second: BlizzardArrival_Core_75
+  - first:
+      213: -1891510431864283369
+    second: BlizzardArrival_Core_76
+  - first:
+      213: 669223765167084904
+    second: BlizzardArrival_Core_77
+  - first:
+      213: -5201467489544793233
+    second: BlizzardArrival_Core_78
+  - first:
+      213: 3320856750450903783
+    second: BlizzardArrival_Core_79
+  - first:
+      213: -4269446749779245264
+    second: BlizzardArrival_Core_80
+  - first:
+      213: -8689990202938135033
+    second: BlizzardArrival_Core_81
+  - first:
+      213: -7346287421699235886
+    second: BlizzardArrival_Core_82
+  - first:
+      213: 78522376280162721
+    second: BlizzardArrival_Core_83
+  - first:
+      213: 3165992765874889520
+    second: BlizzardArrival_Core_84
+  - first:
+      213: 3879381112549706605
+    second: BlizzardArrival_Core_85
+  - first:
+      213: 4689134862980160501
+    second: BlizzardArrival_Core_86
+  - first:
+      213: 2966960235205526846
+    second: BlizzardArrival_Core_87
+  - first:
+      213: 8978422420569274924
+    second: BlizzardArrival_Core_88
+  - first:
+      213: -7308536697169550428
+    second: BlizzardArrival_Core_89
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BlizzardArrival_Core_10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 384
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e45502dc677207410800000000000000
+      internalID: 1472720469351224654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlizzardArrival_Core_11
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 768
+        width: 384
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4cd09b9dcf42c00800000000000000
+      internalID: 875102239659508982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlizzardArrival_Core_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 384
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00db36b3d4699c90800000000000000
+      internalID: -7162582871897812981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlizzardArrival_Core_13
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 512
+        width: 384
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4cf70c7279f5d5b0800000000000000
+      internalID: -5344091112702739381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlizzardArrival_Core_14
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 384
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99985bbd8bccf8a50800000000000000
+      internalID: 6525659479415294361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlizzardArrival_Core_15
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 512
+        width: 384
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9f4f0dfee0340d0800000000000000
+      internalID: -3439889267215238725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlizzardArrival_Core_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 384
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af9b81605f32d8490800000000000000
+      internalID: -7742492649103771142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlizzardArrival_Core_17
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 384
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb878b1a8777e8c0800000000000000
+      internalID: -3970073111452742684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlizzardArrival_Core_18
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 384
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45ef5e694dac86f0800000000000000
+      internalID: -680978912743791285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlizzardArrival_Core_19
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 256
+        width: 384
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d255ed002ceb45d0800000000000000
+      internalID: -3077106297961360679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlizzardArrival_Core_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 384
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fbdf366007d3c5b0800000000000000
+      internalID: -5349195535670584332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlizzardArrival_Core_21
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 384
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b5ef468351ee46b0800000000000000
+      internalID: -5310059161771317835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlizzardArrival_Core_22
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 384
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcbf5221b2df95130800000000000000
+      internalID: 3556151742215617487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlizzardArrival_Core_23
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 384
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488eb85a080dcf310800000000000000
+      internalID: 1440255231803517060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlizzardArrival_Core_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 384
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e501635680d74244affe6af292a2945
+      internalID: -539760540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlizzardArrival_Core_01
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1280
+        width: 384
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a796c21768b842340832592881f355ea
+      internalID: -1657385396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlizzardArrival_Core_02
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1280
+        width: 384
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b746d68ab3a7b44d9afb83931141e73
+      internalID: -2066886313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlizzardArrival_Core_03
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1280
+        width: 384
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2a00120dd104cf4597e5bc6cdaf1290
+      internalID: 1231329934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlizzardArrival_Core_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 384
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8f8fbbc6b2476049840f0950ec87984
+      internalID: -50748552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlizzardArrival_Core_05
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1024
+        width: 384
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dc068522456fdc4ebb7aab8e09295f6
+      internalID: 1685385229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlizzardArrival_Core_06
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1024
+        width: 384
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b222f1c598b4c1428146dfb17e22228
+      internalID: 1099743433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlizzardArrival_Core_07
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1024
+        width: 384
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4683c51d16b68e546874960422df2839
+      internalID: 98622505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlizzardArrival_Core_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 384
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b951df0092e237418801d586e11bbf6
+      internalID: 1226589582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlizzardArrival_Core_09
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 768
+        width: 384
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a543d6578fa415a408721a05f4376361
+      internalID: 1207184181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 22c2ab3544c963749b6d2be47ee24070
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BlizzardArrival_Core_00: -539760540
+      BlizzardArrival_Core_01: -1657385396
+      BlizzardArrival_Core_02: -2066886313
+      BlizzardArrival_Core_03: 1231329934
+      BlizzardArrival_Core_04: -50748552
+      BlizzardArrival_Core_05: 1685385229
+      BlizzardArrival_Core_06: 1099743433
+      BlizzardArrival_Core_07: 98622505
+      BlizzardArrival_Core_08: 1226589582
+      BlizzardArrival_Core_09: 1207184181
+      BlizzardArrival_Core_10: 1472720469351224654
+      BlizzardArrival_Core_11: 875102239659508982
+      BlizzardArrival_Core_12: -7162582871897812981
+      BlizzardArrival_Core_13: -5344091112702739381
+      BlizzardArrival_Core_14: 6525659479415294361
+      BlizzardArrival_Core_15: -3439889267215238725
+      BlizzardArrival_Core_16: -7742492649103771142
+      BlizzardArrival_Core_17: -3970073111452742684
+      BlizzardArrival_Core_18: -680978912743791285
+      BlizzardArrival_Core_19: -3077106297961360679
+      BlizzardArrival_Core_20: -5349195535670584332
+      BlizzardArrival_Core_21: -5310059161771317835
+      BlizzardArrival_Core_22: 3556151742215617487
+      BlizzardArrival_Core_23: 1440255231803517060
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

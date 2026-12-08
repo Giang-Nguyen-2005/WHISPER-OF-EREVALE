@@ -1,0 +1,298 @@
+{
+  "version": 1,
+  "bossId": "rime-bastion",
+  "bossName": "Rime Bastion — Thiết Hồn Băng Cốt",
+  "phase2FormName": "Unbound Rime-Wraith — Hàn Linh Phá Giáp",
+  "archetype": "Heavy Glacial Colossus → Levitating Armor-Shattered Cryo-Wraith Survival Boss",
+  "artStyle": "Octopath Traveler II inspired top-down pixel art",
+  "cellSize": {
+    "w": 128,
+    "h": 128
+  },
+  "pivot": {
+    "x": 64,
+    "y": 104
+  },
+  "ppu": 32,
+  "directions": [
+    "South",
+    "North",
+    "East",
+    "West"
+  ],
+  "phase2Transformation": {
+    "hpThresholdRatio": 0.5,
+    "transformClip": "Phase2Transform",
+    "renderMode": "full-phase2-sprite-sheets",
+    "newSkills": [
+      "5-Way Ricochet FrostChakram Cross",
+      "6-Spire Glacial Prison Ring bursting CryoShards",
+      "Blink + FrostNova Shockwave"
+    ]
+  },
+  "clips": {
+    "Idle": {
+      "image": "RimeBastion_Idle.png",
+      "metadata": "RimeBastion_Idle.json",
+      "frameCount": 16,
+      "fps": 16,
+      "duration": 1,
+      "loop": true,
+      "impactFrame": null,
+      "sheet": {
+        "w": 2048,
+        "h": 512,
+        "columns": 16,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "Stance loop (P1: heavy frost-iron Bastion breathing cold mist; P2: levitating Rime-Wraith with 4 orbiting monoliths)",
+      "phase2Image": "RimeBastion_Phase2_Idle.png"
+    },
+    "March": {
+      "image": "RimeBastion_March.png",
+      "metadata": "RimeBastion_March.json",
+      "frameCount": 16,
+      "fps": 16,
+      "duration": 1,
+      "loop": true,
+      "impactFrame": null,
+      "sheet": {
+        "w": 2048,
+        "h": 512,
+        "columns": 16,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "Arena movement (P1: heavy armored colossus stomp; P2: swift gliding blizzard drift)",
+      "phase2Image": "RimeBastion_Phase2_March.png"
+    },
+    "ThrowWindup": {
+      "image": "RimeBastion_ThrowWindup.png",
+      "metadata": "RimeBastion_ThrowWindup.json",
+      "frameCount": 16,
+      "fps": 30,
+      "duration": 0.5333333333333333,
+      "loop": false,
+      "impactFrame": null,
+      "sheet": {
+        "w": 2048,
+        "h": 512,
+        "columns": 16,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "Telegraphs ranged chakram volley (P1: reels frost blade arm back; P2: flares 4 orbiting monoliths wide)",
+      "phase2Image": "RimeBastion_Phase2_ThrowWindup.png"
+    },
+    "ThrowCast": {
+      "image": "RimeBastion_ThrowCast.png",
+      "metadata": "RimeBastion_ThrowCast.json",
+      "frameCount": 16,
+      "fps": 30,
+      "duration": 0.5333333333333333,
+      "loop": false,
+      "impactFrame": 3,
+      "sheet": {
+        "w": 2048,
+        "h": 512,
+        "columns": 16,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "Hurls wall-bouncing FrostChakrams at impactFrame=3 (P1: 2-way; P2: 5-way Ricochet Cross)",
+      "phase2Image": "RimeBastion_Phase2_ThrowCast.png"
+    },
+    "SlamWindup": {
+      "image": "RimeBastion_SlamWindup.png",
+      "metadata": "RimeBastion_SlamWindup.json",
+      "frameCount": 20,
+      "fps": 30,
+      "duration": 0.6666666666666666,
+      "loop": false,
+      "impactFrame": null,
+      "sheet": {
+        "w": 2560,
+        "h": 512,
+        "columns": 20,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "Telegraphs arena hazard (P1: raises Glacial Halberd overhead; P2: condenses absolute-zero Blink vortex)",
+      "phase2Image": "RimeBastion_Phase2_SlamWindup.png"
+    },
+    "SlamCast": {
+      "image": "RimeBastion_SlamCast.png",
+      "metadata": "RimeBastion_SlamCast.json",
+      "frameCount": 16,
+      "fps": 30,
+      "duration": 0.5333333333333333,
+      "loop": false,
+      "impactFrame": 4,
+      "sheet": {
+        "w": 2048,
+        "h": 512,
+        "columns": 16,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "Detonates arena hazard at impactFrame=4 (P1: GlacialSpire line; P2: Blink FrostNova + 6-Spire Prison Ring)",
+      "phase2Image": "RimeBastion_Phase2_SlamCast.png"
+    },
+    "Recovery": {
+      "image": "RimeBastion_Recovery.png",
+      "metadata": "RimeBastion_Recovery.json",
+      "frameCount": 16,
+      "fps": 30,
+      "duration": 0.5333333333333333,
+      "loop": false,
+      "impactFrame": null,
+      "sheet": {
+        "w": 2048,
+        "h": 512,
+        "columns": 16,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "Post-attack vulnerability window: frost reactor heart vents icy steam with pulsing weakpoint flare",
+      "phase2Image": "RimeBastion_Phase2_Recovery.png"
+    },
+    "Death": {
+      "image": "RimeBastion_Death.png",
+      "metadata": "RimeBastion_Death.json",
+      "frameCount": 24,
+      "fps": 30,
+      "duration": 0.8,
+      "loop": false,
+      "impactFrame": null,
+      "sheet": {
+        "w": 3072,
+        "h": 512,
+        "columns": 24,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "Frost core cracks and shatters into crystalline rubble across the arena floor",
+      "phase2Image": "RimeBastion_Phase2_Death.png"
+    },
+    "Phase2Transform": {
+      "image": "RimeBastion_Phase2Transform.png",
+      "metadata": "RimeBastion_Phase2Transform.json",
+      "frameCount": 24,
+      "fps": 30,
+      "duration": 0.8,
+      "loop": false,
+      "impactFrame": 12,
+      "sheet": {
+        "w": 3072,
+        "h": 512,
+        "columns": 24,
+        "rows": 4,
+        "spacing": 0,
+        "border": 0
+      },
+      "role": "50% HP armor-shatter metamorphosis: heavy frost-iron shell explodes at f12, liberating the Unbound Rime-Wraith"
+    }
+  },
+  "rangedVfx": {
+    "FrostChakram": {
+      "image": "RimeBastion_FrostChakram.png",
+      "metadata": "RimeBastion_FrostChakram.json",
+      "frameSize": {
+        "w": 24,
+        "h": 24
+      },
+      "frameCount": 8,
+      "fps": 24,
+      "duration": 0.3333333333333333,
+      "loop": true,
+      "impactFrame": null,
+      "pivot": {
+        "x": 12,
+        "y": 12
+      },
+      "role": "Spinning 4-blade runic glacier chakram that ricochets off arena boundaries"
+    },
+    "GlacialSpire": {
+      "image": "RimeBastion_GlacialSpire.png",
+      "metadata": "RimeBastion_GlacialSpire.json",
+      "frameSize": {
+        "w": 48,
+        "h": 64
+      },
+      "frameCount": 18,
+      "fps": 30,
+      "duration": 0.6,
+      "loop": false,
+      "impactFrame": 6,
+      "pivot": {
+        "x": 24,
+        "y": 52
+      },
+      "role": "Telegraphed frost crack (f0-5) erupting into a jagged glacial crystal pillar at f6, then shattering"
+    },
+    "CryoShard": {
+      "image": "RimeBastion_CryoShard.png",
+      "metadata": "RimeBastion_CryoShard.json",
+      "frameSize": {
+        "w": 24,
+        "h": 16
+      },
+      "frameCount": 8,
+      "fps": 24,
+      "duration": 0.3333333333333333,
+      "loop": true,
+      "impactFrame": null,
+      "pivot": {
+        "x": 12,
+        "y": 8
+      },
+      "role": "High-speed glacier crystal dart (+X) launched radially from FrostNova & shattering GlacialSpires"
+    },
+    "FrostImpact": {
+      "image": "RimeBastion_FrostImpact.png",
+      "metadata": "RimeBastion_FrostImpact.json",
+      "frameSize": {
+        "w": 36,
+        "h": 36
+      },
+      "frameCount": 12,
+      "fps": 30,
+      "duration": 0.4,
+      "loop": false,
+      "impactFrame": 2,
+      "pivot": {
+        "x": 18,
+        "y": 18
+      },
+      "role": "Crisp crystalline star-spark burst on chakram bounce or cryo projectile hit"
+    },
+    "FrostNova": {
+      "image": "RimeBastion_FrostNova.png",
+      "metadata": "RimeBastion_FrostNova.json",
+      "frameSize": {
+        "w": 112,
+        "h": 76
+      },
+      "frameCount": 16,
+      "fps": 30,
+      "duration": 0.5333333333333333,
+      "loop": false,
+      "impactFrame": 4,
+      "pivot": {
+        "x": 56,
+        "y": 38
+      },
+      "role": "Phase 2 Unbound Rime-Wraith expanding absolute-zero shockwave ring after Blink teleport"
+    }
+  },
+  "preview": "preview.html"
+}

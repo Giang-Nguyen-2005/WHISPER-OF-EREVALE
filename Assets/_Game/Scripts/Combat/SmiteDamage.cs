@@ -15,6 +15,7 @@ public class SmiteDamage : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
+        if (!GameManager.AllowsGameplay) return;
         if (other.TryGetComponent(out IDamageable hitTarget))
         {
             if (other.CompareTag("Player")) return;

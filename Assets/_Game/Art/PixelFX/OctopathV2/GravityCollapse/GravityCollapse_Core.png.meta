@@ -1,0 +1,882 @@
+fileFormatVersion: 2
+guid: a5915b780cdb8494d9248e78bcc81dfc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3309842850027842320
+    second: GravityCollapse_Core_0
+  - first:
+      213: -7218434499640497533
+    second: GravityCollapse_Core_1
+  - first:
+      213: -6473233776527636821
+    second: GravityCollapse_Core_2
+  - first:
+      213: 8876409645197998030
+    second: GravityCollapse_Core_3
+  - first:
+      213: -3647426360447888076
+    second: GravityCollapse_Core_4
+  - first:
+      213: 1467277746105352093
+    second: GravityCollapse_Core_5
+  - first:
+      213: 4148154173142221387
+    second: GravityCollapse_Core_6
+  - first:
+      213: -1439965866355738651
+    second: GravityCollapse_Core_7
+  - first:
+      213: 6175338310286727839
+    second: GravityCollapse_Core_8
+  - first:
+      213: -6633359222476096947
+    second: GravityCollapse_Core_9
+  - first:
+      213: 4729886719057838088
+    second: GravityCollapse_Core_10
+  - first:
+      213: -156244229606819517
+    second: GravityCollapse_Core_11
+  - first:
+      213: -1139946767799328780
+    second: GravityCollapse_Core_12
+  - first:
+      213: -7739945200872025349
+    second: GravityCollapse_Core_13
+  - first:
+      213: 5171885533464534478
+    second: GravityCollapse_Core_14
+  - first:
+      213: -4724964829725884983
+    second: GravityCollapse_Core_15
+  - first:
+      213: -4408097946187983219
+    second: GravityCollapse_Core_16
+  - first:
+      213: -6907038818112060369
+    second: GravityCollapse_Core_17
+  - first:
+      213: 2232978347856370227
+    second: GravityCollapse_Core_18
+  - first:
+      213: 4834916125661295551
+    second: GravityCollapse_Core_19
+  - first:
+      213: -1438725557248642042
+    second: GravityCollapse_Core_20
+  - first:
+      213: 3358500824825666361
+    second: GravityCollapse_Core_21
+  - first:
+      213: -6141698314498912982
+    second: GravityCollapse_Core_22
+  - first:
+      213: 8151610470143897436
+    second: GravityCollapse_Core_23
+  - first:
+      213: -3881828610584509601
+    second: GravityCollapse_Core_24
+  - first:
+      213: 3077219202074440316
+    second: GravityCollapse_Core_25
+  - first:
+      213: -3146742801198484235
+    second: GravityCollapse_Core_26
+  - first:
+      213: -2295550745606300479
+    second: GravityCollapse_Core_27
+  - first:
+      213: 2357052870157873126
+    second: GravityCollapse_Core_28
+  - first:
+      213: -8248136945286762901
+    second: GravityCollapse_Core_29
+  - first:
+      213: 1643375391828342691
+    second: GravityCollapse_Core_30
+  - first:
+      213: -9148776908795957262
+    second: GravityCollapse_Core_31
+  - first:
+      213: -4999043781589671554
+    second: GravityCollapse_Core_32
+  - first:
+      213: 3440446845285791343
+    second: GravityCollapse_Core_33
+  - first:
+      213: -4834007464844037683
+    second: GravityCollapse_Core_34
+  - first:
+      213: -5042593681514764023
+    second: GravityCollapse_Core_35
+  - first:
+      213: 1824309304353802385
+    second: GravityCollapse_Core_36
+  - first:
+      213: -7258423954497179545
+    second: GravityCollapse_Core_37
+  - first:
+      213: -2860927777666387401
+    second: GravityCollapse_Core_38
+  - first:
+      213: -4047281525217042705
+    second: GravityCollapse_Core_39
+  - first:
+      213: -479789734836603339
+    second: GravityCollapse_Core_40
+  - first:
+      213: -7117209264318933187
+    second: GravityCollapse_Core_41
+  - first:
+      213: 453939286034839594
+    second: GravityCollapse_Core_42
+  - first:
+      213: -4862820911738995302
+    second: GravityCollapse_Core_43
+  - first:
+      213: -194279024805449490
+    second: GravityCollapse_Core_44
+  - first:
+      213: -816484211054815047
+    second: GravityCollapse_Core_45
+  - first:
+      213: -1581789358533698508
+    second: GravityCollapse_Core_46
+  - first:
+      213: 4201917181154306290
+    second: GravityCollapse_Core_47
+  - first:
+      213: 2052790141131292568
+    second: GravityCollapse_Core_48
+  - first:
+      213: 1306882291285538546
+    second: GravityCollapse_Core_49
+  - first:
+      213: 2278910271801418383
+    second: GravityCollapse_Core_50
+  - first:
+      213: -199757903073530453
+    second: GravityCollapse_Core_51
+  - first:
+      213: 5653743961567562613
+    second: GravityCollapse_Core_52
+  - first:
+      213: 6146757257111991510
+    second: GravityCollapse_Core_53
+  - first:
+      213: -7237373378744081646
+    second: GravityCollapse_Core_54
+  - first:
+      213: 3707746313524770479
+    second: GravityCollapse_Core_55
+  - first:
+      213: -7215915081367475017
+    second: GravityCollapse_Core_56
+  - first:
+      213: -5005462118296055928
+    second: GravityCollapse_Core_57
+  - first:
+      213: 8891885892339694935
+    second: GravityCollapse_Core_58
+  - first:
+      213: -2885561164547358484
+    second: GravityCollapse_Core_59
+  - first:
+      213: -3166235424584795094
+    second: GravityCollapse_Core_60
+  - first:
+      213: -2684963260157306603
+    second: GravityCollapse_Core_61
+  - first:
+      213: 6698217745364722430
+    second: GravityCollapse_Core_62
+  - first:
+      213: 3099169075512344062
+    second: GravityCollapse_Core_63
+  - first:
+      213: 427124295691157871
+    second: GravityCollapse_Core_64
+  - first:
+      213: -4073640497439917484
+    second: GravityCollapse_Core_65
+  - first:
+      213: 6655389978911163374
+    second: GravityCollapse_Core_66
+  - first:
+      213: 3967039834434188594
+    second: GravityCollapse_Core_67
+  - first:
+      213: -7253700353343582433
+    second: GravityCollapse_Core_68
+  - first:
+      213: -5352293710283952263
+    second: GravityCollapse_Core_69
+  - first:
+      213: -5785608185401013285
+    second: GravityCollapse_Core_70
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GravityCollapse_Core_10
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800c74539eee3a140800000000000000
+      internalID: 4729886719057838088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityCollapse_Core_11
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349b41473b8e4ddf0800000000000000
+      internalID: -156244229606819517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityCollapse_Core_12
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff577254781e20f0800000000000000
+      internalID: -1139946767799328780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityCollapse_Core_13
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf2980909d0369490800000000000000
+      internalID: -7739945200872025349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityCollapse_Core_14
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd9229ad7a36c740800000000000000
+      internalID: 5171885533464534478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityCollapse_Core_15
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd79f3758d8d6eb0800000000000000
+      internalID: -4724964829725884983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityCollapse_Core_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d861656e54a43d2c0800000000000000
+      internalID: -4408097946187983219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityCollapse_Core_17
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f24c89c3ac44520a0800000000000000
+      internalID: -6907038818112060369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityCollapse_Core_18
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a1e1ff9f12dfe10800000000000000
+      internalID: 2232978347856370227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityCollapse_Core_19
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb379dc8992191340800000000000000
+      internalID: 4834916125661295551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityCollapse_Core_20
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6043be67abe980ce0800000000000000
+      internalID: -1438725557248642042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityCollapse_Core_21
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b1791c4bacb9e20800000000000000
+      internalID: 3358500824825666361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityCollapse_Core_22
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d4dae4ced44caa0800000000000000
+      internalID: -6141698314498912982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityCollapse_Core_23
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f28449886502170800000000000000
+      internalID: 8151610470143897436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityCollapse_Core_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3397ee9538f5a1f4face61b70b1aa3d7
+      internalID: -1665565921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityCollapse_Core_01
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3952af116fc4af469040154cb0af917
+      internalID: 1937678383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityCollapse_Core_02
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e674eba519417241b942217ced73ad1
+      internalID: 21436119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityCollapse_Core_03
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4892c4edf87eff4b9cb94ef24fab4d5
+      internalID: 635755900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityCollapse_Core_04
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e1b825020cc8454b95b4fd834271dec
+      internalID: 741533339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityCollapse_Core_05
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57d9082448353734189e0aaf18d192c0
+      internalID: -664609999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityCollapse_Core_06
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74fd5caebb160ce4d8c0d1fbdd7e39ba
+      internalID: 286357396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityCollapse_Core_07
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 384
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b8fac1350dd0324d9a479b20cf6db13
+      internalID: 1716420225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityCollapse_Core_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a10a031f457faca41bac3d06814863bd
+      internalID: 181046635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityCollapse_Core_09
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b4dec445eb489249975662397ab903b
+      internalID: 688200209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e6c5a111abfc5214c948e93dc69aee4a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GravityCollapse_Core_00: -1665565921
+      GravityCollapse_Core_01: 1937678383
+      GravityCollapse_Core_02: 21436119
+      GravityCollapse_Core_03: 635755900
+      GravityCollapse_Core_04: 741533339
+      GravityCollapse_Core_05: -664609999
+      GravityCollapse_Core_06: 286357396
+      GravityCollapse_Core_07: 1716420225
+      GravityCollapse_Core_08: 181046635
+      GravityCollapse_Core_09: 688200209
+      GravityCollapse_Core_10: 4729886719057838088
+      GravityCollapse_Core_11: -156244229606819517
+      GravityCollapse_Core_12: -1139946767799328780
+      GravityCollapse_Core_13: -7739945200872025349
+      GravityCollapse_Core_14: 5171885533464534478
+      GravityCollapse_Core_15: -4724964829725884983
+      GravityCollapse_Core_16: -4408097946187983219
+      GravityCollapse_Core_17: -6907038818112060369
+      GravityCollapse_Core_18: 2232978347856370227
+      GravityCollapse_Core_19: 4834916125661295551
+      GravityCollapse_Core_20: -1438725557248642042
+      GravityCollapse_Core_21: 3358500824825666361
+      GravityCollapse_Core_22: -6141698314498912982
+      GravityCollapse_Core_23: 8151610470143897436
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

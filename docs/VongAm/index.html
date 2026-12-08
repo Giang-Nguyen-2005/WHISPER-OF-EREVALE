@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vọng Âm — PixelFX preview</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#142322;color:#e1eeea;font:15px/1.6 system-ui,sans-serif;padding:24px}header{position:sticky;top:0;background:#142322;z-index:2;padding:8px 0 16px;border-bottom:1px solid #315979}h1{font-size:26px;margin:0}p{margin:8px 0}button,select{font:inherit;background:#233b54;color:#f1fff3;border:1px solid #347f9b;padding:5px 12px;border-radius:4px;margin:4px 8px 4px 0}button{cursor:pointer}h2{font-size:18px;margin:28px 0 8px}section{overflow:auto}.views{display:flex;gap:12px;align-items:start}.view{flex:none;padding:12px}.label{font:12px monospace;margin-bottom:12px;color:#f1fff3}canvas{display:block;image-rendering:pixelated;image-rendering:crisp-edges}.info{font:12px monospace;color:#a5eee8}.note{font-size:13px;max-width:850px}a{color:#a5eee8}
+</style>
+<header><h1>VỌNG ÂM</h1><p>Sprite VFX · pixel gốc · 32 PPU · pivot giữa frame</p>
+<label>Độ phóng <select id="scale"><option value="1">1× — kích thước gốc</option><option value="4" selected>4× — nearest-neighbor</option></select></label>
+<button id="play">Tạm dừng</button><button id="restart">Phát từ đầu</button><button id="step">Tiến 1 tick (1/24 s)</button>
+<p class="note">Hai hiệu ứng kết thúc được phát lại mỗi giây để tiện xem, có giữ frame trong suốt ở cuối. Mark và Guard Loop chạy vòng đúng chu kỳ. Nền chỉ dùng trong preview.</p></header>
+<main id="main"></main>
+<script>
+const specs=[['Mark',32,8,12,true],['ResonanceBurst',96,8,24,false],['GuardLoop',64,8,12,true],['GuardBreak',64,6,24,false]];
+const bgs=[['Olive','#808449'],['Đất','#98734C'],['Tối','#23302E']];
+const views=[];let time=0,playing=true,prev=0;
+for(const [name,size,count,fps,loop] of specs){
+ const section=document.createElement('section');const title=document.createElement('h2');title.textContent=name;section.append(title);
+ const info=document.createElement('p');info.className='info';section.append(info);
+ const box=document.createElement('div');box.className='views';section.append(box);main.append(section);
+ const image=new Image();image.src='../../Assets/_Game/Art/PixelFX/VongAm/'+name+'.png';
+ for(const [label,bg] of bgs){const card=document.createElement('div');card.className='view';card.style.background=bg;
+ const caption=document.createElement('div');caption.className='label';caption.textContent=label+' '+bg;card.append(caption);
+ const canvas=document.createElement('canvas');canvas.width=canvas.height=size;card.append(canvas);box.append(card);
+ views.push({name,size,count,fps,loop,image,canvas,info});}
+}
+function draw(){const k=Number(document.querySelector('#scale').value);for(const v of views){
+ const f=v.loop?Math.floor(time*v.fps)%v.count:Math.min(Math.floor((time%1)*v.fps),v.count-1);
+ v.canvas.style.width=v.canvas.style.height=(v.size*k)+'px';const ctx=v.canvas.getContext('2d');ctx.imageSmoothingEnabled=false;ctx.clearRect(0,0,v.size,v.size);
+ if(v.image.complete&&v.image.naturalWidth)ctx.drawImage(v.image,f*v.size,0,v.size,v.size,0,0,v.size,v.size);
+ v.info.textContent=v.size+'×'+v.size+' · '+v.count+' frames · '+v.fps+' FPS · '+(v.loop?'loop':'không loop')+' · frame '+f+(v.name==='ResonanceBurst'&&f===2?' · IMPACT':'');
+}}
+document.querySelector('#play').onclick=()=>{playing=!playing;document.querySelector('#play').textContent=playing?'Tạm dừng':'Tiếp tục';draw()};
+document.querySelector('#restart').onclick=()=>{time=0;draw()};
+document.querySelector('#step').onclick=()=>{playing=false;document.querySelector('#play').textContent='Tiếp tục';time=(Math.round(time*24)+1)/24;draw()};
+document.querySelector('#scale').onchange=draw;
+function tick(now){if(prev&&playing)time+=(now-prev)/1000;prev=now;draw();requestAnimationFrame(tick)}requestAnimationFrame(tick);
+</script>
+</html>

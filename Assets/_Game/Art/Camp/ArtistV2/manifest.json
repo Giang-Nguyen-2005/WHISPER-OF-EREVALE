@@ -1,0 +1,923 @@
+{
+  "schemaVersion": 2,
+  "id": "erevale-camp-artist-v2",
+  "title": "Whisper of Erevale · Artist-directed camp revision",
+  "status": "Art revision for user visual/playback review; not engine integrated",
+  "tileSize": 32,
+  "pixelsPerUnit": 32,
+  "nativePixelScale": 1,
+  "importSuggestions": {
+    "filterMode": "Point",
+    "compression": "None",
+    "mipmaps": false,
+    "meshType": "FullRect",
+    "alpha": "straight",
+    "wrapMode": "Clamp"
+  },
+  "coordinateConventions": {
+    "imageOrigin": "top-left",
+    "pivot": "pixel boundary from top-left",
+    "collider": "native pixels relative to foot pivot, x right and y down",
+    "box": "x,y top-left relative to foot; width,height in pixels",
+    "unityBoxCenter": "((x+width/2)/32, -(y+height/2)/32)",
+    "unityPivot": "(pivotX/width, 1-pivotY/height)"
+  },
+  "files": {
+    "tiles": "tiles.json",
+    "animations": "animations.json",
+    "layout": "layout.json",
+    "palette": "palette.json",
+    "notes": "README.vi.md",
+    "prompts": "source/prompts.json",
+    "artReferences": "source/style-reference.json"
+  },
+  "staticSprites": [
+    {
+      "id": "tent_base",
+      "file": "props/tent_base.png",
+      "width": 96,
+      "height": 80,
+      "pivotPixelsTopLeft": [
+        48,
+        72
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.1
+      ],
+      "layer": "props",
+      "footprintColliders": [
+        {
+          "shape": "box",
+          "x": -36,
+          "y": -25,
+          "width": 72,
+          "height": 26
+        }
+      ]
+    },
+    {
+      "id": "tent_roof",
+      "file": "foreground/tent_roof.png",
+      "width": 96,
+      "height": 80,
+      "pivotPixelsTopLeft": [
+        48,
+        72
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.1
+      ],
+      "layer": "foreground",
+      "footprintColliders": [],
+      "sortingPolicy": "same ground foot anchor as parent; y-sort with characters, never globally front",
+      "fadeWhenPlayerBehind": true
+    },
+    {
+      "id": "merchant_stall_base",
+      "file": "props/merchant_stall_base.png",
+      "width": 112,
+      "height": 96,
+      "pivotPixelsTopLeft": [
+        56,
+        88
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.083333
+      ],
+      "layer": "props",
+      "footprintColliders": [
+        {
+          "shape": "box",
+          "x": -40,
+          "y": -23,
+          "width": 80,
+          "height": 24
+        }
+      ]
+    },
+    {
+      "id": "merchant_awning",
+      "file": "foreground/merchant_awning.png",
+      "width": 112,
+      "height": 96,
+      "pivotPixelsTopLeft": [
+        56,
+        88
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.083333
+      ],
+      "layer": "foreground",
+      "footprintColliders": [],
+      "sortingPolicy": "same ground foot anchor as parent; y-sort with characters, never globally front",
+      "fadeWhenPlayerBehind": true
+    },
+    {
+      "id": "oak_base",
+      "file": "props/oak_base.png",
+      "width": 112,
+      "height": 144,
+      "pivotPixelsTopLeft": [
+        56,
+        132
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.083333
+      ],
+      "layer": "props",
+      "footprintColliders": [
+        {
+          "shape": "ellipse",
+          "center": [
+            0,
+            -3
+          ],
+          "radius": [
+            12,
+            7
+          ],
+          "unitySuggestion": "polygon approximation"
+        }
+      ]
+    },
+    {
+      "id": "oak_canopy",
+      "file": "foreground/oak_canopy.png",
+      "width": 112,
+      "height": 144,
+      "pivotPixelsTopLeft": [
+        56,
+        132
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.083333
+      ],
+      "layer": "foreground",
+      "footprintColliders": [],
+      "sortingPolicy": "same ground foot anchor as parent; y-sort with characters, never globally front",
+      "fadeWhenPlayerBehind": true
+    },
+    {
+      "id": "oak_02_base",
+      "file": "props/oak_02_base.png",
+      "width": 112,
+      "height": 128,
+      "pivotPixelsTopLeft": [
+        56,
+        116
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.09375
+      ],
+      "layer": "props",
+      "footprintColliders": [
+        {
+          "shape": "ellipse",
+          "center": [
+            0,
+            -3
+          ],
+          "radius": [
+            12,
+            7
+          ],
+          "unitySuggestion": "polygon approximation"
+        }
+      ]
+    },
+    {
+      "id": "oak_02_canopy",
+      "file": "foreground/oak_02_canopy.png",
+      "width": 112,
+      "height": 128,
+      "pivotPixelsTopLeft": [
+        56,
+        116
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.09375
+      ],
+      "layer": "foreground",
+      "footprintColliders": [],
+      "sortingPolicy": "same ground foot anchor as parent; y-sort with characters, never globally front",
+      "fadeWhenPlayerBehind": true
+    },
+    {
+      "id": "portal_base",
+      "file": "props/portal_base.png",
+      "width": 96,
+      "height": 128,
+      "pivotPixelsTopLeft": [
+        48,
+        120
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.0625
+      ],
+      "layer": "props",
+      "footprintColliders": [
+        {
+          "shape": "box",
+          "x": -39,
+          "y": -11,
+          "width": 22,
+          "height": 15
+        },
+        {
+          "shape": "box",
+          "x": 19,
+          "y": -11,
+          "width": 21,
+          "height": 15
+        }
+      ]
+    },
+    {
+      "id": "portal_arch",
+      "file": "foreground/portal_arch.png",
+      "width": 96,
+      "height": 128,
+      "pivotPixelsTopLeft": [
+        48,
+        120
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.0625
+      ],
+      "layer": "foreground",
+      "footprintColliders": [],
+      "sortingPolicy": "same ground foot anchor as parent; y-sort with characters, never globally front",
+      "fadeWhenPlayerBehind": true
+    },
+    {
+      "id": "fern_bush",
+      "file": "props/fern_bush.png",
+      "width": 56,
+      "height": 40,
+      "pivotPixelsTopLeft": [
+        28,
+        36
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.1
+      ],
+      "layer": "props",
+      "footprintColliders": [
+        {
+          "shape": "ellipse",
+          "center": [
+            0,
+            -3
+          ],
+          "radius": [
+            18,
+            6
+          ],
+          "unitySuggestion": "polygon approximation"
+        }
+      ]
+    },
+    {
+      "id": "moss_rock",
+      "file": "props/moss_rock.png",
+      "width": 56,
+      "height": 40,
+      "pivotPixelsTopLeft": [
+        28,
+        36
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.1
+      ],
+      "layer": "props",
+      "footprintColliders": [
+        {
+          "shape": "ellipse",
+          "center": [
+            0,
+            -4
+          ],
+          "radius": [
+            18,
+            9
+          ],
+          "unitySuggestion": "polygon approximation"
+        }
+      ]
+    },
+    {
+      "id": "ruin_cliff",
+      "file": "props/ruin_cliff.png",
+      "width": 128,
+      "height": 80,
+      "pivotPixelsTopLeft": [
+        64,
+        72
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.1
+      ],
+      "layer": "props",
+      "footprintColliders": [
+        {
+          "shape": "box",
+          "x": -53,
+          "y": -24,
+          "width": 106,
+          "height": 27
+        }
+      ]
+    },
+    {
+      "id": "supply_crate",
+      "file": "props/supply_crate.png",
+      "width": 32,
+      "height": 32,
+      "pivotPixelsTopLeft": [
+        16,
+        28
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.125
+      ],
+      "layer": "props",
+      "footprintColliders": [
+        {
+          "shape": "box",
+          "x": -9,
+          "y": -10,
+          "width": 18,
+          "height": 11
+        }
+      ]
+    },
+    {
+      "id": "provision_sack",
+      "file": "props/provision_sack.png",
+      "width": 24,
+      "height": 32,
+      "pivotPixelsTopLeft": [
+        12,
+        28
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.125
+      ],
+      "layer": "props",
+      "footprintColliders": [
+        {
+          "shape": "ellipse",
+          "center": [
+            0,
+            -2
+          ],
+          "radius": [
+            7,
+            4
+          ],
+          "unitySuggestion": "polygon approximation"
+        }
+      ]
+    },
+    {
+      "id": "wood_sign",
+      "file": "props/wood_sign.png",
+      "width": 32,
+      "height": 48,
+      "pivotPixelsTopLeft": [
+        16,
+        40
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.166667
+      ],
+      "layer": "props",
+      "footprintColliders": [
+        {
+          "shape": "box",
+          "x": -3,
+          "y": -4,
+          "width": 6,
+          "height": 6
+        }
+      ]
+    },
+    {
+      "id": "merchant_npc",
+      "file": "props/merchant_npc.png",
+      "width": 32,
+      "height": 40,
+      "pivotPixelsTopLeft": [
+        16,
+        34
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.15
+      ],
+      "layer": "props",
+      "footprintColliders": [
+        {
+          "shape": "ellipse",
+          "center": [
+            0,
+            -2
+          ],
+          "radius": [
+            6,
+            4
+          ],
+          "unitySuggestion": "polygon approximation"
+        }
+      ]
+    },
+    {
+      "id": "campfire_hearth",
+      "file": "props/campfire_hearth.png",
+      "width": 48,
+      "height": 64,
+      "pivotPixelsTopLeft": [
+        24,
+        56
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.125
+      ],
+      "layer": "props",
+      "footprintColliders": [
+        {
+          "shape": "ellipse",
+          "center": [
+            0,
+            -3
+          ],
+          "radius": [
+            19,
+            10
+          ],
+          "unitySuggestion": "polygon approximation"
+        }
+      ],
+      "usage": "Optional unlit hearth. The campfire animation includes this hearth; never place both."
+    },
+    {
+      "id": "lantern_still",
+      "file": "props/lantern_still.png",
+      "width": 32,
+      "height": 64,
+      "pivotPixelsTopLeft": [
+        12,
+        56
+      ],
+      "pivotNormalizedUnity": [
+        0.375,
+        0.125
+      ],
+      "layer": "props",
+      "footprintColliders": [
+        {
+          "shape": "box",
+          "x": -3,
+          "y": -3,
+          "width": 6,
+          "height": 5
+        }
+      ],
+      "usage": "Optional still. The default layout uses lantern animation."
+    },
+    {
+      "id": "tent_shadow",
+      "file": "shadows/tent_shadow.png",
+      "width": 96,
+      "height": 80,
+      "pivotPixelsTopLeft": [
+        48,
+        72
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.1
+      ],
+      "layer": "ground",
+      "footprintColliders": [],
+      "role": "contact-shadow",
+      "blend": "normal straight-alpha",
+      "opacityMultiplier": 1
+    },
+    {
+      "id": "merchant_stall_shadow",
+      "file": "shadows/merchant_stall_shadow.png",
+      "width": 112,
+      "height": 96,
+      "pivotPixelsTopLeft": [
+        56,
+        88
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.083333
+      ],
+      "layer": "ground",
+      "footprintColliders": [],
+      "role": "contact-shadow",
+      "blend": "normal straight-alpha",
+      "opacityMultiplier": 1
+    },
+    {
+      "id": "oak_shadow",
+      "file": "shadows/oak_shadow.png",
+      "width": 112,
+      "height": 144,
+      "pivotPixelsTopLeft": [
+        56,
+        132
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.083333
+      ],
+      "layer": "ground",
+      "footprintColliders": [],
+      "role": "contact-shadow",
+      "blend": "normal straight-alpha",
+      "opacityMultiplier": 1
+    },
+    {
+      "id": "oak_02_shadow",
+      "file": "shadows/oak_02_shadow.png",
+      "width": 112,
+      "height": 128,
+      "pivotPixelsTopLeft": [
+        56,
+        116
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.09375
+      ],
+      "layer": "ground",
+      "footprintColliders": [],
+      "role": "contact-shadow",
+      "blend": "normal straight-alpha",
+      "opacityMultiplier": 1
+    },
+    {
+      "id": "portal_shadow",
+      "file": "shadows/portal_shadow.png",
+      "width": 96,
+      "height": 128,
+      "pivotPixelsTopLeft": [
+        48,
+        120
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.0625
+      ],
+      "layer": "ground",
+      "footprintColliders": [],
+      "role": "contact-shadow",
+      "blend": "normal straight-alpha",
+      "opacityMultiplier": 1
+    },
+    {
+      "id": "fern_bush_shadow",
+      "file": "shadows/fern_bush_shadow.png",
+      "width": 56,
+      "height": 40,
+      "pivotPixelsTopLeft": [
+        28,
+        36
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.1
+      ],
+      "layer": "ground",
+      "footprintColliders": [],
+      "role": "contact-shadow",
+      "blend": "normal straight-alpha",
+      "opacityMultiplier": 1
+    },
+    {
+      "id": "moss_rock_shadow",
+      "file": "shadows/moss_rock_shadow.png",
+      "width": 56,
+      "height": 40,
+      "pivotPixelsTopLeft": [
+        28,
+        36
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.1
+      ],
+      "layer": "ground",
+      "footprintColliders": [],
+      "role": "contact-shadow",
+      "blend": "normal straight-alpha",
+      "opacityMultiplier": 1
+    },
+    {
+      "id": "ruin_cliff_shadow",
+      "file": "shadows/ruin_cliff_shadow.png",
+      "width": 128,
+      "height": 80,
+      "pivotPixelsTopLeft": [
+        64,
+        72
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.1
+      ],
+      "layer": "ground",
+      "footprintColliders": [],
+      "role": "contact-shadow",
+      "blend": "normal straight-alpha",
+      "opacityMultiplier": 1
+    },
+    {
+      "id": "supply_crate_shadow",
+      "file": "shadows/supply_crate_shadow.png",
+      "width": 32,
+      "height": 32,
+      "pivotPixelsTopLeft": [
+        16,
+        28
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.125
+      ],
+      "layer": "ground",
+      "footprintColliders": [],
+      "role": "contact-shadow",
+      "blend": "normal straight-alpha",
+      "opacityMultiplier": 1
+    },
+    {
+      "id": "provision_sack_shadow",
+      "file": "shadows/provision_sack_shadow.png",
+      "width": 24,
+      "height": 32,
+      "pivotPixelsTopLeft": [
+        12,
+        28
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.125
+      ],
+      "layer": "ground",
+      "footprintColliders": [],
+      "role": "contact-shadow",
+      "blend": "normal straight-alpha",
+      "opacityMultiplier": 1
+    },
+    {
+      "id": "wood_sign_shadow",
+      "file": "shadows/wood_sign_shadow.png",
+      "width": 32,
+      "height": 48,
+      "pivotPixelsTopLeft": [
+        16,
+        40
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.166667
+      ],
+      "layer": "ground",
+      "footprintColliders": [],
+      "role": "contact-shadow",
+      "blend": "normal straight-alpha",
+      "opacityMultiplier": 1
+    },
+    {
+      "id": "merchant_npc_shadow",
+      "file": "shadows/merchant_npc_shadow.png",
+      "width": 32,
+      "height": 40,
+      "pivotPixelsTopLeft": [
+        16,
+        34
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.15
+      ],
+      "layer": "ground",
+      "footprintColliders": [],
+      "role": "contact-shadow",
+      "blend": "normal straight-alpha",
+      "opacityMultiplier": 1
+    },
+    {
+      "id": "campfire_shadow",
+      "file": "shadows/campfire_shadow.png",
+      "width": 48,
+      "height": 64,
+      "pivotPixelsTopLeft": [
+        24,
+        56
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.125
+      ],
+      "layer": "ground",
+      "footprintColliders": [],
+      "role": "contact-shadow",
+      "blend": "normal straight-alpha",
+      "opacityMultiplier": 1
+    },
+    {
+      "id": "lantern_shadow",
+      "file": "shadows/lantern_shadow.png",
+      "width": 32,
+      "height": 64,
+      "pivotPixelsTopLeft": [
+        12,
+        56
+      ],
+      "pivotNormalizedUnity": [
+        0.375,
+        0.125
+      ],
+      "layer": "ground",
+      "footprintColliders": [],
+      "role": "contact-shadow",
+      "blend": "normal straight-alpha",
+      "opacityMultiplier": 1
+    }
+  ],
+  "groups": [
+    {
+      "id": "tent",
+      "pivotPixelsTopLeft": [
+        48,
+        72
+      ],
+      "width": 96,
+      "height": 80,
+      "parts": [
+        "tent_base",
+        "tent_roof"
+      ],
+      "footprintColliders": [
+        {
+          "shape": "box",
+          "x": -36,
+          "y": -25,
+          "width": 72,
+          "height": 26
+        }
+      ],
+      "placement": "Place all parts at the same world foot coordinate. Do not offset by alpha bounds."
+    },
+    {
+      "id": "merchant_stall",
+      "pivotPixelsTopLeft": [
+        56,
+        88
+      ],
+      "width": 112,
+      "height": 96,
+      "parts": [
+        "merchant_stall_base",
+        "merchant_awning"
+      ],
+      "footprintColliders": [
+        {
+          "shape": "box",
+          "x": -40,
+          "y": -23,
+          "width": 80,
+          "height": 24
+        }
+      ],
+      "placement": "Place all parts at the same world foot coordinate. Do not offset by alpha bounds."
+    },
+    {
+      "id": "oak",
+      "pivotPixelsTopLeft": [
+        56,
+        132
+      ],
+      "width": 112,
+      "height": 144,
+      "parts": [
+        "oak_base",
+        "oak_canopy"
+      ],
+      "footprintColliders": [
+        {
+          "shape": "ellipse",
+          "center": [
+            0,
+            -3
+          ],
+          "radius": [
+            12,
+            7
+          ],
+          "unitySuggestion": "polygon approximation"
+        }
+      ],
+      "placement": "Place all parts at the same world foot coordinate. Do not offset by alpha bounds."
+    },
+    {
+      "id": "oak_02",
+      "pivotPixelsTopLeft": [
+        56,
+        116
+      ],
+      "width": 112,
+      "height": 128,
+      "parts": [
+        "oak_02_base",
+        "oak_02_canopy"
+      ],
+      "footprintColliders": [
+        {
+          "shape": "ellipse",
+          "center": [
+            0,
+            -3
+          ],
+          "radius": [
+            12,
+            7
+          ],
+          "unitySuggestion": "polygon approximation"
+        }
+      ],
+      "placement": "Place all parts at the same world foot coordinate. Do not offset by alpha bounds."
+    },
+    {
+      "id": "portal",
+      "pivotPixelsTopLeft": [
+        48,
+        120
+      ],
+      "width": 96,
+      "height": 128,
+      "parts": [
+        "portal_base",
+        "portal_arch"
+      ],
+      "footprintColliders": [
+        {
+          "shape": "box",
+          "x": -39,
+          "y": -11,
+          "width": 22,
+          "height": 15
+        },
+        {
+          "shape": "box",
+          "x": 19,
+          "y": -11,
+          "width": 21,
+          "height": 15
+        }
+      ],
+      "placement": "Place all parts at the same world foot coordinate. Do not offset by alpha bounds.",
+      "animatedParts": [
+        "portal_energy"
+      ]
+    }
+  ],
+  "counts": {
+    "groundTiles": 100,
+    "staticSprites": 33,
+    "groups": 5,
+    "animationClips": 6,
+    "placedInstances": 45
+  },
+  "limitations": [
+    "AI-generated art uses the real project sheets as visual references; it is not human-authored pixel art. Native output is a consistent1px grid, but individual cluster design still needs human art review.",
+    "Foreground parts are masks of one view; hidden surfaces under roofs/canopies are not reconstructed.",
+    "Fire uses periodic source deformation; lamps use mild luminance; portal uses masked slow flow. Frames are not individually hand-painted poses.",
+    "NPC is a static south-facing sprite. No walk, turn or talk cycle.",
+    "Collider footprints and traversal zones are suggestions; no Unity integration, movement tests, build or playback were run."
+  ]
+}

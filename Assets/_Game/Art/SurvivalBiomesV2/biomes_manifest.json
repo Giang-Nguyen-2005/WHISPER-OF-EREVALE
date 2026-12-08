@@ -1,0 +1,1860 @@
+{
+  "version": 2,
+  "suite": "WhisperOfErevale_SurvivalBiomes_V2",
+  "tilePixels": 16,
+  "pixelsPerUnit": 32,
+  "tilesPerChunkSide": 64,
+  "canonicalColumns": 8,
+  "sharedAssets": {
+    "glowHalo": "shared/glow_halo.png",
+    "contactShadow": "shared/contact_shadow.png"
+  },
+  "maskLut": [
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    4,
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    4,
+    5,
+    6,
+    5,
+    6,
+    7,
+    8,
+    7,
+    9,
+    5,
+    6,
+    5,
+    6,
+    10,
+    11,
+    10,
+    12,
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    4,
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    4,
+    5,
+    6,
+    5,
+    6,
+    7,
+    8,
+    7,
+    9,
+    5,
+    6,
+    5,
+    6,
+    10,
+    11,
+    10,
+    12,
+    13,
+    14,
+    13,
+    14,
+    15,
+    16,
+    15,
+    17,
+    13,
+    14,
+    13,
+    14,
+    15,
+    16,
+    15,
+    17,
+    18,
+    19,
+    18,
+    19,
+    20,
+    21,
+    20,
+    22,
+    18,
+    19,
+    18,
+    19,
+    23,
+    24,
+    23,
+    25,
+    13,
+    14,
+    13,
+    14,
+    15,
+    16,
+    15,
+    17,
+    13,
+    14,
+    13,
+    14,
+    15,
+    16,
+    15,
+    17,
+    26,
+    27,
+    26,
+    27,
+    28,
+    29,
+    28,
+    30,
+    26,
+    27,
+    26,
+    27,
+    31,
+    32,
+    31,
+    33,
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    4,
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    4,
+    5,
+    6,
+    5,
+    6,
+    7,
+    8,
+    7,
+    9,
+    5,
+    6,
+    5,
+    6,
+    10,
+    11,
+    10,
+    12,
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    4,
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    4,
+    5,
+    6,
+    5,
+    6,
+    7,
+    8,
+    7,
+    9,
+    5,
+    6,
+    5,
+    6,
+    10,
+    11,
+    10,
+    12,
+    13,
+    34,
+    13,
+    34,
+    15,
+    35,
+    15,
+    36,
+    13,
+    34,
+    13,
+    34,
+    15,
+    35,
+    15,
+    36,
+    18,
+    37,
+    18,
+    37,
+    20,
+    38,
+    20,
+    39,
+    18,
+    37,
+    18,
+    37,
+    23,
+    40,
+    23,
+    41,
+    13,
+    34,
+    13,
+    34,
+    15,
+    35,
+    15,
+    36,
+    13,
+    34,
+    13,
+    34,
+    15,
+    35,
+    15,
+    36,
+    26,
+    42,
+    26,
+    42,
+    28,
+    43,
+    28,
+    44,
+    26,
+    42,
+    26,
+    42,
+    31,
+    45,
+    31,
+    46
+  ],
+  "biomes": [
+    {
+      "biomeId": "VenomForest",
+      "title": "Stage 1 \u00b7 Venom Forest v2 (R\u1eebng \u0110\u1ed9c Ho\u00e0ng H\u00f4n)",
+      "folder": "venom_forest",
+      "stageIndex": 1,
+      "seed": 1411,
+      "macroCellTiles": 15,
+      "stampChancePercent": 56,
+      "microModulus": 280,
+      "weather": "fireflies",
+      "groundTint": [
+        0.9,
+        0.95,
+        0.92
+      ],
+      "propTint": [
+        0.95,
+        0.98,
+        0.96
+      ],
+      "terrainNames": [
+        "Damp Earth",
+        "Twilight Grass",
+        "Venom Mire"
+      ],
+      "noise": {
+        "t1Thresh": -0.26,
+        "t2Thresh": 0.15,
+        "t1Scale": 0.072,
+        "t2Scale": 0.084
+      },
+      "tilesets": {
+        "sheetA": "venom_forest/tier1_on_tier0.png",
+        "sheetB": "venom_forest/tier2_on_tier1.png"
+      },
+      "spawnProps": [
+        {
+          "prop": "forest_lantern",
+          "wx": -5.5,
+          "wy": -2.5
+        },
+        {
+          "prop": "forest_lantern",
+          "wx": 5.5,
+          "wy": -2.5
+        },
+        {
+          "prop": "moss_rock_med",
+          "wx": -6.8,
+          "wy": -3.1
+        },
+        {
+          "prop": "fern_tuft",
+          "wx": 6.6,
+          "wy": -2.2
+        }
+      ],
+      "props": {
+        "oak_large": {
+          "file": "venom_forest/oak_large.png",
+          "w": 79,
+          "h": 89,
+          "pivot": [
+            39,
+            85
+          ],
+          "colliderRadiusPx": 9,
+          "shadow": [
+            44,
+            14
+          ]
+        },
+        "oak_tall": {
+          "file": "venom_forest/oak_tall.png",
+          "w": 72,
+          "h": 90,
+          "pivot": [
+            36,
+            86
+          ],
+          "colliderRadiusPx": 8,
+          "shadow": [
+            40,
+            12
+          ]
+        },
+        "oak_olive": {
+          "file": "venom_forest/oak_olive.png",
+          "w": 67,
+          "h": 85,
+          "pivot": [
+            33,
+            81
+          ],
+          "colliderRadiusPx": 8,
+          "shadow": [
+            38,
+            12
+          ]
+        },
+        "dead_tree": {
+          "file": "venom_forest/dead_tree.png",
+          "w": 50,
+          "h": 71,
+          "pivot": [
+            25,
+            68
+          ],
+          "colliderRadiusPx": 7,
+          "shadow": [
+            26,
+            9
+          ]
+        },
+        "moss_monolith": {
+          "file": "venom_forest/moss_monolith.png",
+          "w": 52,
+          "h": 72,
+          "pivot": [
+            26,
+            68
+          ],
+          "colliderRadiusPx": 12,
+          "shadow": [
+            42,
+            12
+          ],
+          "light": {
+            "offsetY": -36,
+            "radiusPx": 58,
+            "color": [
+              85,
+              225,
+              195
+            ],
+            "alpha": 0.36
+          }
+        },
+        "moss_crag": {
+          "file": "venom_forest/moss_crag.png",
+          "w": 48,
+          "h": 47,
+          "pivot": [
+            24,
+            43
+          ],
+          "colliderRadiusPx": 11,
+          "shadow": [
+            40,
+            12
+          ]
+        },
+        "moss_rock_wide": {
+          "file": "venom_forest/moss_rock_wide.png",
+          "w": 44,
+          "h": 27,
+          "pivot": [
+            22,
+            24
+          ],
+          "colliderRadiusPx": 8,
+          "shadow": [
+            34,
+            10
+          ]
+        },
+        "moss_rock_med": {
+          "file": "venom_forest/moss_rock_med.png",
+          "w": 32,
+          "h": 27,
+          "pivot": [
+            16,
+            24
+          ],
+          "colliderRadiusPx": 6,
+          "shadow": [
+            26,
+            8
+          ]
+        },
+        "moss_pillar_tall": {
+          "file": "venom_forest/moss_pillar_tall.png",
+          "w": 14,
+          "h": 38,
+          "pivot": [
+            7,
+            37
+          ],
+          "colliderRadiusPx": 5,
+          "shadow": [
+            14,
+            6
+          ]
+        },
+        "moss_pillar_short": {
+          "file": "venom_forest/moss_pillar_short.png",
+          "w": 14,
+          "h": 31,
+          "pivot": [
+            7,
+            30
+          ],
+          "colliderRadiusPx": 5,
+          "shadow": [
+            14,
+            6
+          ]
+        },
+        "bush_dark": {
+          "file": "venom_forest/bush_dark.png",
+          "w": 47,
+          "h": 30,
+          "pivot": [
+            23,
+            27
+          ],
+          "colliderRadiusPx": 0,
+          "shadow": [
+            32,
+            9
+          ]
+        },
+        "mushroom_cluster": {
+          "file": "venom_forest/mushroom_cluster.png",
+          "w": 12,
+          "h": 11,
+          "pivot": [
+            6,
+            10
+          ],
+          "colliderRadiusPx": 0,
+          "shadow": [
+            10,
+            4
+          ],
+          "light": {
+            "offsetY": -5,
+            "radiusPx": 26,
+            "color": [
+              95,
+              240,
+              175
+            ],
+            "alpha": 0.28
+          }
+        },
+        "fern_tuft": {
+          "file": "venom_forest/fern_tuft.png",
+          "w": 14,
+          "h": 18,
+          "pivot": [
+            7,
+            17
+          ],
+          "colliderRadiusPx": 0,
+          "shadow": [
+            10,
+            4
+          ]
+        },
+        "lavender": {
+          "file": "venom_forest/lavender.png",
+          "w": 9,
+          "h": 25,
+          "pivot": [
+            4,
+            24
+          ],
+          "colliderRadiusPx": 0,
+          "shadow": [
+            8,
+            4
+          ]
+        },
+        "moss_pot": {
+          "file": "venom_forest/moss_pot.png",
+          "w": 12,
+          "h": 16,
+          "pivot": [
+            6,
+            15
+          ],
+          "colliderRadiusPx": 0,
+          "shadow": [
+            10,
+            4
+          ]
+        },
+        "forest_lantern": {
+          "file": "venom_forest/forest_lantern.png",
+          "w": 24,
+          "h": 32,
+          "pivot": [
+            12,
+            31
+          ],
+          "colliderRadiusPx": 4,
+          "shadow": [
+            12,
+            5
+          ],
+          "light": {
+            "offsetY": -22,
+            "radiusPx": 62,
+            "color": [
+              255,
+              198,
+              102
+            ],
+            "alpha": 0.48
+          }
+        }
+      },
+      "microProps": [
+        "fern_tuft",
+        "mushroom_cluster",
+        "lavender"
+      ],
+      "stamps": [
+        {
+          "name": "ancient_shrine",
+          "terrain": "land",
+          "items": [
+            {
+              "prop": "moss_monolith",
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            {
+              "prop": "moss_pillar_short",
+              "dx": 2.0,
+              "dy": 0.6
+            },
+            {
+              "prop": "mushroom_cluster",
+              "dx": -1.3,
+              "dy": 1.1
+            }
+          ]
+        },
+        {
+          "name": "deep_grove",
+          "terrain": "land",
+          "items": [
+            {
+              "prop": "oak_large",
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            {
+              "prop": "bush_dark",
+              "dx": -1.7,
+              "dy": 0.7
+            },
+            {
+              "prop": "moss_rock_med",
+              "dx": 1.2,
+              "dy": 1.1
+            }
+          ]
+        },
+        {
+          "name": "lantern_clearing",
+          "terrain": "land",
+          "items": [
+            {
+              "prop": "forest_lantern",
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            {
+              "prop": "moss_rock_wide",
+              "dx": -1.6,
+              "dy": -0.3
+            },
+            {
+              "prop": "fern_tuft",
+              "dx": 1.1,
+              "dy": 0.6
+            }
+          ]
+        },
+        {
+          "name": "moss_crag_ruin",
+          "terrain": "land",
+          "items": [
+            {
+              "prop": "moss_crag",
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            {
+              "prop": "dead_tree",
+              "dx": -2.0,
+              "dy": -0.3
+            },
+            {
+              "prop": "mushroom_cluster",
+              "dx": 1.1,
+              "dy": 0.9
+            }
+          ]
+        },
+        {
+          "name": "venom_spore_rim",
+          "terrain": "tier2",
+          "items": [
+            {
+              "prop": "mushroom_cluster",
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            {
+              "prop": "moss_rock_med",
+              "dx": -1.1,
+              "dy": -0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "biomeId": "FrozenBastion",
+      "title": "Stage 2 \u00b7 Frozen Bastion v2 (Ph\u00e1o \u0110\u00e0i B\u0103ng)",
+      "folder": "frozen_bastion",
+      "stageIndex": 2,
+      "seed": 1927,
+      "macroCellTiles": 14,
+      "stampChancePercent": 58,
+      "microModulus": 280,
+      "weather": "snow",
+      "groundTint": [
+        0.76,
+        0.84,
+        0.93
+      ],
+      "propTint": [
+        0.88,
+        0.93,
+        0.98
+      ],
+      "terrainNames": [
+        "Alpine Grass",
+        "Snowfield",
+        "Frozen Ice"
+      ],
+      "noise": {
+        "t1Thresh": -0.3,
+        "t2Thresh": 0.17,
+        "t1Scale": 0.072,
+        "t2Scale": 0.082
+      },
+      "tilesets": {
+        "sheetA": "frozen_bastion/tier1_on_tier0.png",
+        "sheetB": "frozen_bastion/tier2_on_tier1.png"
+      },
+      "spawnProps": [
+        {
+          "prop": "lantern_double",
+          "wx": -5.5,
+          "wy": -2.5
+        },
+        {
+          "prop": "lantern_double",
+          "wx": 5.5,
+          "wy": -2.5
+        },
+        {
+          "prop": "snowbank_large",
+          "wx": -6.5,
+          "wy": -3.4
+        },
+        {
+          "prop": "pine_small",
+          "wx": 6.8,
+          "wy": -3.3
+        }
+      ],
+      "props": {
+        "spruce_frosted": {
+          "file": "frozen_bastion/spruce_frosted.png",
+          "w": 24,
+          "h": 40,
+          "pivot": [
+            12,
+            39
+          ],
+          "colliderRadiusPx": 6,
+          "shadow": [
+            18,
+            7
+          ]
+        },
+        "pine": {
+          "file": "frozen_bastion/pine.png",
+          "w": 20,
+          "h": 32,
+          "pivot": [
+            10,
+            31
+          ],
+          "colliderRadiusPx": 5,
+          "shadow": [
+            15,
+            6
+          ]
+        },
+        "pine_small": {
+          "file": "frozen_bastion/pine_small.png",
+          "w": 16,
+          "h": 24,
+          "pivot": [
+            8,
+            23
+          ],
+          "colliderRadiusPx": 4,
+          "shadow": [
+            12,
+            5
+          ]
+        },
+        "rock_snow": {
+          "file": "frozen_bastion/rock_snow.png",
+          "w": 16,
+          "h": 16,
+          "pivot": [
+            8,
+            15
+          ],
+          "colliderRadiusPx": 5,
+          "shadow": [
+            13,
+            5
+          ]
+        },
+        "bush_snow": {
+          "file": "frozen_bastion/bush_snow.png",
+          "w": 16,
+          "h": 16,
+          "pivot": [
+            8,
+            15
+          ],
+          "colliderRadiusPx": 0,
+          "shadow": [
+            12,
+            4
+          ]
+        },
+        "snowbank_large": {
+          "file": "frozen_bastion/snowbank_large.png",
+          "w": 32,
+          "h": 16,
+          "pivot": [
+            16,
+            15
+          ],
+          "colliderRadiusPx": 0,
+          "shadow": [
+            24,
+            5
+          ]
+        },
+        "fence_h": {
+          "file": "frozen_bastion/fence_h.png",
+          "w": 16,
+          "h": 16,
+          "pivot": [
+            8,
+            15
+          ],
+          "colliderRadiusPx": 5,
+          "shadow": [
+            14,
+            4
+          ]
+        },
+        "lantern_double": {
+          "file": "frozen_bastion/lantern_double.png",
+          "w": 24,
+          "h": 32,
+          "pivot": [
+            12,
+            31
+          ],
+          "colliderRadiusPx": 4,
+          "shadow": [
+            12,
+            5
+          ],
+          "light": {
+            "offsetY": -22,
+            "radiusPx": 64,
+            "color": [
+              255,
+              192,
+              92
+            ],
+            "alpha": 0.48
+          }
+        },
+        "bench_snowy": {
+          "file": "frozen_bastion/bench_snowy.png",
+          "w": 24,
+          "h": 16,
+          "pivot": [
+            12,
+            15
+          ],
+          "colliderRadiusPx": 0,
+          "shadow": [
+            20,
+            5
+          ]
+        },
+        "firewood_stack": {
+          "file": "frozen_bastion/firewood_stack.png",
+          "w": 24,
+          "h": 16,
+          "pivot": [
+            12,
+            15
+          ],
+          "colliderRadiusPx": 0,
+          "shadow": [
+            20,
+            5
+          ]
+        },
+        "ice_fishing_hole_rod": {
+          "file": "frozen_bastion/ice_fishing_hole_rod.png",
+          "w": 16,
+          "h": 16,
+          "pivot": [
+            8,
+            15
+          ],
+          "colliderRadiusPx": 0,
+          "shadow": [
+            0,
+            0
+          ]
+        },
+        "cabin_small_night": {
+          "file": "frozen_bastion/cabin_small_night.png",
+          "w": 40,
+          "h": 40,
+          "pivot": [
+            20,
+            39
+          ],
+          "colliderRadiusPx": 14,
+          "shadow": [
+            36,
+            10
+          ],
+          "light": {
+            "offsetX": -8,
+            "offsetY": -13,
+            "radiusPx": 56,
+            "color": [
+              255,
+              202,
+              104
+            ],
+            "alpha": 0.46
+          }
+        }
+      },
+      "microProps": [
+        "bush_snow",
+        "rock_snow"
+      ],
+      "stamps": [
+        {
+          "name": "watch_outpost",
+          "terrain": "tier1",
+          "items": [
+            {
+              "prop": "cabin_small_night",
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            {
+              "prop": "spruce_frosted",
+              "dx": -2.0,
+              "dy": -0.6
+            },
+            {
+              "prop": "firewood_stack",
+              "dx": 1.8,
+              "dy": 0.5
+            },
+            {
+              "prop": "lantern_double",
+              "dx": -1.6,
+              "dy": 1.0
+            }
+          ]
+        },
+        {
+          "name": "lantern_waystation",
+          "terrain": "tier1",
+          "items": [
+            {
+              "prop": "lantern_double",
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            {
+              "prop": "bench_snowy",
+              "dx": 1.5,
+              "dy": 0.2
+            },
+            {
+              "prop": "pine_small",
+              "dx": -1.3,
+              "dy": -0.6
+            }
+          ]
+        },
+        {
+          "name": "frosted_pine_grove",
+          "terrain": "land",
+          "items": [
+            {
+              "prop": "spruce_frosted",
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            {
+              "prop": "pine_small",
+              "dx": 1.25,
+              "dy": 0.5
+            },
+            {
+              "prop": "rock_snow",
+              "dx": -0.9,
+              "dy": 0.9
+            },
+            {
+              "prop": "snowbank_large",
+              "dx": -1.4,
+              "dy": 1.2
+            }
+          ]
+        },
+        {
+          "name": "glacial_boulder_drift",
+          "terrain": "land",
+          "items": [
+            {
+              "prop": "snowbank_large",
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            {
+              "prop": "rock_snow",
+              "dx": -0.8,
+              "dy": 0.4
+            },
+            {
+              "prop": "pine_small",
+              "dx": 1.2,
+              "dy": -0.3
+            }
+          ]
+        },
+        {
+          "name": "frozen_basin_camp",
+          "terrain": "tier2",
+          "items": [
+            {
+              "prop": "ice_fishing_hole_rod",
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            {
+              "prop": "lantern_double",
+              "dx": -1.3,
+              "dy": -0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "biomeId": "EclipseRuins",
+      "title": "Stage 3 \u00b7 Eclipse Ruins v2 (T\u00e0n T\u00edch Nh\u1eadt Th\u1ef1c)",
+      "folder": "eclipse_ruins",
+      "stageIndex": 3,
+      "seed": 3187,
+      "macroCellTiles": 14,
+      "stampChancePercent": 56,
+      "microModulus": 280,
+      "weather": "embers",
+      "groundTint": [
+        0.92,
+        0.92,
+        0.98
+      ],
+      "propTint": [
+        0.96,
+        0.96,
+        1.0
+      ],
+      "terrainNames": [
+        "Obsidian Ash",
+        "Moon Flagstone",
+        "Eclipse Sanctuary"
+      ],
+      "noise": {
+        "t1Thresh": -0.28,
+        "t2Thresh": 0.19,
+        "t1Scale": 0.075,
+        "t2Scale": 0.085
+      },
+      "tilesets": {
+        "sheetA": "eclipse_ruins/tier1_on_tier0.png",
+        "sheetB": "eclipse_ruins/tier2_on_tier1.png"
+      },
+      "spawnProps": [
+        {
+          "prop": "eclipse_brazier",
+          "wx": -5.5,
+          "wy": -2.5
+        },
+        {
+          "prop": "eclipse_brazier",
+          "wx": 5.5,
+          "wy": -2.5
+        },
+        {
+          "prop": "pillar_short",
+          "wx": -6.7,
+          "wy": -3.0
+        },
+        {
+          "prop": "pillar_short",
+          "wx": 6.7,
+          "wy": -3.0
+        }
+      ],
+      "props": {
+        "pillar_tall": {
+          "file": "eclipse_ruins/pillar_tall.png",
+          "w": 14,
+          "h": 38,
+          "pivot": [
+            7,
+            37
+          ],
+          "colliderRadiusPx": 5,
+          "shadow": [
+            14,
+            6
+          ]
+        },
+        "pillar_cracked": {
+          "file": "eclipse_ruins/pillar_cracked.png",
+          "w": 14,
+          "h": 38,
+          "pivot": [
+            7,
+            37
+          ],
+          "colliderRadiusPx": 5,
+          "shadow": [
+            14,
+            6
+          ]
+        },
+        "pillar_med": {
+          "file": "eclipse_ruins/pillar_med.png",
+          "w": 14,
+          "h": 31,
+          "pivot": [
+            7,
+            30
+          ],
+          "colliderRadiusPx": 5,
+          "shadow": [
+            14,
+            6
+          ]
+        },
+        "pillar_short": {
+          "file": "eclipse_ruins/pillar_short.png",
+          "w": 14,
+          "h": 30,
+          "pivot": [
+            7,
+            29
+          ],
+          "colliderRadiusPx": 5,
+          "shadow": [
+            14,
+            6
+          ]
+        },
+        "rune_obelisk_blue": {
+          "file": "eclipse_ruins/rune_obelisk_blue.png",
+          "w": 16,
+          "h": 25,
+          "pivot": [
+            8,
+            24
+          ],
+          "colliderRadiusPx": 5,
+          "shadow": [
+            15,
+            6
+          ],
+          "light": {
+            "offsetY": -14,
+            "radiusPx": 52,
+            "color": [
+              92,
+              210,
+              255
+            ],
+            "alpha": 0.48
+          }
+        },
+        "rune_obelisk_grey": {
+          "file": "eclipse_ruins/rune_obelisk_grey.png",
+          "w": 16,
+          "h": 25,
+          "pivot": [
+            8,
+            24
+          ],
+          "colliderRadiusPx": 5,
+          "shadow": [
+            15,
+            6
+          ]
+        },
+        "eclipse_monolith": {
+          "file": "eclipse_ruins/eclipse_monolith.png",
+          "w": 52,
+          "h": 72,
+          "pivot": [
+            26,
+            68
+          ],
+          "colliderRadiusPx": 12,
+          "shadow": [
+            42,
+            12
+          ],
+          "light": {
+            "offsetY": -38,
+            "radiusPx": 68,
+            "color": [
+              182,
+              120,
+              255
+            ],
+            "alpha": 0.42
+          }
+        },
+        "stone_crag": {
+          "file": "eclipse_ruins/stone_crag.png",
+          "w": 48,
+          "h": 47,
+          "pivot": [
+            24,
+            43
+          ],
+          "colliderRadiusPx": 11,
+          "shadow": [
+            40,
+            12
+          ]
+        },
+        "stone_wide": {
+          "file": "eclipse_ruins/stone_wide.png",
+          "w": 44,
+          "h": 27,
+          "pivot": [
+            22,
+            24
+          ],
+          "colliderRadiusPx": 8,
+          "shadow": [
+            34,
+            10
+          ]
+        },
+        "stone_small": {
+          "file": "eclipse_ruins/stone_small.png",
+          "w": 23,
+          "h": 14,
+          "pivot": [
+            11,
+            12
+          ],
+          "colliderRadiusPx": 0,
+          "shadow": [
+            18,
+            6
+          ]
+        },
+        "urn_slate": {
+          "file": "eclipse_ruins/urn_slate.png",
+          "w": 12,
+          "h": 16,
+          "pivot": [
+            6,
+            15
+          ],
+          "colliderRadiusPx": 0,
+          "shadow": [
+            10,
+            4
+          ]
+        },
+        "ruin_chest": {
+          "file": "eclipse_ruins/ruin_chest.png",
+          "w": 16,
+          "h": 17,
+          "pivot": [
+            8,
+            16
+          ],
+          "colliderRadiusPx": 0,
+          "shadow": [
+            14,
+            5
+          ]
+        },
+        "skull_pile": {
+          "file": "eclipse_ruins/skull_pile.png",
+          "w": 16,
+          "h": 16,
+          "pivot": [
+            8,
+            15
+          ],
+          "colliderRadiusPx": 0,
+          "shadow": [
+            12,
+            4
+          ]
+        },
+        "eclipse_brazier": {
+          "file": "eclipse_ruins/eclipse_brazier.png",
+          "w": 24,
+          "h": 32,
+          "pivot": [
+            12,
+            31
+          ],
+          "colliderRadiusPx": 4,
+          "shadow": [
+            12,
+            5
+          ],
+          "light": {
+            "offsetY": -22,
+            "radiusPx": 66,
+            "color": [
+              255,
+              178,
+              86
+            ],
+            "alpha": 0.5
+          }
+        }
+      },
+      "microProps": [
+        "stone_small",
+        "urn_slate",
+        "skull_pile"
+      ],
+      "stamps": [
+        {
+          "name": "eclipse_altar",
+          "terrain": "land",
+          "items": [
+            {
+              "prop": "eclipse_monolith",
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            {
+              "prop": "rune_obelisk_blue",
+              "dx": -2.0,
+              "dy": 0.7
+            },
+            {
+              "prop": "rune_obelisk_blue",
+              "dx": 2.0,
+              "dy": 0.7
+            },
+            {
+              "prop": "skull_pile",
+              "dx": 1.1,
+              "dy": 1.2
+            }
+          ]
+        },
+        {
+          "name": "colonnade_ruin",
+          "terrain": "land",
+          "items": [
+            {
+              "prop": "pillar_tall",
+              "dx": -1.7,
+              "dy": -0.3
+            },
+            {
+              "prop": "pillar_cracked",
+              "dx": 1.7,
+              "dy": -0.3
+            },
+            {
+              "prop": "eclipse_brazier",
+              "dx": 0.0,
+              "dy": 0.4
+            },
+            {
+              "prop": "urn_slate",
+              "dx": 0.9,
+              "dy": 0.6
+            }
+          ]
+        },
+        {
+          "name": "colonnade_brazier",
+          "terrain": "land",
+          "items": [
+            {
+              "prop": "eclipse_brazier",
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            {
+              "prop": "rune_obelisk_blue",
+              "dx": 1.6,
+              "dy": -0.4
+            },
+            {
+              "prop": "pillar_med",
+              "dx": -1.6,
+              "dy": -0.3
+            }
+          ]
+        },
+        {
+          "name": "shattered_crag",
+          "terrain": "land",
+          "items": [
+            {
+              "prop": "stone_crag",
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            {
+              "prop": "pillar_med",
+              "dx": 1.7,
+              "dy": -0.3
+            },
+            {
+              "prop": "skull_pile",
+              "dx": -1.1,
+              "dy": 1.0
+            }
+          ]
+        },
+        {
+          "name": "broken_wall_urns",
+          "terrain": "land",
+          "items": [
+            {
+              "prop": "pillar_cracked",
+              "dx": -1.1,
+              "dy": 0.0
+            },
+            {
+              "prop": "stone_wide",
+              "dx": 0.5,
+              "dy": -0.4
+            },
+            {
+              "prop": "ruin_chest",
+              "dx": -0.1,
+              "dy": 0.8
+            }
+          ]
+        },
+        {
+          "name": "sanctuary_obelisk",
+          "terrain": "tier2",
+          "items": [
+            {
+              "prop": "rune_obelisk_blue",
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            {
+              "prop": "eclipse_brazier",
+              "dx": -1.5,
+              "dy": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "biomeId": "AshenDesert",
+      "title": "Stage 4 \u00b7 Ashen Desert v2 (Hoang M\u1ea1c Tro C\u1ed5)",
+      "folder": "ashen_desert",
+      "stageIndex": 4,
+      "seed": 4423,
+      "macroCellTiles": 15,
+      "stampChancePercent": 56,
+      "microModulus": 280,
+      "weather": "dust",
+      "groundTint": [
+        0.92,
+        0.88,
+        0.84
+      ],
+      "propTint": [
+        0.96,
+        0.94,
+        0.9
+      ],
+      "terrainNames": [
+        "Cracked Canyon",
+        "Dusk Sand",
+        "Sunken Oasis"
+      ],
+      "noise": {
+        "t1Thresh": -0.28,
+        "t2Thresh": 0.23,
+        "t1Scale": 0.068,
+        "t2Scale": 0.084
+      },
+      "tilesets": {
+        "sheetA": "ashen_desert/tier1_on_tier0.png",
+        "sheetB": "ashen_desert/tier2_on_tier1.png",
+        "sheetBAnimFrames": [
+          "ashen_desert/tier2_on_tier1_f0.png",
+          "ashen_desert/tier2_on_tier1_f1.png",
+          "ashen_desert/tier2_on_tier1_f2.png",
+          "ashen_desert/tier2_on_tier1_f3.png"
+        ],
+        "sheetBAnimFps": 4,
+        "waterFx": {
+          "ripple": {
+            "file": "ashen_desert/oasis_water_idle.png",
+            "frameWidth": 32,
+            "frameHeight": 18,
+            "frameCount": 8,
+            "fps": 10,
+            "pivot": [
+              16,
+              10
+            ],
+            "ppu": 32
+          }
+        }
+      },
+      "spawnProps": [
+        {
+          "prop": "desert_lantern",
+          "wx": -5.5,
+          "wy": -2.5
+        },
+        {
+          "prop": "desert_lantern",
+          "wx": 5.5,
+          "wy": -2.5
+        },
+        {
+          "prop": "signpost",
+          "wx": -6.7,
+          "wy": -2.8
+        },
+        {
+          "prop": "clay_pot",
+          "wx": 6.4,
+          "wy": -2.3
+        }
+      ],
+      "props": {
+        "dead_tree_wide": {
+          "file": "ashen_desert/dead_tree_wide.png",
+          "w": 50,
+          "h": 71,
+          "pivot": [
+            25,
+            68
+          ],
+          "colliderRadiusPx": 7,
+          "shadow": [
+            28,
+            9
+          ]
+        },
+        "dead_tree_tall": {
+          "file": "ashen_desert/dead_tree_tall.png",
+          "w": 44,
+          "h": 77,
+          "pivot": [
+            22,
+            74
+          ],
+          "colliderRadiusPx": 6,
+          "shadow": [
+            24,
+            8
+          ]
+        },
+        "dead_tree_small": {
+          "file": "ashen_desert/dead_tree_small.png",
+          "w": 44,
+          "h": 62,
+          "pivot": [
+            22,
+            59
+          ],
+          "colliderRadiusPx": 5,
+          "shadow": [
+            22,
+            7
+          ]
+        },
+        "oasis_tree": {
+          "file": "ashen_desert/oasis_tree.png",
+          "w": 68,
+          "h": 85,
+          "pivot": [
+            34,
+            81
+          ],
+          "colliderRadiusPx": 8,
+          "shadow": [
+            38,
+            12
+          ]
+        },
+        "dry_bush": {
+          "file": "ashen_desert/dry_bush.png",
+          "w": 47,
+          "h": 30,
+          "pivot": [
+            23,
+            27
+          ],
+          "colliderRadiusPx": 0,
+          "shadow": [
+            32,
+            9
+          ]
+        },
+        "sandstone_crag": {
+          "file": "ashen_desert/sandstone_crag.png",
+          "w": 48,
+          "h": 47,
+          "pivot": [
+            24,
+            43
+          ],
+          "colliderRadiusPx": 11,
+          "shadow": [
+            40,
+            12
+          ]
+        },
+        "sandstone_wide": {
+          "file": "ashen_desert/sandstone_wide.png",
+          "w": 44,
+          "h": 27,
+          "pivot": [
+            22,
+            24
+          ],
+          "colliderRadiusPx": 8,
+          "shadow": [
+            34,
+            10
+          ]
+        },
+        "sandstone_small": {
+          "file": "ashen_desert/sandstone_small.png",
+          "w": 23,
+          "h": 14,
+          "pivot": [
+            11,
+            12
+          ],
+          "colliderRadiusPx": 0,
+          "shadow": [
+            18,
+            6
+          ]
+        },
+        "desert_pillar_tall": {
+          "file": "ashen_desert/desert_pillar_tall.png",
+          "w": 14,
+          "h": 38,
+          "pivot": [
+            7,
+            37
+          ],
+          "colliderRadiusPx": 5,
+          "shadow": [
+            14,
+            6
+          ]
+        },
+        "desert_pillar_short": {
+          "file": "ashen_desert/desert_pillar_short.png",
+          "w": 14,
+          "h": 31,
+          "pivot": [
+            7,
+            30
+          ],
+          "colliderRadiusPx": 5,
+          "shadow": [
+            14,
+            6
+          ]
+        },
+        "clay_pot": {
+          "file": "ashen_desert/clay_pot.png",
+          "w": 12,
+          "h": 16,
+          "pivot": [
+            6,
+            15
+          ],
+          "colliderRadiusPx": 0,
+          "shadow": [
+            10,
+            4
+          ]
+        },
+        "desert_chest": {
+          "file": "ashen_desert/desert_chest.png",
+          "w": 16,
+          "h": 16,
+          "pivot": [
+            8,
+            15
+          ],
+          "colliderRadiusPx": 0,
+          "shadow": [
+            14,
+            5
+          ]
+        },
+        "signpost": {
+          "file": "ashen_desert/signpost.png",
+          "w": 12,
+          "h": 16,
+          "pivot": [
+            6,
+            15
+          ],
+          "colliderRadiusPx": 3,
+          "shadow": [
+            8,
+            4
+          ]
+        },
+        "desert_lantern": {
+          "file": "ashen_desert/desert_lantern.png",
+          "w": 24,
+          "h": 32,
+          "pivot": [
+            12,
+            31
+          ],
+          "colliderRadiusPx": 4,
+          "shadow": [
+            12,
+            5
+          ],
+          "light": {
+            "offsetY": -22,
+            "radiusPx": 64,
+            "color": [
+              255,
+              185,
+              88
+            ],
+            "alpha": 0.46
+          }
+        }
+      },
+      "microProps": [
+        "sandstone_small",
+        "clay_pot"
+      ],
+      "stamps": [
+        {
+          "name": "buried_temple",
+          "terrain": "land",
+          "items": [
+            {
+              "prop": "desert_pillar_tall",
+              "dx": -1.7,
+              "dy": -0.3
+            },
+            {
+              "prop": "desert_pillar_short",
+              "dx": 1.6,
+              "dy": -0.2
+            },
+            {
+              "prop": "desert_lantern",
+              "dx": 0.0,
+              "dy": 0.3
+            },
+            {
+              "prop": "clay_pot",
+              "dx": 1.0,
+              "dy": 0.7
+            }
+          ]
+        },
+        {
+          "name": "sun_bleached_crag",
+          "terrain": "land",
+          "items": [
+            {
+              "prop": "sandstone_crag",
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            {
+              "prop": "dead_tree_wide",
+              "dx": -2.0,
+              "dy": -0.3
+            },
+            {
+              "prop": "dry_bush",
+              "dx": 1.4,
+              "dy": 0.8
+            }
+          ]
+        },
+        {
+          "name": "caravan_waypost",
+          "terrain": "land",
+          "items": [
+            {
+              "prop": "desert_lantern",
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            {
+              "prop": "signpost",
+              "dx": 1.3,
+              "dy": 0.3
+            },
+            {
+              "prop": "dead_tree_small",
+              "dx": -1.5,
+              "dy": -0.4
+            }
+          ]
+        },
+        {
+          "name": "oasis_grove",
+          "terrain": "tier2_edge",
+          "items": [
+            {
+              "prop": "oasis_tree",
+              "dx": 0.0,
+              "dy": 0.0
+            },
+            {
+              "prop": "clay_pot",
+              "dx": 1.4,
+              "dy": 0.8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "preview": "preview.html"
+}

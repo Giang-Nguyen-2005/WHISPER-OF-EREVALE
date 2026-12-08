@@ -1,0 +1,965 @@
+fileFormatVersion: 2
+guid: 35f96c917f67c0c42a0d97da05a492fd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3662356014722955669
+    second: SteamForm_Core_0
+  - first:
+      213: -4043925535611441014
+    second: SteamForm_Core_1
+  - first:
+      213: 2344392136732800244
+    second: SteamForm_Core_2
+  - first:
+      213: 356614385216493274
+    second: SteamForm_Core_3
+  - first:
+      213: -1660049341828359367
+    second: SteamForm_Core_4
+  - first:
+      213: 34904012388981391
+    second: SteamForm_Core_5
+  - first:
+      213: -7003251351797744090
+    second: SteamForm_Core_6
+  - first:
+      213: 6726173556057069151
+    second: SteamForm_Core_7
+  - first:
+      213: -5596036101581402177
+    second: SteamForm_Core_8
+  - first:
+      213: 1322982307086778909
+    second: SteamForm_Core_9
+  - first:
+      213: -3097187856175470031
+    second: SteamForm_Core_10
+  - first:
+      213: 4646370959208248599
+    second: SteamForm_Core_11
+  - first:
+      213: 178894694487675431
+    second: SteamForm_Core_12
+  - first:
+      213: 4171663614783767641
+    second: SteamForm_Core_13
+  - first:
+      213: -6629160367149010084
+    second: SteamForm_Core_14
+  - first:
+      213: 1773058677186698964
+    second: SteamForm_Core_15
+  - first:
+      213: 7626462759627379098
+    second: SteamForm_Core_16
+  - first:
+      213: -860826425773698710
+    second: SteamForm_Core_17
+  - first:
+      213: -1099024102012510011
+    second: SteamForm_Core_18
+  - first:
+      213: -9146134013130332574
+    second: SteamForm_Core_19
+  - first:
+      213: 8465146579603310794
+    second: SteamForm_Core_20
+  - first:
+      213: -3623039249007136736
+    second: SteamForm_Core_21
+  - first:
+      213: 3697680907845217028
+    second: SteamForm_Core_22
+  - first:
+      213: -7157818606636550967
+    second: SteamForm_Core_23
+  - first:
+      213: 8216679485981361280
+    second: SteamForm_Core_24
+  - first:
+      213: 2871840144376053938
+    second: SteamForm_Core_25
+  - first:
+      213: -4985682079173276427
+    second: SteamForm_Core_26
+  - first:
+      213: 8132292746266276091
+    second: SteamForm_Core_27
+  - first:
+      213: 5528536192003543142
+    second: SteamForm_Core_28
+  - first:
+      213: 6542153025327330074
+    second: SteamForm_Core_29
+  - first:
+      213: 5059483668784715701
+    second: SteamForm_Core_30
+  - first:
+      213: -7994842903865280597
+    second: SteamForm_Core_31
+  - first:
+      213: 8856737260688101793
+    second: SteamForm_Core_32
+  - first:
+      213: -7908414839243097534
+    second: SteamForm_Core_33
+  - first:
+      213: 3304122293526588959
+    second: SteamForm_Core_34
+  - first:
+      213: 5253866197735028038
+    second: SteamForm_Core_35
+  - first:
+      213: -3324834776963554607
+    second: SteamForm_Core_36
+  - first:
+      213: -1444747605600408618
+    second: SteamForm_Core_37
+  - first:
+      213: -6038461732476817288
+    second: SteamForm_Core_38
+  - first:
+      213: -6829965325610220584
+    second: SteamForm_Core_39
+  - first:
+      213: -256570586395960405
+    second: SteamForm_Core_40
+  - first:
+      213: -8515075299739732075
+    second: SteamForm_Core_41
+  - first:
+      213: 899175489456900022
+    second: SteamForm_Core_42
+  - first:
+      213: -1543414731954919841
+    second: SteamForm_Core_43
+  - first:
+      213: 1174927590472797392
+    second: SteamForm_Core_44
+  - first:
+      213: -7844039615961774867
+    second: SteamForm_Core_45
+  - first:
+      213: 8650964874154463280
+    second: SteamForm_Core_46
+  - first:
+      213: -3337670117295083795
+    second: SteamForm_Core_47
+  - first:
+      213: -4012806087956892584
+    second: SteamForm_Core_48
+  - first:
+      213: -715567465755156552
+    second: SteamForm_Core_49
+  - first:
+      213: -3097185976555092326
+    second: SteamForm_Core_50
+  - first:
+      213: -2457759186238239900
+    second: SteamForm_Core_51
+  - first:
+      213: -29586950726160630
+    second: SteamForm_Core_52
+  - first:
+      213: -3789857029405676882
+    second: SteamForm_Core_53
+  - first:
+      213: -8037865051146698127
+    second: SteamForm_Core_54
+  - first:
+      213: -5251867022853041381
+    second: SteamForm_Core_55
+  - first:
+      213: -8596965429499299129
+    second: SteamForm_Core_56
+  - first:
+      213: 3332171200003017987
+    second: SteamForm_Core_57
+  - first:
+      213: 8382861877335372013
+    second: SteamForm_Core_58
+  - first:
+      213: -9212390342323816398
+    second: SteamForm_Core_59
+  - first:
+      213: 1758271588848090761
+    second: SteamForm_Core_60
+  - first:
+      213: -4915974169910937567
+    second: SteamForm_Core_61
+  - first:
+      213: 8644082037781608581
+    second: SteamForm_Core_62
+  - first:
+      213: -2295379688964907951
+    second: SteamForm_Core_63
+  - first:
+      213: 9057729467418330704
+    second: SteamForm_Core_64
+  - first:
+      213: 1178327990631326585
+    second: SteamForm_Core_65
+  - first:
+      213: -5790344586275885439
+    second: SteamForm_Core_66
+  - first:
+      213: 4451826134502934674
+    second: SteamForm_Core_67
+  - first:
+      213: -8238288028902144399
+    second: SteamForm_Core_68
+  - first:
+      213: 1961625933675269078
+    second: SteamForm_Core_69
+  - first:
+      213: 4394440141799599463
+    second: SteamForm_Core_70
+  - first:
+      213: 2440878108035634513
+    second: SteamForm_Core_71
+  - first:
+      213: 3616504586240853112
+    second: SteamForm_Core_72
+  - first:
+      213: -5877648407839298923
+    second: SteamForm_Core_73
+  - first:
+      213: -37219172349909426
+    second: SteamForm_Core_74
+  - first:
+      213: -7147116110344575493
+    second: SteamForm_Core_75
+  - first:
+      213: 2328741769233087364
+    second: SteamForm_Core_76
+  - first:
+      213: -7861702755904611330
+    second: SteamForm_Core_77
+  - first:
+      213: 755803770884395188
+    second: SteamForm_Core_78
+  - first:
+      213: -7909248040659109274
+    second: SteamForm_Core_79
+  - first:
+      213: -4589018041847075078
+    second: SteamForm_Core_80
+  - first:
+      213: -2882439733341317302
+    second: SteamForm_Core_81
+  - first:
+      213: 1218474820817778344
+    second: SteamForm_Core_82
+  - first:
+      213: 3806856898076759478
+    second: SteamForm_Core_83
+  - first:
+      213: -229240649200017112
+    second: SteamForm_Core_84
+  - first:
+      213: -3622953517051755236
+    second: SteamForm_Core_85
+  - first:
+      213: 6707603167860126189
+    second: SteamForm_Core_86
+  - first:
+      213: 3047318042964371386
+    second: SteamForm_Core_87
+  - first:
+      213: 1976042432613691558
+    second: SteamForm_Core_88
+  - first:
+      213: 6141235792349298496
+    second: SteamForm_Core_89
+  - first:
+      213: 8148604024345051291
+    second: SteamForm_Core_90
+  - first:
+      213: -2086549134328771275
+    second: SteamForm_Core_91
+  - first:
+      213: -8275376976121114471
+    second: SteamForm_Core_92
+  - first:
+      213: -2546301308261794660
+    second: SteamForm_Core_93
+  - first:
+      213: 6101792844751444793
+    second: SteamForm_Core_94
+  - first:
+      213: -7862193024594953798
+    second: SteamForm_Core_95
+  - first:
+      213: 4589303314115681542
+    second: SteamForm_Core_96
+  - first:
+      213: 4975144227792772822
+    second: SteamForm_Core_97
+  - first:
+      213: 975294191897672816
+    second: SteamForm_Core_98
+  - first:
+      213: 5697858243008175598
+    second: SteamForm_Core_99
+  - first:
+      213: -4568251895066241718
+    second: SteamForm_Core_100
+  - first:
+      213: -1563149752039218319
+    second: SteamForm_Core_101
+  - first:
+      213: -4439420282836533882
+    second: SteamForm_Core_102
+  - first:
+      213: 1212898278474130004
+    second: SteamForm_Core_103
+  - first:
+      213: 6836098100669195348
+    second: SteamForm_Core_104
+  - first:
+      213: 1279987326918354521
+    second: SteamForm_Core_105
+  - first:
+      213: 5940007361707522829
+    second: SteamForm_Core_106
+  - first:
+      213: 3091668184990773268
+    second: SteamForm_Core_107
+  - first:
+      213: 7742468143084373833
+    second: SteamForm_Core_108
+  - first:
+      213: -8400899728759342142
+    second: SteamForm_Core_109
+  - first:
+      213: -5582463772745855220
+    second: SteamForm_Core_110
+  - first:
+      213: -5164954485315625997
+    second: SteamForm_Core_111
+  - first:
+      213: 8967410146858369102
+    second: SteamForm_Core_112
+  - first:
+      213: -5587176877555553704
+    second: SteamForm_Core_113
+  - first:
+      213: 8614185340154188254
+    second: SteamForm_Core_114
+  - first:
+      213: 2431510060241638875
+    second: SteamForm_Core_115
+  - first:
+      213: 2338057307730882760
+    second: SteamForm_Core_116
+  - first:
+      213: -8746768941903561671
+    second: SteamForm_Core_117
+  - first:
+      213: 3555669114502644850
+    second: SteamForm_Core_118
+  - first:
+      213: -8370829760612886881
+    second: SteamForm_Core_119
+  - first:
+      213: 2128200658823124399
+    second: SteamForm_Core_120
+  - first:
+      213: 4695220728550833257
+    second: SteamForm_Core_121
+  - first:
+      213: 5449475805624227845
+    second: SteamForm_Core_122
+  - first:
+      213: -8767345154506663857
+    second: SteamForm_Core_123
+  - first:
+      213: -1640181791227109765
+    second: SteamForm_Core_124
+  - first:
+      213: -2603447532750452691
+    second: SteamForm_Core_125
+  - first:
+      213: 2569446708969215960
+    second: SteamForm_Core_126
+  - first:
+      213: 386385350351303364
+    second: SteamForm_Core_127
+  - first:
+      213: -2502269675048463046
+    second: SteamForm_Core_128
+  - first:
+      213: -4433933451156610931
+    second: SteamForm_Core_129
+  - first:
+      213: 7013747872001803018
+    second: SteamForm_Core_130
+  - first:
+      213: 147150085467350123
+    second: SteamForm_Core_131
+  - first:
+      213: 6491892070015290288
+    second: SteamForm_Core_132
+  - first:
+      213: 7551943595836776813
+    second: SteamForm_Core_133
+  - first:
+      213: 1802709352554494703
+    second: SteamForm_Core_134
+  - first:
+      213: 6895475398667190960
+    second: SteamForm_Core_135
+  - first:
+      213: 2819008994662980090
+    second: SteamForm_Core_136
+  - first:
+      213: 8274650590549790457
+    second: SteamForm_Core_137
+  - first:
+      213: 1584031314214495336
+    second: SteamForm_Core_138
+  - first:
+      213: -4288617001028967061
+    second: SteamForm_Core_139
+  - first:
+      213: 1597815483066813090
+    second: SteamForm_Core_140
+  - first:
+      213: 977259469467252812
+    second: SteamForm_Core_141
+  - first:
+      213: -3678783787086939291
+    second: SteamForm_Core_142
+  - first:
+      213: -2905451157232516359
+    second: SteamForm_Core_143
+  - first:
+      213: -5096559963342532886
+    second: SteamForm_Core_144
+  - first:
+      213: -8223992903160622638
+    second: SteamForm_Core_145
+  - first:
+      213: -7889495162447729037
+    second: SteamForm_Core_146
+  - first:
+      213: 4429215392146967106
+    second: SteamForm_Core_147
+  - first:
+      213: -9182916024986318743
+    second: SteamForm_Core_148
+  - first:
+      213: 651626835728070248
+    second: SteamForm_Core_149
+  - first:
+      213: 50854155485220744
+    second: SteamForm_Core_150
+  - first:
+      213: -5602385234208244840
+    second: SteamForm_Core_151
+  - first:
+      213: 8484780041794518962
+    second: SteamForm_Core_152
+  - first:
+      213: -2004163749340681665
+    second: SteamForm_Core_153
+  - first:
+      213: 3255492295650318173
+    second: SteamForm_Core_154
+  - first:
+      213: -1389019876017062602
+    second: SteamForm_Core_155
+  - first:
+      213: 1078562918095947699
+    second: SteamForm_Core_156
+  - first:
+      213: 5716800720364029346
+    second: SteamForm_Core_157
+  - first:
+      213: -1090887753121504790
+    second: SteamForm_Core_158
+  - first:
+      213: -4720727595418242534
+    second: SteamForm_Core_159
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SteamForm_Core_10
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13ae10eed049405d0800000000000000
+      internalID: -3097187856175470031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamForm_Core_11
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7157c4615c93b7040800000000000000
+      internalID: 4646370959208248599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamForm_Core_12
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 722d32dd6cf8b7200800000000000000
+      internalID: 178894694487675431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamForm_Core_13
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954cb9984f9b4e930800000000000000
+      internalID: 4171663614783767641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamForm_Core_14
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c533cf4d4cd7004a0800000000000000
+      internalID: -6629160367149010084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamForm_Core_15
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de13ab097b2b9810800000000000000
+      internalID: 1773058677186698964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamForm_Core_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60d6cf6bb398ec54388f1b61ed1fa2cf
+      internalID: 1981186708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamForm_Core_01
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0455feec476d65d40aafba97b1c5c6ea
+      internalID: -1915344337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamForm_Core_02
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8348b001a4b01134bb5f0d9dac9d68a8
+      internalID: -1192636457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamForm_Core_03
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fddc00bbed83d945b15d552f4107d14
+      internalID: 117183348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamForm_Core_04
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ee9a4bcda57b1a4fa71c2ca2b8b40ff
+      internalID: -1621929573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamForm_Core_05
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e61280038726bc4787b6146cbc6d2c5
+      internalID: 780876106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamForm_Core_06
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26e1ef4e5fbbbb34792c93a8dbef210a
+      internalID: -90727047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamForm_Core_07
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 067f0b62eaf53de4291d12b6bbc96738
+      internalID: -1411224401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamForm_Core_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65b388a197ed1c4468b555512b39b464
+      internalID: -1904506133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SteamForm_Core_09
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a4fe04034f7e4b408ebdc2e095018f9
+      internalID: 1393288662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 44217d5788b07484482c9069add3d43f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SteamForm_Core_00: 1981186708
+      SteamForm_Core_01: -1915344337
+      SteamForm_Core_02: -1192636457
+      SteamForm_Core_03: 117183348
+      SteamForm_Core_04: -1621929573
+      SteamForm_Core_05: 780876106
+      SteamForm_Core_06: -90727047
+      SteamForm_Core_07: -1411224401
+      SteamForm_Core_08: -1904506133
+      SteamForm_Core_09: 1393288662
+      SteamForm_Core_10: -3097187856175470031
+      SteamForm_Core_11: 4646370959208248599
+      SteamForm_Core_12: 178894694487675431
+      SteamForm_Core_13: 4171663614783767641
+      SteamForm_Core_14: -6629160367149010084
+      SteamForm_Core_15: 1773058677186698964
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

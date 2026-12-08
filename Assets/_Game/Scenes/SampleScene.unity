@@ -344,6 +344,7 @@ MonoBehaviour:
   gunWeapon: {fileID: 48909819}
   bonusFireRate: 0
   bonusDamage: 0
+  mouseCombat: 0
 --- !u!114 &48909818
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -361,6 +362,8 @@ MonoBehaviour:
   isRunSkillDown: 0
   isDashKeyDown: 0
   isAttackKeyDown: 0
+  isPrimaryAttackHeld: 0
+  isSecondaryAttackDown: 0
   isWeapon1KeyDown: 0
   isWeapon2KeyDown: 0
   isWeapon3KeyDown: 0
@@ -402,6 +405,15 @@ MonoBehaviour:
     m_Bits: 64
   damage: 30
   attackCooldown: 0.5
+  pushbackDistance: 0
+  pushbackDuration: 0.18
+  showReachCue: 0
+  useArcaneLance: 0
+  lanceImpactDelay: 0.13333334
+  lanceDuration: 0.4
+  useAscension: 0
+  useSpearSuiteV2: 0
+  ascensionLevel: 0
 --- !u!114 &48909821
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4622,27 +4634,39 @@ MonoBehaviour:
   - tag: Bullet
     prefab: {fileID: 2061008965260735171, guid: da95e4a903e070d4695a36e4428bc909, type: 3}
     size: 100
+    maxSize: 256
   - tag: SlimeWater
     prefab: {fileID: 8286825824153503177, guid: 93c468076b1f5e14da84de557a8dd4f9, type: 3}
     size: 30
+    maxSize: 256
   - tag: SlimeMagma
     prefab: {fileID: 6272015177338957404, guid: 8e0aac32831aaab419e11e21979cf190, type: 3}
     size: 30
+    maxSize: 256
   - tag: SlimeWind
     prefab: {fileID: 8539368162980941972, guid: 6a67a39f8fd8e5243b11c3768ac1c4b2, type: 3}
     size: 30
+    maxSize: 256
   - tag: Vampire
     prefab: {fileID: 726636160018773252, guid: ec7c94ec4bb3d1349b6c9e45f8699c15, type: 3}
     size: 30
+    maxSize: 256
   - tag: ExpGem
     prefab: {fileID: 3550443930030241444, guid: 1d59eb241ba5e234cbdf26cfcde9be61, type: 3}
     size: 30
+    maxSize: 256
   - tag: VampireFireBall
     prefab: {fileID: 6196537554466307333, guid: 06793ec3877dfe2419092cc92fdf18bf, type: 3}
     size: 20
+    maxSize: 256
   - tag: Blue_Bullet
     prefab: {fileID: 8035435176040029483, guid: 7e0eeeb99c61059489e0717a99c4fc39, type: 3}
     size: 30
+    maxSize: 256
+  - tag: Biome_OasisRipple
+    prefab: {fileID: 8314268113177747305, guid: 6139b60b47685c140b6394dc3df100ad, type: 3}
+    size: 4
+    maxSize: 16
 --- !u!4 &1134396113
 Transform:
   m_ObjectHideFlags: 0
@@ -5454,6 +5478,8 @@ MonoBehaviour:
   experienceToNextLevel: 10
   baseExperience: 10
   multiplier: 1.2
+  useLinearThresholds: 0
+  experienceStep: 14
 --- !u!4 &1724966048
 Transform:
   m_ObjectHideFlags: 0
@@ -6093,9 +6119,15 @@ MonoBehaviour:
   - Vampire
   - SlimeMagma
   spawnInterval: 2
+  finalSpawnInterval: 0.35
+  maxAlive: 80
   minDistance: 10
   maxDistance: 12
   player: {fileID: 48909813}
+  useEncounterTimeline: 0
+  stages: []
+  bossPoolTag: Boss_MireWarden
+  bossSpawnOffset: {x: 0, y: 5.5}
 --- !u!4 &1845411548
 Transform:
   m_ObjectHideFlags: 0
@@ -6141,6 +6173,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   gameOverPanel: {fileID: 0}
+  waitForStart: 0
+  survivalDuration: 180
+  deathPresentationDuration: 0.65
+  requireBossVictory: 0
 --- !u!4 &1880126640
 Transform:
   m_ObjectHideFlags: 0

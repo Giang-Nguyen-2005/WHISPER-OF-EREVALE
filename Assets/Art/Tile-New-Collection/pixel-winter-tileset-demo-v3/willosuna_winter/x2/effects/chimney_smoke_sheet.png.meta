@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: 932f3e19d60cfcb488141ebeb71c6f7b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4312956449129915678
+    second: chimney_smoke_sheet_0
+  - first:
+      213: -8332818564042996309
+    second: chimney_smoke_sheet_1
+  - first:
+      213: 4981268164030170665
+    second: chimney_smoke_sheet_2
+  - first:
+      213: 247217810470972565
+    second: chimney_smoke_sheet_3
+  - first:
+      213: 3998287740865892140
+    second: chimney_smoke_sheet_4
+  - first:
+      213: -3433418719750541259
+    second: chimney_smoke_sheet_5
+  - first:
+      213: -4509046389008751953
+    second: chimney_smoke_sheet_6
+  - first:
+      213: -456015376007638764
+    second: chimney_smoke_sheet_7
+  - first:
+      213: 4218376479380825711
+    second: chimney_smoke_sheet_8
+  - first:
+      213: -4300216965535384988
+    second: chimney_smoke_sheet_9
+  - first:
+      213: 2777774148098748099
+    second: chimney_smoke_sheet_10
+  - first:
+      213: -2472760595421629452
+    second: chimney_smoke_sheet_11
+  - first:
+      213: 5199610868678070032
+    second: chimney_smoke_sheet_12
+  - first:
+      213: 1659653333118562669
+    second: chimney_smoke_sheet_13
+  - first:
+      213: -5908637686197243627
+    second: chimney_smoke_sheet_14
+  - first:
+      213: 4279778016035109534
+    second: chimney_smoke_sheet_15
+  - first:
+      213: -7705754729712973257
+    second: chimney_smoke_sheet_16
+  - first:
+      213: 1642904280701566557
+    second: chimney_smoke_sheet_17
+  - first:
+      213: 775564516884914151
+    second: chimney_smoke_sheet_18
+  - first:
+      213: -2592956332194940751
+    second: chimney_smoke_sheet_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: chimney_smoke_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 21
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e156e1a1a03badb30800000000000000
+      internalID: 4312956449129915678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chimney_smoke_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 11
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5cf684aa1eb5c80800000000000000
+      internalID: -8332818564042996309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chimney_smoke_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 15
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9260bf7d005012540800000000000000
+      internalID: 4981268164030170665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chimney_smoke_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 21
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ca54fe94b4e6300800000000000000
+      internalID: 247217810470972565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chimney_smoke_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 11
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f4c183485cc7730800000000000000
+      internalID: 3998287740865892140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chimney_smoke_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 15
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530b71c8ddb0a50d0800000000000000
+      internalID: -3433418719750541259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chimney_smoke_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 21
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2206bf236ac61c0800000000000000
+      internalID: -4509046389008751953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chimney_smoke_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 11
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411d2fc7e68eba9f0800000000000000
+      internalID: -456015376007638764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chimney_smoke_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 15
+        width: 16
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f666b5ede0faa8a30800000000000000
+      internalID: 4218376479380825711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chimney_smoke_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 21
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ab720147f8254c0800000000000000
+      internalID: -4300216965535384988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chimney_smoke_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 11
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce60b3ded2ac8620800000000000000
+      internalID: 2777774148098748099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chimney_smoke_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 15
+        width: 16
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f37f47f65dfeadd0800000000000000
+      internalID: -2472760595421629452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chimney_smoke_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 3
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f01dd498ab82840800000000000000
+      internalID: 5199610868678070032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chimney_smoke_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 7
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6133dac9e5480710800000000000000
+      internalID: 1659653333118562669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chimney_smoke_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 3
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5113ab7645d400ea0800000000000000
+      internalID: -5908637686197243627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chimney_smoke_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 7
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a7c4b2e63d46b30800000000000000
+      internalID: 4279778016035109534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chimney_smoke_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 3
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a0c2176e8af0590800000000000000
+      internalID: -7705754729712973257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chimney_smoke_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 7
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e7f232db4ccc610800000000000000
+      internalID: 1642904280701566557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chimney_smoke_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 3
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef9259a1db53ca00800000000000000
+      internalID: 775564516884914151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chimney_smoke_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 7
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8bb6534f7f30cd0800000000000000
+      internalID: -2592956332194940751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      chimney_smoke_sheet_0: 4312956449129915678
+      chimney_smoke_sheet_1: -8332818564042996309
+      chimney_smoke_sheet_10: 2777774148098748099
+      chimney_smoke_sheet_11: -2472760595421629452
+      chimney_smoke_sheet_12: 5199610868678070032
+      chimney_smoke_sheet_13: 1659653333118562669
+      chimney_smoke_sheet_14: -5908637686197243627
+      chimney_smoke_sheet_15: 4279778016035109534
+      chimney_smoke_sheet_16: -7705754729712973257
+      chimney_smoke_sheet_17: 1642904280701566557
+      chimney_smoke_sheet_18: 775564516884914151
+      chimney_smoke_sheet_19: -2592956332194940751
+      chimney_smoke_sheet_2: 4981268164030170665
+      chimney_smoke_sheet_3: 247217810470972565
+      chimney_smoke_sheet_4: 3998287740865892140
+      chimney_smoke_sheet_5: -3433418719750541259
+      chimney_smoke_sheet_6: -4509046389008751953
+      chimney_smoke_sheet_7: -456015376007638764
+      chimney_smoke_sheet_8: 4218376479380825711
+      chimney_smoke_sheet_9: -4300216965535384988
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

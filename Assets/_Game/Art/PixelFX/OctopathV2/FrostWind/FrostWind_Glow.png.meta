@@ -1,0 +1,590 @@
+fileFormatVersion: 2
+guid: d5f4da9f067e7e448ad5398c26ba94ab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4237368469087566669
+    second: FrostWind_Glow_0
+  - first:
+      213: 5151736529921107725
+    second: FrostWind_Glow_1
+  - first:
+      213: 5968773261941081392
+    second: FrostWind_Glow_2
+  - first:
+      213: 309369313756364255
+    second: FrostWind_Glow_3
+  - first:
+      213: 6944963677952714797
+    second: FrostWind_Glow_4
+  - first:
+      213: -1130354780411403057
+    second: FrostWind_Glow_5
+  - first:
+      213: -8143045510964839562
+    second: FrostWind_Glow_6
+  - first:
+      213: -7715610986978126012
+    second: FrostWind_Glow_7
+  - first:
+      213: -5724331988323824278
+    second: FrostWind_Glow_8
+  - first:
+      213: -6497337345543974118
+    second: FrostWind_Glow_9
+  - first:
+      213: 856739096506332081
+    second: FrostWind_Glow_10
+  - first:
+      213: 3882633170948632223
+    second: FrostWind_Glow_11
+  - first:
+      213: 921596577664405124
+    second: FrostWind_Glow_12
+  - first:
+      213: -4584822134328391460
+    second: FrostWind_Glow_13
+  - first:
+      213: -5359546842212303799
+    second: FrostWind_Glow_14
+  - first:
+      213: -8297457161335229371
+    second: FrostWind_Glow_15
+  - first:
+      213: 8350315839570530129
+    second: FrostWind_Glow_16
+  - first:
+      213: 5923218675268392101
+    second: FrostWind_Glow_17
+  - first:
+      213: -3781393165612687063
+    second: FrostWind_Glow_18
+  - first:
+      213: 8973716573678445326
+    second: FrostWind_Glow_19
+  - first:
+      213: -4589995489091789417
+    second: FrostWind_Glow_20
+  - first:
+      213: -6839892048283108845
+    second: FrostWind_Glow_21
+  - first:
+      213: 7245483438269766152
+    second: FrostWind_Glow_22
+  - first:
+      213: 6660087509699224133
+    second: FrostWind_Glow_23
+  - first:
+      213: 1388848555020113556
+    second: FrostWind_Glow_24
+  - first:
+      213: 5658389570552564205
+    second: FrostWind_Glow_25
+  - first:
+      213: 1508089694739305234
+    second: FrostWind_Glow_26
+  - first:
+      213: -3904743440141208899
+    second: FrostWind_Glow_27
+  - first:
+      213: -5635480621565574822
+    second: FrostWind_Glow_28
+  - first:
+      213: -7174470588731686834
+    second: FrostWind_Glow_29
+  - first:
+      213: -21594810270358455
+    second: FrostWind_Glow_30
+  - first:
+      213: 4634527910052081968
+    second: FrostWind_Glow_31
+  - first:
+      213: 3759537693549892720
+    second: FrostWind_Glow_32
+  - first:
+      213: -4666178415807753087
+    second: FrostWind_Glow_33
+  - first:
+      213: -6872760526614500658
+    second: FrostWind_Glow_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FrostWind_Glow_10
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3f2784bafb3eb00800000000000000
+      internalID: 856739096506332081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Glow_11
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9eaa834c42e1e530800000000000000
+      internalID: 3882633170948632223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Glow_12
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e07ed543b2acc00800000000000000
+      internalID: 921596577664405124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Glow_13
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8020d6f807f50c0800000000000000
+      internalID: -4584822134328391460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Glow_14
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c7ed80b801f95b0800000000000000
+      internalID: -5359546842212303799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Glow_15
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 0
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 544b79f6ca289dc80800000000000000
+      internalID: -8297457161335229371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Glow_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eea932a7a29a68b4b8dabb40e662520f
+      internalID: -960553675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Glow_01
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 160
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95458dbd253777f4d962837e7443ede1
+      internalID: 130265017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Glow_02
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 160
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49e08aa2b54807f438d7e11a691dd6d5
+      internalID: -1737357178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Glow_03
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 160
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6050caf994ca2846839d5395c37f938
+      internalID: -1831993568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Glow_04
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 160
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdc09167b181d08469607c95b884623e
+      internalID: 734222898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Glow_05
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 160
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee6ad5d168dc41a43b32c1d52c943613
+      internalID: 51383237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Glow_06
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 160
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b18fc4b79454dd4884f4be008e14bde
+      internalID: 1053219645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Glow_07
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 160
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68541ee18ba737c49886b8375d8aba5a
+      internalID: 201097310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Glow_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a4f173e824547347b1d57f4ad3e0d32
+      internalID: -653896769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWind_Glow_09
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 160
+        height: 160
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d2f350d1fd212645900dd9c0def41b8
+      internalID: 288536581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4b593029c80c6b749828a87ee3a6404c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FrostWind_Glow_00: -960553675
+      FrostWind_Glow_01: 130265017
+      FrostWind_Glow_02: -1737357178
+      FrostWind_Glow_03: -1831993568
+      FrostWind_Glow_04: 734222898
+      FrostWind_Glow_05: 51383237
+      FrostWind_Glow_06: 1053219645
+      FrostWind_Glow_07: 201097310
+      FrostWind_Glow_08: -653896769
+      FrostWind_Glow_09: 288536581
+      FrostWind_Glow_10: 856739096506332081
+      FrostWind_Glow_11: 3882633170948632223
+      FrostWind_Glow_12: 921596577664405124
+      FrostWind_Glow_13: -4584822134328391460
+      FrostWind_Glow_14: -5359546842212303799
+      FrostWind_Glow_15: -8297457161335229371
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

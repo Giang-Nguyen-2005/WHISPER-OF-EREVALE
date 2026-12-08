@@ -1,0 +1,382 @@
+fileFormatVersion: 2
+guid: 8dcd07ae246e9fa468c4c0df2404356e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2307826347509816351
+    second: ResonanceBurst_0
+  - first:
+      213: -1097600037175908808
+    second: ResonanceBurst_1
+  - first:
+      213: 5539139010094045344
+    second: ResonanceBurst_2
+  - first:
+      213: 6438443604184466149
+    second: ResonanceBurst_3
+  - first:
+      213: 8141817595061389504
+    second: ResonanceBurst_4
+  - first:
+      213: -2620840382522645311
+    second: ResonanceBurst_5
+  - first:
+      213: -9041941982391833172
+    second: ResonanceBurst_6
+  - first:
+      213: 3088568414824939751
+    second: ResonanceBurst_7
+  - first:
+      213: 3106133435402273923
+    second: ResonanceBurst_8
+  - first:
+      213: 3722079302679013659
+    second: ResonanceBurst_9
+  - first:
+      213: -623474315680328434
+    second: ResonanceBurst_10
+  - first:
+      213: -2075669372055099036
+    second: ResonanceBurst_11
+  - first:
+      213: -9144195524875387560
+    second: ResonanceBurst_12
+  - first:
+      213: -2586504372832835300
+    second: ResonanceBurst_13
+  - first:
+      213: 7740531814666395241
+    second: ResonanceBurst_14
+  - first:
+      213: -4773147427590767345
+    second: ResonanceBurst_15
+  - first:
+      213: 4312825148013948083
+    second: ResonanceBurst_16
+  - first:
+      213: 2850646534216235132
+    second: ResonanceBurst_17
+  - first:
+      213: 7815710080530289573
+    second: ResonanceBurst_18
+  - first:
+      213: -30650157719192860
+    second: ResonanceBurst_19
+  - first:
+      213: -9028464775905703940
+    second: ResonanceBurst_20
+  - first:
+      213: -1157042249879711147
+    second: ResonanceBurst_21
+  - first:
+      213: -5240667621908037442
+    second: ResonanceBurst_22
+  - first:
+      213: 6332970093130567477
+    second: ResonanceBurst_23
+  - first:
+      213: 75056733682470855
+    second: ResonanceBurst_24
+  - first:
+      213: 3535633884554650755
+    second: ResonanceBurst_25
+  - first:
+      213: -8053367151105676108
+    second: ResonanceBurst_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ResonanceBurst_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c549e3770a87c74ebe06dd53883b0a9
+      internalID: 1314174412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ResonanceBurst_01
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcb035d9caec8fb45af607ff9d2da7b3
+      internalID: 132923747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ResonanceBurst_02
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e153a0322327594d83dbc83f7063127
+      internalID: 1096170569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ResonanceBurst_03
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ccd650c450bf9340986690434a03d68
+      internalID: 1256616594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ResonanceBurst_04
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7ef58f4519b2c44ab3130ab17a018de
+      internalID: 910265311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ResonanceBurst_05
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2a6895cb361a674ea754b2c4c0a8429
+      internalID: 1359165926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ResonanceBurst_06
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0682e9f02d47108459bfe4faec4f2d8b
+      internalID: 1816048349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ResonanceBurst_07
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 96
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f134bbf91982bee4797c01e13137b517
+      internalID: -1998364614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 560041e607003f9499e3f04e2f33326c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ResonanceBurst_00: 1314174412
+      ResonanceBurst_01: 132923747
+      ResonanceBurst_02: 1096170569
+      ResonanceBurst_03: 1256616594
+      ResonanceBurst_04: 910265311
+      ResonanceBurst_05: 1359165926
+      ResonanceBurst_06: 1816048349
+      ResonanceBurst_07: -1998364614
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

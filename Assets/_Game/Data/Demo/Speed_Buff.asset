@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 868b604f791b05140aa75b110cd36d56, type: 3}
+  m_Name: Demo_Speed_Buff
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  upgradeID: 03
+  upgradeName: Fleet Foot
+  icon: {fileID: 2243924377261594817, guid: 26711cfba5e2cde40989f521470b64c5, type: 3}
+  modifier: {fileID: 11400000, guid: bf3a2274cd1fa7848b95bf858fb804c9, type: 2}
+  maxLevel: 5
+  valuesPerLevel:
+  - 1.1
+  - 1.2
+  - 1.2
+  - 1.2
+  - 1.3
+  descriptionsPerLevel:
+  - "Move speed: +10% of base in total"
+  - "Move speed: +30% of base in total"
+  - "Move speed: +50% of base in total"
+  - "Move speed: +70% of base in total"
+  - "Move speed: +100% of base in total"

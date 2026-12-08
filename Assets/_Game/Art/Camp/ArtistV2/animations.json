@@ -1,0 +1,2983 @@
+{
+  "origin": "top-left",
+  "nativePixelScale": 1,
+  "animations": [
+    {
+      "id": "campfire",
+      "file": "animations/campfire/campfire_sheet.png",
+      "frameWidth": 48,
+      "frameHeight": 64,
+      "frameCount": 10,
+      "columns": 8,
+      "rows": 2,
+      "sheetWidth": 384,
+      "sheetHeight": 128,
+      "frameOrder": "row-major top-left",
+      "fps": 10,
+      "loop": true,
+      "durationSeconds": 1.0,
+      "pivotPixelsTopLeft": [
+        24,
+        56
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.125
+      ],
+      "layer": "props",
+      "frames": [
+        {
+          "index": 0,
+          "file": "animations/campfire/frames/campfire_00.png",
+          "rectTopLeft": [
+            0,
+            0,
+            48,
+            64
+          ],
+          "rectBottomLeftUnity": [
+            0,
+            64,
+            48,
+            64
+          ]
+        },
+        {
+          "index": 1,
+          "file": "animations/campfire/frames/campfire_01.png",
+          "rectTopLeft": [
+            48,
+            0,
+            48,
+            64
+          ],
+          "rectBottomLeftUnity": [
+            48,
+            64,
+            48,
+            64
+          ]
+        },
+        {
+          "index": 2,
+          "file": "animations/campfire/frames/campfire_02.png",
+          "rectTopLeft": [
+            96,
+            0,
+            48,
+            64
+          ],
+          "rectBottomLeftUnity": [
+            96,
+            64,
+            48,
+            64
+          ]
+        },
+        {
+          "index": 3,
+          "file": "animations/campfire/frames/campfire_03.png",
+          "rectTopLeft": [
+            144,
+            0,
+            48,
+            64
+          ],
+          "rectBottomLeftUnity": [
+            144,
+            64,
+            48,
+            64
+          ]
+        },
+        {
+          "index": 4,
+          "file": "animations/campfire/frames/campfire_04.png",
+          "rectTopLeft": [
+            192,
+            0,
+            48,
+            64
+          ],
+          "rectBottomLeftUnity": [
+            192,
+            64,
+            48,
+            64
+          ]
+        },
+        {
+          "index": 5,
+          "file": "animations/campfire/frames/campfire_05.png",
+          "rectTopLeft": [
+            240,
+            0,
+            48,
+            64
+          ],
+          "rectBottomLeftUnity": [
+            240,
+            64,
+            48,
+            64
+          ]
+        },
+        {
+          "index": 6,
+          "file": "animations/campfire/frames/campfire_06.png",
+          "rectTopLeft": [
+            288,
+            0,
+            48,
+            64
+          ],
+          "rectBottomLeftUnity": [
+            288,
+            64,
+            48,
+            64
+          ]
+        },
+        {
+          "index": 7,
+          "file": "animations/campfire/frames/campfire_07.png",
+          "rectTopLeft": [
+            336,
+            0,
+            48,
+            64
+          ],
+          "rectBottomLeftUnity": [
+            336,
+            64,
+            48,
+            64
+          ]
+        },
+        {
+          "index": 8,
+          "file": "animations/campfire/frames/campfire_08.png",
+          "rectTopLeft": [
+            0,
+            64,
+            48,
+            64
+          ],
+          "rectBottomLeftUnity": [
+            0,
+            0,
+            48,
+            64
+          ]
+        },
+        {
+          "index": 9,
+          "file": "animations/campfire/frames/campfire_09.png",
+          "rectTopLeft": [
+            48,
+            64,
+            48,
+            64
+          ],
+          "rectBottomLeftUnity": [
+            48,
+            0,
+            48,
+            64
+          ]
+        }
+      ],
+      "footprintColliders": [
+        {
+          "shape": "ellipse",
+          "center": [
+            0,
+            -3
+          ],
+          "radius": [
+            19,
+            10
+          ],
+          "unitySuggestion": "polygon approximation"
+        }
+      ],
+      "technique": "fixed hearth plus periodic native-pixel deformation of ImageGen flame; not 10 hand-painted drawings"
+    },
+    {
+      "id": "lantern",
+      "file": "animations/lantern/lantern_sheet.png",
+      "frameWidth": 32,
+      "frameHeight": 64,
+      "frameCount": 8,
+      "columns": 8,
+      "rows": 1,
+      "sheetWidth": 256,
+      "sheetHeight": 64,
+      "frameOrder": "row-major top-left",
+      "fps": 6,
+      "loop": true,
+      "durationSeconds": 1.3333333333333333,
+      "pivotPixelsTopLeft": [
+        12,
+        56
+      ],
+      "pivotNormalizedUnity": [
+        0.375,
+        0.125
+      ],
+      "layer": "props",
+      "frames": [
+        {
+          "index": 0,
+          "file": "animations/lantern/frames/lantern_00.png",
+          "rectTopLeft": [
+            0,
+            0,
+            32,
+            64
+          ],
+          "rectBottomLeftUnity": [
+            0,
+            0,
+            32,
+            64
+          ]
+        },
+        {
+          "index": 1,
+          "file": "animations/lantern/frames/lantern_01.png",
+          "rectTopLeft": [
+            32,
+            0,
+            32,
+            64
+          ],
+          "rectBottomLeftUnity": [
+            32,
+            0,
+            32,
+            64
+          ]
+        },
+        {
+          "index": 2,
+          "file": "animations/lantern/frames/lantern_02.png",
+          "rectTopLeft": [
+            64,
+            0,
+            32,
+            64
+          ],
+          "rectBottomLeftUnity": [
+            64,
+            0,
+            32,
+            64
+          ]
+        },
+        {
+          "index": 3,
+          "file": "animations/lantern/frames/lantern_03.png",
+          "rectTopLeft": [
+            96,
+            0,
+            32,
+            64
+          ],
+          "rectBottomLeftUnity": [
+            96,
+            0,
+            32,
+            64
+          ]
+        },
+        {
+          "index": 4,
+          "file": "animations/lantern/frames/lantern_04.png",
+          "rectTopLeft": [
+            128,
+            0,
+            32,
+            64
+          ],
+          "rectBottomLeftUnity": [
+            128,
+            0,
+            32,
+            64
+          ]
+        },
+        {
+          "index": 5,
+          "file": "animations/lantern/frames/lantern_05.png",
+          "rectTopLeft": [
+            160,
+            0,
+            32,
+            64
+          ],
+          "rectBottomLeftUnity": [
+            160,
+            0,
+            32,
+            64
+          ]
+        },
+        {
+          "index": 6,
+          "file": "animations/lantern/frames/lantern_06.png",
+          "rectTopLeft": [
+            192,
+            0,
+            32,
+            64
+          ],
+          "rectBottomLeftUnity": [
+            192,
+            0,
+            32,
+            64
+          ]
+        },
+        {
+          "index": 7,
+          "file": "animations/lantern/frames/lantern_07.png",
+          "rectTopLeft": [
+            224,
+            0,
+            32,
+            64
+          ],
+          "rectBottomLeftUnity": [
+            224,
+            0,
+            32,
+            64
+          ]
+        }
+      ],
+      "footprintColliders": [
+        {
+          "shape": "box",
+          "x": -3,
+          "y": -3,
+          "width": 6,
+          "height": 5
+        }
+      ],
+      "technique": "fixed ImageGen lantern with glass-only mild luminance cycle"
+    },
+    {
+      "id": "portal_energy",
+      "file": "animations/portal_energy/portal_energy_sheet.png",
+      "frameWidth": 96,
+      "frameHeight": 128,
+      "frameCount": 16,
+      "columns": 8,
+      "rows": 2,
+      "sheetWidth": 768,
+      "sheetHeight": 256,
+      "frameOrder": "row-major top-left",
+      "fps": 6,
+      "loop": true,
+      "durationSeconds": 2.6666666666666665,
+      "pivotPixelsTopLeft": [
+        48,
+        120
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.0625
+      ],
+      "layer": "props",
+      "frames": [
+        {
+          "index": 0,
+          "file": "animations/portal_energy/frames/portal_energy_00.png",
+          "rectTopLeft": [
+            0,
+            0,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            0,
+            128,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 1,
+          "file": "animations/portal_energy/frames/portal_energy_01.png",
+          "rectTopLeft": [
+            96,
+            0,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            96,
+            128,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 2,
+          "file": "animations/portal_energy/frames/portal_energy_02.png",
+          "rectTopLeft": [
+            192,
+            0,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            192,
+            128,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 3,
+          "file": "animations/portal_energy/frames/portal_energy_03.png",
+          "rectTopLeft": [
+            288,
+            0,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            288,
+            128,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 4,
+          "file": "animations/portal_energy/frames/portal_energy_04.png",
+          "rectTopLeft": [
+            384,
+            0,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            384,
+            128,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 5,
+          "file": "animations/portal_energy/frames/portal_energy_05.png",
+          "rectTopLeft": [
+            480,
+            0,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            480,
+            128,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 6,
+          "file": "animations/portal_energy/frames/portal_energy_06.png",
+          "rectTopLeft": [
+            576,
+            0,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            576,
+            128,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 7,
+          "file": "animations/portal_energy/frames/portal_energy_07.png",
+          "rectTopLeft": [
+            672,
+            0,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            672,
+            128,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 8,
+          "file": "animations/portal_energy/frames/portal_energy_08.png",
+          "rectTopLeft": [
+            0,
+            128,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            0,
+            0,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 9,
+          "file": "animations/portal_energy/frames/portal_energy_09.png",
+          "rectTopLeft": [
+            96,
+            128,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            96,
+            0,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 10,
+          "file": "animations/portal_energy/frames/portal_energy_10.png",
+          "rectTopLeft": [
+            192,
+            128,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            192,
+            0,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 11,
+          "file": "animations/portal_energy/frames/portal_energy_11.png",
+          "rectTopLeft": [
+            288,
+            128,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            288,
+            0,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 12,
+          "file": "animations/portal_energy/frames/portal_energy_12.png",
+          "rectTopLeft": [
+            384,
+            128,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            384,
+            0,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 13,
+          "file": "animations/portal_energy/frames/portal_energy_13.png",
+          "rectTopLeft": [
+            480,
+            128,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            480,
+            0,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 14,
+          "file": "animations/portal_energy/frames/portal_energy_14.png",
+          "rectTopLeft": [
+            576,
+            128,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            576,
+            0,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 15,
+          "file": "animations/portal_energy/frames/portal_energy_15.png",
+          "rectTopLeft": [
+            672,
+            128,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            672,
+            0,
+            96,
+            128
+          ]
+        }
+      ],
+      "role": "energy behind player and arch",
+      "footprintColliders": [],
+      "technique": "fixed aperture, restrained source texture and periodic upward flow",
+      "sortingPolicy": "behind character at doorway and behind stone arch"
+    },
+    {
+      "id": "campfire_light",
+      "file": "animations/campfire_light/campfire_light_sheet.png",
+      "frameWidth": 160,
+      "frameHeight": 96,
+      "frameCount": 10,
+      "columns": 8,
+      "rows": 2,
+      "sheetWidth": 1280,
+      "sheetHeight": 192,
+      "frameOrder": "row-major top-left",
+      "fps": 10,
+      "loop": true,
+      "durationSeconds": 1.0,
+      "pivotPixelsTopLeft": [
+        80,
+        48
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.5
+      ],
+      "layer": "ground",
+      "frames": [
+        {
+          "index": 0,
+          "file": "animations/campfire_light/frames/campfire_light_00.png",
+          "rectTopLeft": [
+            0,
+            0,
+            160,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            0,
+            96,
+            160,
+            96
+          ]
+        },
+        {
+          "index": 1,
+          "file": "animations/campfire_light/frames/campfire_light_01.png",
+          "rectTopLeft": [
+            160,
+            0,
+            160,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            160,
+            96,
+            160,
+            96
+          ]
+        },
+        {
+          "index": 2,
+          "file": "animations/campfire_light/frames/campfire_light_02.png",
+          "rectTopLeft": [
+            320,
+            0,
+            160,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            320,
+            96,
+            160,
+            96
+          ]
+        },
+        {
+          "index": 3,
+          "file": "animations/campfire_light/frames/campfire_light_03.png",
+          "rectTopLeft": [
+            480,
+            0,
+            160,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            480,
+            96,
+            160,
+            96
+          ]
+        },
+        {
+          "index": 4,
+          "file": "animations/campfire_light/frames/campfire_light_04.png",
+          "rectTopLeft": [
+            640,
+            0,
+            160,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            640,
+            96,
+            160,
+            96
+          ]
+        },
+        {
+          "index": 5,
+          "file": "animations/campfire_light/frames/campfire_light_05.png",
+          "rectTopLeft": [
+            800,
+            0,
+            160,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            800,
+            96,
+            160,
+            96
+          ]
+        },
+        {
+          "index": 6,
+          "file": "animations/campfire_light/frames/campfire_light_06.png",
+          "rectTopLeft": [
+            960,
+            0,
+            160,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            960,
+            96,
+            160,
+            96
+          ]
+        },
+        {
+          "index": 7,
+          "file": "animations/campfire_light/frames/campfire_light_07.png",
+          "rectTopLeft": [
+            1120,
+            0,
+            160,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            1120,
+            96,
+            160,
+            96
+          ]
+        },
+        {
+          "index": 8,
+          "file": "animations/campfire_light/frames/campfire_light_08.png",
+          "rectTopLeft": [
+            0,
+            96,
+            160,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            0,
+            0,
+            160,
+            96
+          ]
+        },
+        {
+          "index": 9,
+          "file": "animations/campfire_light/frames/campfire_light_09.png",
+          "rectTopLeft": [
+            160,
+            96,
+            160,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            160,
+            0,
+            160,
+            96
+          ]
+        }
+      ],
+      "role": "optional ground light pool",
+      "blend": "normal straight-alpha",
+      "footprintColliders": [],
+      "emissionOptional": true
+    },
+    {
+      "id": "lantern_light",
+      "file": "animations/lantern_light/lantern_light_sheet.png",
+      "frameWidth": 72,
+      "frameHeight": 48,
+      "frameCount": 8,
+      "columns": 8,
+      "rows": 1,
+      "sheetWidth": 576,
+      "sheetHeight": 48,
+      "frameOrder": "row-major top-left",
+      "fps": 6,
+      "loop": true,
+      "durationSeconds": 1.3333333333333333,
+      "pivotPixelsTopLeft": [
+        36,
+        24
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.5
+      ],
+      "layer": "ground",
+      "frames": [
+        {
+          "index": 0,
+          "file": "animations/lantern_light/frames/lantern_light_00.png",
+          "rectTopLeft": [
+            0,
+            0,
+            72,
+            48
+          ],
+          "rectBottomLeftUnity": [
+            0,
+            0,
+            72,
+            48
+          ]
+        },
+        {
+          "index": 1,
+          "file": "animations/lantern_light/frames/lantern_light_01.png",
+          "rectTopLeft": [
+            72,
+            0,
+            72,
+            48
+          ],
+          "rectBottomLeftUnity": [
+            72,
+            0,
+            72,
+            48
+          ]
+        },
+        {
+          "index": 2,
+          "file": "animations/lantern_light/frames/lantern_light_02.png",
+          "rectTopLeft": [
+            144,
+            0,
+            72,
+            48
+          ],
+          "rectBottomLeftUnity": [
+            144,
+            0,
+            72,
+            48
+          ]
+        },
+        {
+          "index": 3,
+          "file": "animations/lantern_light/frames/lantern_light_03.png",
+          "rectTopLeft": [
+            216,
+            0,
+            72,
+            48
+          ],
+          "rectBottomLeftUnity": [
+            216,
+            0,
+            72,
+            48
+          ]
+        },
+        {
+          "index": 4,
+          "file": "animations/lantern_light/frames/lantern_light_04.png",
+          "rectTopLeft": [
+            288,
+            0,
+            72,
+            48
+          ],
+          "rectBottomLeftUnity": [
+            288,
+            0,
+            72,
+            48
+          ]
+        },
+        {
+          "index": 5,
+          "file": "animations/lantern_light/frames/lantern_light_05.png",
+          "rectTopLeft": [
+            360,
+            0,
+            72,
+            48
+          ],
+          "rectBottomLeftUnity": [
+            360,
+            0,
+            72,
+            48
+          ]
+        },
+        {
+          "index": 6,
+          "file": "animations/lantern_light/frames/lantern_light_06.png",
+          "rectTopLeft": [
+            432,
+            0,
+            72,
+            48
+          ],
+          "rectBottomLeftUnity": [
+            432,
+            0,
+            72,
+            48
+          ]
+        },
+        {
+          "index": 7,
+          "file": "animations/lantern_light/frames/lantern_light_07.png",
+          "rectTopLeft": [
+            504,
+            0,
+            72,
+            48
+          ],
+          "rectBottomLeftUnity": [
+            504,
+            0,
+            72,
+            48
+          ]
+        }
+      ],
+      "role": "optional ground light pool",
+      "blend": "normal straight-alpha",
+      "footprintColliders": [],
+      "emissionOptional": true
+    },
+    {
+      "id": "portal_light",
+      "file": "animations/portal_light/portal_light_sheet.png",
+      "frameWidth": 128,
+      "frameHeight": 72,
+      "frameCount": 16,
+      "columns": 8,
+      "rows": 2,
+      "sheetWidth": 1024,
+      "sheetHeight": 144,
+      "frameOrder": "row-major top-left",
+      "fps": 6,
+      "loop": true,
+      "durationSeconds": 2.6666666666666665,
+      "pivotPixelsTopLeft": [
+        64,
+        36
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.5
+      ],
+      "layer": "ground",
+      "frames": [
+        {
+          "index": 0,
+          "file": "animations/portal_light/frames/portal_light_00.png",
+          "rectTopLeft": [
+            0,
+            0,
+            128,
+            72
+          ],
+          "rectBottomLeftUnity": [
+            0,
+            72,
+            128,
+            72
+          ]
+        },
+        {
+          "index": 1,
+          "file": "animations/portal_light/frames/portal_light_01.png",
+          "rectTopLeft": [
+            128,
+            0,
+            128,
+            72
+          ],
+          "rectBottomLeftUnity": [
+            128,
+            72,
+            128,
+            72
+          ]
+        },
+        {
+          "index": 2,
+          "file": "animations/portal_light/frames/portal_light_02.png",
+          "rectTopLeft": [
+            256,
+            0,
+            128,
+            72
+          ],
+          "rectBottomLeftUnity": [
+            256,
+            72,
+            128,
+            72
+          ]
+        },
+        {
+          "index": 3,
+          "file": "animations/portal_light/frames/portal_light_03.png",
+          "rectTopLeft": [
+            384,
+            0,
+            128,
+            72
+          ],
+          "rectBottomLeftUnity": [
+            384,
+            72,
+            128,
+            72
+          ]
+        },
+        {
+          "index": 4,
+          "file": "animations/portal_light/frames/portal_light_04.png",
+          "rectTopLeft": [
+            512,
+            0,
+            128,
+            72
+          ],
+          "rectBottomLeftUnity": [
+            512,
+            72,
+            128,
+            72
+          ]
+        },
+        {
+          "index": 5,
+          "file": "animations/portal_light/frames/portal_light_05.png",
+          "rectTopLeft": [
+            640,
+            0,
+            128,
+            72
+          ],
+          "rectBottomLeftUnity": [
+            640,
+            72,
+            128,
+            72
+          ]
+        },
+        {
+          "index": 6,
+          "file": "animations/portal_light/frames/portal_light_06.png",
+          "rectTopLeft": [
+            768,
+            0,
+            128,
+            72
+          ],
+          "rectBottomLeftUnity": [
+            768,
+            72,
+            128,
+            72
+          ]
+        },
+        {
+          "index": 7,
+          "file": "animations/portal_light/frames/portal_light_07.png",
+          "rectTopLeft": [
+            896,
+            0,
+            128,
+            72
+          ],
+          "rectBottomLeftUnity": [
+            896,
+            72,
+            128,
+            72
+          ]
+        },
+        {
+          "index": 8,
+          "file": "animations/portal_light/frames/portal_light_08.png",
+          "rectTopLeft": [
+            0,
+            72,
+            128,
+            72
+          ],
+          "rectBottomLeftUnity": [
+            0,
+            0,
+            128,
+            72
+          ]
+        },
+        {
+          "index": 9,
+          "file": "animations/portal_light/frames/portal_light_09.png",
+          "rectTopLeft": [
+            128,
+            72,
+            128,
+            72
+          ],
+          "rectBottomLeftUnity": [
+            128,
+            0,
+            128,
+            72
+          ]
+        },
+        {
+          "index": 10,
+          "file": "animations/portal_light/frames/portal_light_10.png",
+          "rectTopLeft": [
+            256,
+            72,
+            128,
+            72
+          ],
+          "rectBottomLeftUnity": [
+            256,
+            0,
+            128,
+            72
+          ]
+        },
+        {
+          "index": 11,
+          "file": "animations/portal_light/frames/portal_light_11.png",
+          "rectTopLeft": [
+            384,
+            72,
+            128,
+            72
+          ],
+          "rectBottomLeftUnity": [
+            384,
+            0,
+            128,
+            72
+          ]
+        },
+        {
+          "index": 12,
+          "file": "animations/portal_light/frames/portal_light_12.png",
+          "rectTopLeft": [
+            512,
+            72,
+            128,
+            72
+          ],
+          "rectBottomLeftUnity": [
+            512,
+            0,
+            128,
+            72
+          ]
+        },
+        {
+          "index": 13,
+          "file": "animations/portal_light/frames/portal_light_13.png",
+          "rectTopLeft": [
+            640,
+            72,
+            128,
+            72
+          ],
+          "rectBottomLeftUnity": [
+            640,
+            0,
+            128,
+            72
+          ]
+        },
+        {
+          "index": 14,
+          "file": "animations/portal_light/frames/portal_light_14.png",
+          "rectTopLeft": [
+            768,
+            72,
+            128,
+            72
+          ],
+          "rectBottomLeftUnity": [
+            768,
+            0,
+            128,
+            72
+          ]
+        },
+        {
+          "index": 15,
+          "file": "animations/portal_light/frames/portal_light_15.png",
+          "rectTopLeft": [
+            896,
+            72,
+            128,
+            72
+          ],
+          "rectBottomLeftUnity": [
+            896,
+            0,
+            128,
+            72
+          ]
+        }
+      ],
+      "role": "optional ground light pool",
+      "blend": "normal straight-alpha",
+      "footprintColliders": [],
+      "emissionOptional": true
+    },
+    {
+      "id": "merchant_npc_idle",
+      "file": "animations/merchant_npc_idle/merchant_npc_idle_sheet.png",
+      "frameWidth": 32,
+      "frameHeight": 40,
+      "frameCount": 8,
+      "columns": 8,
+      "rows": 1,
+      "sheetWidth": 256,
+      "sheetHeight": 40,
+      "frameOrder": "row-major top-left",
+      "fps": 6,
+      "loop": true,
+      "durationSeconds": 1.333333,
+      "pivotPixelsTopLeft": [
+        16,
+        34
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.15
+      ],
+      "layer": "props",
+      "frames": [
+        {
+          "index": 0,
+          "file": "animations/merchant_npc_idle/frames/merchant_npc_idle_00.png",
+          "rectTopLeft": [
+            0,
+            0,
+            32,
+            40
+          ],
+          "rectBottomLeftUnity": [
+            0,
+            0,
+            32,
+            40
+          ]
+        },
+        {
+          "index": 1,
+          "file": "animations/merchant_npc_idle/frames/merchant_npc_idle_01.png",
+          "rectTopLeft": [
+            32,
+            0,
+            32,
+            40
+          ],
+          "rectBottomLeftUnity": [
+            32,
+            0,
+            32,
+            40
+          ]
+        },
+        {
+          "index": 2,
+          "file": "animations/merchant_npc_idle/frames/merchant_npc_idle_02.png",
+          "rectTopLeft": [
+            64,
+            0,
+            32,
+            40
+          ],
+          "rectBottomLeftUnity": [
+            64,
+            0,
+            32,
+            40
+          ]
+        },
+        {
+          "index": 3,
+          "file": "animations/merchant_npc_idle/frames/merchant_npc_idle_03.png",
+          "rectTopLeft": [
+            96,
+            0,
+            32,
+            40
+          ],
+          "rectBottomLeftUnity": [
+            96,
+            0,
+            32,
+            40
+          ]
+        },
+        {
+          "index": 4,
+          "file": "animations/merchant_npc_idle/frames/merchant_npc_idle_04.png",
+          "rectTopLeft": [
+            128,
+            0,
+            32,
+            40
+          ],
+          "rectBottomLeftUnity": [
+            128,
+            0,
+            32,
+            40
+          ]
+        },
+        {
+          "index": 5,
+          "file": "animations/merchant_npc_idle/frames/merchant_npc_idle_05.png",
+          "rectTopLeft": [
+            160,
+            0,
+            32,
+            40
+          ],
+          "rectBottomLeftUnity": [
+            160,
+            0,
+            32,
+            40
+          ]
+        },
+        {
+          "index": 6,
+          "file": "animations/merchant_npc_idle/frames/merchant_npc_idle_06.png",
+          "rectTopLeft": [
+            192,
+            0,
+            32,
+            40
+          ],
+          "rectBottomLeftUnity": [
+            192,
+            0,
+            32,
+            40
+          ]
+        },
+        {
+          "index": 7,
+          "file": "animations/merchant_npc_idle/frames/merchant_npc_idle_07.png",
+          "rectTopLeft": [
+            224,
+            0,
+            32,
+            40
+          ],
+          "rectBottomLeftUnity": [
+            224,
+            0,
+            32,
+            40
+          ]
+        }
+      ],
+      "role": "merchant idle breathing, scarf flutter & natural eye blink",
+      "footprintColliders": [
+        {
+          "shape": "ellipse",
+          "center": [
+            0,
+            -2
+          ],
+          "radius": [
+            6,
+            4
+          ],
+          "unitySuggestion": "polygon approximation"
+        }
+      ],
+      "technique": "pixel-accurate 1px torso breath + eye blink directly on artist-v2 merchant_npc"
+    },
+    {
+      "id": "merchant_npc_greet",
+      "file": "animations/merchant_npc_greet/merchant_npc_greet_sheet.png",
+      "frameWidth": 32,
+      "frameHeight": 40,
+      "frameCount": 8,
+      "columns": 8,
+      "rows": 1,
+      "sheetWidth": 256,
+      "sheetHeight": 40,
+      "frameOrder": "row-major top-left",
+      "fps": 8,
+      "loop": true,
+      "durationSeconds": 1.0,
+      "pivotPixelsTopLeft": [
+        16,
+        34
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.15
+      ],
+      "layer": "props",
+      "frames": [
+        {
+          "index": 0,
+          "file": "animations/merchant_npc_greet/frames/merchant_npc_greet_00.png",
+          "rectTopLeft": [
+            0,
+            0,
+            32,
+            40
+          ],
+          "rectBottomLeftUnity": [
+            0,
+            0,
+            32,
+            40
+          ]
+        },
+        {
+          "index": 1,
+          "file": "animations/merchant_npc_greet/frames/merchant_npc_greet_01.png",
+          "rectTopLeft": [
+            32,
+            0,
+            32,
+            40
+          ],
+          "rectBottomLeftUnity": [
+            32,
+            0,
+            32,
+            40
+          ]
+        },
+        {
+          "index": 2,
+          "file": "animations/merchant_npc_greet/frames/merchant_npc_greet_02.png",
+          "rectTopLeft": [
+            64,
+            0,
+            32,
+            40
+          ],
+          "rectBottomLeftUnity": [
+            64,
+            0,
+            32,
+            40
+          ]
+        },
+        {
+          "index": 3,
+          "file": "animations/merchant_npc_greet/frames/merchant_npc_greet_03.png",
+          "rectTopLeft": [
+            96,
+            0,
+            32,
+            40
+          ],
+          "rectBottomLeftUnity": [
+            96,
+            0,
+            32,
+            40
+          ]
+        },
+        {
+          "index": 4,
+          "file": "animations/merchant_npc_greet/frames/merchant_npc_greet_04.png",
+          "rectTopLeft": [
+            128,
+            0,
+            32,
+            40
+          ],
+          "rectBottomLeftUnity": [
+            128,
+            0,
+            32,
+            40
+          ]
+        },
+        {
+          "index": 5,
+          "file": "animations/merchant_npc_greet/frames/merchant_npc_greet_05.png",
+          "rectTopLeft": [
+            160,
+            0,
+            32,
+            40
+          ],
+          "rectBottomLeftUnity": [
+            160,
+            0,
+            32,
+            40
+          ]
+        },
+        {
+          "index": 6,
+          "file": "animations/merchant_npc_greet/frames/merchant_npc_greet_06.png",
+          "rectTopLeft": [
+            192,
+            0,
+            32,
+            40
+          ],
+          "rectBottomLeftUnity": [
+            192,
+            0,
+            32,
+            40
+          ]
+        },
+        {
+          "index": 7,
+          "file": "animations/merchant_npc_greet/frames/merchant_npc_greet_07.png",
+          "rectTopLeft": [
+            224,
+            0,
+            32,
+            40
+          ],
+          "rectBottomLeftUnity": [
+            224,
+            0,
+            32,
+            40
+          ]
+        }
+      ],
+      "role": "friendly welcoming wave & nod when player enters open_shop zone",
+      "footprintColliders": [
+        {
+          "shape": "ellipse",
+          "center": [
+            0,
+            -2
+          ],
+          "radius": [
+            6,
+            4
+          ],
+          "unitySuggestion": "polygon approximation"
+        }
+      ],
+      "technique": "pixel-drawn raised waving arm & 1px head nod on artist-v2 merchant_npc"
+    },
+    {
+      "id": "portal_runes",
+      "file": "animations/portal_runes/portal_runes_sheet.png",
+      "frameWidth": 96,
+      "frameHeight": 128,
+      "frameCount": 12,
+      "columns": 8,
+      "rows": 2,
+      "sheetWidth": 768,
+      "sheetHeight": 256,
+      "frameOrder": "row-major top-left",
+      "fps": 6,
+      "loop": true,
+      "durationSeconds": 2.0,
+      "pivotPixelsTopLeft": [
+        48,
+        120
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.0625
+      ],
+      "layer": "props",
+      "frames": [
+        {
+          "index": 0,
+          "file": "animations/portal_runes/frames/portal_runes_00.png",
+          "rectTopLeft": [
+            0,
+            0,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            0,
+            128,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 1,
+          "file": "animations/portal_runes/frames/portal_runes_01.png",
+          "rectTopLeft": [
+            96,
+            0,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            96,
+            128,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 2,
+          "file": "animations/portal_runes/frames/portal_runes_02.png",
+          "rectTopLeft": [
+            192,
+            0,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            192,
+            128,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 3,
+          "file": "animations/portal_runes/frames/portal_runes_03.png",
+          "rectTopLeft": [
+            288,
+            0,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            288,
+            128,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 4,
+          "file": "animations/portal_runes/frames/portal_runes_04.png",
+          "rectTopLeft": [
+            384,
+            0,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            384,
+            128,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 5,
+          "file": "animations/portal_runes/frames/portal_runes_05.png",
+          "rectTopLeft": [
+            480,
+            0,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            480,
+            128,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 6,
+          "file": "animations/portal_runes/frames/portal_runes_06.png",
+          "rectTopLeft": [
+            576,
+            0,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            576,
+            128,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 7,
+          "file": "animations/portal_runes/frames/portal_runes_07.png",
+          "rectTopLeft": [
+            672,
+            0,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            672,
+            128,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 8,
+          "file": "animations/portal_runes/frames/portal_runes_08.png",
+          "rectTopLeft": [
+            0,
+            128,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            0,
+            0,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 9,
+          "file": "animations/portal_runes/frames/portal_runes_09.png",
+          "rectTopLeft": [
+            96,
+            128,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            96,
+            0,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 10,
+          "file": "animations/portal_runes/frames/portal_runes_10.png",
+          "rectTopLeft": [
+            192,
+            128,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            192,
+            0,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 11,
+          "file": "animations/portal_runes/frames/portal_runes_11.png",
+          "rectTopLeft": [
+            288,
+            128,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            288,
+            0,
+            96,
+            128
+          ]
+        }
+      ],
+      "role": "calm breathing cyan keystone/pillar rune shimmer + slow rising doorway motes",
+      "footprintColliders": [],
+      "technique": "additive cyan overlay aligned 1:1 to portal_base & portal_arch carved grooves",
+      "blend": "Additive",
+      "sortingPolicy": "overlay directly on portal_base/portal_arch at identical foot pivot"
+    },
+    {
+      "id": "portal_activate",
+      "file": "animations/portal_activate/portal_activate_sheet.png",
+      "frameWidth": 96,
+      "frameHeight": 128,
+      "frameCount": 12,
+      "columns": 8,
+      "rows": 2,
+      "sheetWidth": 768,
+      "sheetHeight": 256,
+      "frameOrder": "row-major top-left",
+      "fps": 12,
+      "loop": false,
+      "durationSeconds": 1.0,
+      "pivotPixelsTopLeft": [
+        48,
+        120
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.0625
+      ],
+      "layer": "props",
+      "frames": [
+        {
+          "index": 0,
+          "file": "animations/portal_activate/frames/portal_activate_00.png",
+          "rectTopLeft": [
+            0,
+            0,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            0,
+            128,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 1,
+          "file": "animations/portal_activate/frames/portal_activate_01.png",
+          "rectTopLeft": [
+            96,
+            0,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            96,
+            128,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 2,
+          "file": "animations/portal_activate/frames/portal_activate_02.png",
+          "rectTopLeft": [
+            192,
+            0,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            192,
+            128,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 3,
+          "file": "animations/portal_activate/frames/portal_activate_03.png",
+          "rectTopLeft": [
+            288,
+            0,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            288,
+            128,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 4,
+          "file": "animations/portal_activate/frames/portal_activate_04.png",
+          "rectTopLeft": [
+            384,
+            0,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            384,
+            128,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 5,
+          "file": "animations/portal_activate/frames/portal_activate_05.png",
+          "rectTopLeft": [
+            480,
+            0,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            480,
+            128,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 6,
+          "file": "animations/portal_activate/frames/portal_activate_06.png",
+          "rectTopLeft": [
+            576,
+            0,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            576,
+            128,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 7,
+          "file": "animations/portal_activate/frames/portal_activate_07.png",
+          "rectTopLeft": [
+            672,
+            0,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            672,
+            128,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 8,
+          "file": "animations/portal_activate/frames/portal_activate_08.png",
+          "rectTopLeft": [
+            0,
+            128,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            0,
+            0,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 9,
+          "file": "animations/portal_activate/frames/portal_activate_09.png",
+          "rectTopLeft": [
+            96,
+            128,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            96,
+            0,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 10,
+          "file": "animations/portal_activate/frames/portal_activate_10.png",
+          "rectTopLeft": [
+            192,
+            128,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            192,
+            0,
+            96,
+            128
+          ]
+        },
+        {
+          "index": 11,
+          "file": "animations/portal_activate/frames/portal_activate_11.png",
+          "rectTopLeft": [
+            288,
+            128,
+            96,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            288,
+            0,
+            96,
+            128
+          ]
+        }
+      ],
+      "role": "restrained ascending rune ignition & doorway ripple on open_stage_select trigger",
+      "footprintColliders": [],
+      "technique": "ascending rune glow sweep + aperture oval ripple aligned 1:1 with portal_arch",
+      "blend": "Additive",
+      "sortingPolicy": "play over portal when player interacts or selects stage"
+    },
+    {
+      "id": "oak_canopy_sway",
+      "file": "animations/oak_canopy_sway/oak_canopy_sway_sheet.png",
+      "frameWidth": 112,
+      "frameHeight": 144,
+      "frameCount": 8,
+      "columns": 8,
+      "rows": 1,
+      "sheetWidth": 896,
+      "sheetHeight": 144,
+      "frameOrder": "row-major top-left",
+      "fps": 5,
+      "loop": true,
+      "durationSeconds": 1.6,
+      "pivotPixelsTopLeft": [
+        56,
+        132
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.083333
+      ],
+      "layer": "foreground",
+      "frames": [
+        {
+          "index": 0,
+          "file": "animations/oak_canopy_sway/frames/oak_canopy_sway_00.png",
+          "rectTopLeft": [
+            0,
+            0,
+            112,
+            144
+          ],
+          "rectBottomLeftUnity": [
+            0,
+            0,
+            112,
+            144
+          ]
+        },
+        {
+          "index": 1,
+          "file": "animations/oak_canopy_sway/frames/oak_canopy_sway_01.png",
+          "rectTopLeft": [
+            112,
+            0,
+            112,
+            144
+          ],
+          "rectBottomLeftUnity": [
+            112,
+            0,
+            112,
+            144
+          ]
+        },
+        {
+          "index": 2,
+          "file": "animations/oak_canopy_sway/frames/oak_canopy_sway_02.png",
+          "rectTopLeft": [
+            224,
+            0,
+            112,
+            144
+          ],
+          "rectBottomLeftUnity": [
+            224,
+            0,
+            112,
+            144
+          ]
+        },
+        {
+          "index": 3,
+          "file": "animations/oak_canopy_sway/frames/oak_canopy_sway_03.png",
+          "rectTopLeft": [
+            336,
+            0,
+            112,
+            144
+          ],
+          "rectBottomLeftUnity": [
+            336,
+            0,
+            112,
+            144
+          ]
+        },
+        {
+          "index": 4,
+          "file": "animations/oak_canopy_sway/frames/oak_canopy_sway_04.png",
+          "rectTopLeft": [
+            448,
+            0,
+            112,
+            144
+          ],
+          "rectBottomLeftUnity": [
+            448,
+            0,
+            112,
+            144
+          ]
+        },
+        {
+          "index": 5,
+          "file": "animations/oak_canopy_sway/frames/oak_canopy_sway_05.png",
+          "rectTopLeft": [
+            560,
+            0,
+            112,
+            144
+          ],
+          "rectBottomLeftUnity": [
+            560,
+            0,
+            112,
+            144
+          ]
+        },
+        {
+          "index": 6,
+          "file": "animations/oak_canopy_sway/frames/oak_canopy_sway_06.png",
+          "rectTopLeft": [
+            672,
+            0,
+            112,
+            144
+          ],
+          "rectBottomLeftUnity": [
+            672,
+            0,
+            112,
+            144
+          ]
+        },
+        {
+          "index": 7,
+          "file": "animations/oak_canopy_sway/frames/oak_canopy_sway_07.png",
+          "rectTopLeft": [
+            784,
+            0,
+            112,
+            144
+          ],
+          "rectBottomLeftUnity": [
+            784,
+            0,
+            112,
+            144
+          ]
+        }
+      ],
+      "role": "gentle twilight breeze swaying oak upper foliage while trunk seam stays anchored",
+      "footprintColliders": [],
+      "technique": "tiered 1px crown wind wave + drifting leaf on artist-v2 oak_canopy",
+      "replacesStatic": "oak_canopy",
+      "sortingPolicy": "same ground foot anchor as oak_base; y-sort with characters",
+      "fadeWhenPlayerBehind": true
+    },
+    {
+      "id": "oak_02_canopy_sway",
+      "file": "animations/oak_02_canopy_sway/oak_02_canopy_sway_sheet.png",
+      "frameWidth": 112,
+      "frameHeight": 128,
+      "frameCount": 8,
+      "columns": 8,
+      "rows": 1,
+      "sheetWidth": 896,
+      "sheetHeight": 128,
+      "frameOrder": "row-major top-left",
+      "fps": 5,
+      "loop": true,
+      "durationSeconds": 1.6,
+      "pivotPixelsTopLeft": [
+        56,
+        116
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.09375
+      ],
+      "layer": "foreground",
+      "frames": [
+        {
+          "index": 0,
+          "file": "animations/oak_02_canopy_sway/frames/oak_02_canopy_sway_00.png",
+          "rectTopLeft": [
+            0,
+            0,
+            112,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            0,
+            0,
+            112,
+            128
+          ]
+        },
+        {
+          "index": 1,
+          "file": "animations/oak_02_canopy_sway/frames/oak_02_canopy_sway_01.png",
+          "rectTopLeft": [
+            112,
+            0,
+            112,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            112,
+            0,
+            112,
+            128
+          ]
+        },
+        {
+          "index": 2,
+          "file": "animations/oak_02_canopy_sway/frames/oak_02_canopy_sway_02.png",
+          "rectTopLeft": [
+            224,
+            0,
+            112,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            224,
+            0,
+            112,
+            128
+          ]
+        },
+        {
+          "index": 3,
+          "file": "animations/oak_02_canopy_sway/frames/oak_02_canopy_sway_03.png",
+          "rectTopLeft": [
+            336,
+            0,
+            112,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            336,
+            0,
+            112,
+            128
+          ]
+        },
+        {
+          "index": 4,
+          "file": "animations/oak_02_canopy_sway/frames/oak_02_canopy_sway_04.png",
+          "rectTopLeft": [
+            448,
+            0,
+            112,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            448,
+            0,
+            112,
+            128
+          ]
+        },
+        {
+          "index": 5,
+          "file": "animations/oak_02_canopy_sway/frames/oak_02_canopy_sway_05.png",
+          "rectTopLeft": [
+            560,
+            0,
+            112,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            560,
+            0,
+            112,
+            128
+          ]
+        },
+        {
+          "index": 6,
+          "file": "animations/oak_02_canopy_sway/frames/oak_02_canopy_sway_06.png",
+          "rectTopLeft": [
+            672,
+            0,
+            112,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            672,
+            0,
+            112,
+            128
+          ]
+        },
+        {
+          "index": 7,
+          "file": "animations/oak_02_canopy_sway/frames/oak_02_canopy_sway_07.png",
+          "rectTopLeft": [
+            784,
+            0,
+            112,
+            128
+          ],
+          "rectBottomLeftUnity": [
+            784,
+            0,
+            112,
+            128
+          ]
+        }
+      ],
+      "role": "gentle twilight breeze swaying oak_02 upper foliage while trunk seam stays anchored",
+      "footprintColliders": [],
+      "technique": "tiered 1px crown wind wave + drifting leaf on artist-v2 oak_02_canopy",
+      "replacesStatic": "oak_02_canopy",
+      "sortingPolicy": "same ground foot anchor as oak_02_base; y-sort with characters",
+      "fadeWhenPlayerBehind": true
+    },
+    {
+      "id": "fern_bush_sway",
+      "file": "animations/fern_bush_sway/fern_bush_sway_sheet.png",
+      "frameWidth": 56,
+      "frameHeight": 40,
+      "frameCount": 6,
+      "columns": 6,
+      "rows": 1,
+      "sheetWidth": 336,
+      "sheetHeight": 40,
+      "frameOrder": "row-major top-left",
+      "fps": 5,
+      "loop": true,
+      "durationSeconds": 1.2,
+      "pivotPixelsTopLeft": [
+        28,
+        36
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.1
+      ],
+      "layer": "props",
+      "frames": [
+        {
+          "index": 0,
+          "file": "animations/fern_bush_sway/frames/fern_bush_sway_00.png",
+          "rectTopLeft": [
+            0,
+            0,
+            56,
+            40
+          ],
+          "rectBottomLeftUnity": [
+            0,
+            0,
+            56,
+            40
+          ]
+        },
+        {
+          "index": 1,
+          "file": "animations/fern_bush_sway/frames/fern_bush_sway_01.png",
+          "rectTopLeft": [
+            56,
+            0,
+            56,
+            40
+          ],
+          "rectBottomLeftUnity": [
+            56,
+            0,
+            56,
+            40
+          ]
+        },
+        {
+          "index": 2,
+          "file": "animations/fern_bush_sway/frames/fern_bush_sway_02.png",
+          "rectTopLeft": [
+            112,
+            0,
+            56,
+            40
+          ],
+          "rectBottomLeftUnity": [
+            112,
+            0,
+            56,
+            40
+          ]
+        },
+        {
+          "index": 3,
+          "file": "animations/fern_bush_sway/frames/fern_bush_sway_03.png",
+          "rectTopLeft": [
+            168,
+            0,
+            56,
+            40
+          ],
+          "rectBottomLeftUnity": [
+            168,
+            0,
+            56,
+            40
+          ]
+        },
+        {
+          "index": 4,
+          "file": "animations/fern_bush_sway/frames/fern_bush_sway_04.png",
+          "rectTopLeft": [
+            224,
+            0,
+            56,
+            40
+          ],
+          "rectBottomLeftUnity": [
+            224,
+            0,
+            56,
+            40
+          ]
+        },
+        {
+          "index": 5,
+          "file": "animations/fern_bush_sway/frames/fern_bush_sway_05.png",
+          "rectTopLeft": [
+            280,
+            0,
+            56,
+            40
+          ],
+          "rectBottomLeftUnity": [
+            280,
+            0,
+            56,
+            40
+          ]
+        }
+      ],
+      "role": "subtle 1px fern frond tip wind rustle with planted ground base",
+      "footprintColliders": [
+        {
+          "shape": "ellipse",
+          "center": [
+            0,
+            -3
+          ],
+          "radius": [
+            18,
+            6
+          ],
+          "unitySuggestion": "polygon approximation"
+        }
+      ],
+      "technique": "upper-frond 1px horizontal breeze cycle on artist-v2 fern_bush",
+      "replacesStatic": "fern_bush"
+    },
+    {
+      "id": "merchant_awning_sway",
+      "file": "animations/merchant_awning_sway/merchant_awning_sway_sheet.png",
+      "frameWidth": 112,
+      "frameHeight": 96,
+      "frameCount": 8,
+      "columns": 8,
+      "rows": 1,
+      "sheetWidth": 896,
+      "sheetHeight": 96,
+      "frameOrder": "row-major top-left",
+      "fps": 5,
+      "loop": true,
+      "durationSeconds": 1.6,
+      "pivotPixelsTopLeft": [
+        56,
+        88
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.083333
+      ],
+      "layer": "foreground",
+      "frames": [
+        {
+          "index": 0,
+          "file": "animations/merchant_awning_sway/frames/merchant_awning_sway_00.png",
+          "rectTopLeft": [
+            0,
+            0,
+            112,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            0,
+            0,
+            112,
+            96
+          ]
+        },
+        {
+          "index": 1,
+          "file": "animations/merchant_awning_sway/frames/merchant_awning_sway_01.png",
+          "rectTopLeft": [
+            112,
+            0,
+            112,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            112,
+            0,
+            112,
+            96
+          ]
+        },
+        {
+          "index": 2,
+          "file": "animations/merchant_awning_sway/frames/merchant_awning_sway_02.png",
+          "rectTopLeft": [
+            224,
+            0,
+            112,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            224,
+            0,
+            112,
+            96
+          ]
+        },
+        {
+          "index": 3,
+          "file": "animations/merchant_awning_sway/frames/merchant_awning_sway_03.png",
+          "rectTopLeft": [
+            336,
+            0,
+            112,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            336,
+            0,
+            112,
+            96
+          ]
+        },
+        {
+          "index": 4,
+          "file": "animations/merchant_awning_sway/frames/merchant_awning_sway_04.png",
+          "rectTopLeft": [
+            448,
+            0,
+            112,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            448,
+            0,
+            112,
+            96
+          ]
+        },
+        {
+          "index": 5,
+          "file": "animations/merchant_awning_sway/frames/merchant_awning_sway_05.png",
+          "rectTopLeft": [
+            560,
+            0,
+            112,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            560,
+            0,
+            112,
+            96
+          ]
+        },
+        {
+          "index": 6,
+          "file": "animations/merchant_awning_sway/frames/merchant_awning_sway_06.png",
+          "rectTopLeft": [
+            672,
+            0,
+            112,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            672,
+            0,
+            112,
+            96
+          ]
+        },
+        {
+          "index": 7,
+          "file": "animations/merchant_awning_sway/frames/merchant_awning_sway_07.png",
+          "rectTopLeft": [
+            784,
+            0,
+            112,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            784,
+            0,
+            112,
+            96
+          ]
+        }
+      ],
+      "role": "gentle evening breeze rippling hanging cloth fringe of merchant stall awning",
+      "footprintColliders": [],
+      "technique": "lower valance 1px traveling cloth wave with fixed timber rafters on artist-v2 merchant_awning",
+      "replacesStatic": "merchant_awning",
+      "sortingPolicy": "same ground foot anchor as merchant_stall_base",
+      "fadeWhenPlayerBehind": true
+    },
+    {
+      "id": "camp_fireflies",
+      "file": "animations/camp_fireflies/camp_fireflies_sheet.png",
+      "frameWidth": 128,
+      "frameHeight": 96,
+      "frameCount": 16,
+      "columns": 8,
+      "rows": 2,
+      "sheetWidth": 1024,
+      "sheetHeight": 192,
+      "frameOrder": "row-major top-left",
+      "fps": 6,
+      "loop": true,
+      "durationSeconds": 2.666667,
+      "pivotPixelsTopLeft": [
+        64,
+        48
+      ],
+      "pivotNormalizedUnity": [
+        0.5,
+        0.5
+      ],
+      "layer": "foreground",
+      "frames": [
+        {
+          "index": 0,
+          "file": "animations/camp_fireflies/frames/camp_fireflies_00.png",
+          "rectTopLeft": [
+            0,
+            0,
+            128,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            0,
+            96,
+            128,
+            96
+          ]
+        },
+        {
+          "index": 1,
+          "file": "animations/camp_fireflies/frames/camp_fireflies_01.png",
+          "rectTopLeft": [
+            128,
+            0,
+            128,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            128,
+            96,
+            128,
+            96
+          ]
+        },
+        {
+          "index": 2,
+          "file": "animations/camp_fireflies/frames/camp_fireflies_02.png",
+          "rectTopLeft": [
+            256,
+            0,
+            128,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            256,
+            96,
+            128,
+            96
+          ]
+        },
+        {
+          "index": 3,
+          "file": "animations/camp_fireflies/frames/camp_fireflies_03.png",
+          "rectTopLeft": [
+            384,
+            0,
+            128,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            384,
+            96,
+            128,
+            96
+          ]
+        },
+        {
+          "index": 4,
+          "file": "animations/camp_fireflies/frames/camp_fireflies_04.png",
+          "rectTopLeft": [
+            512,
+            0,
+            128,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            512,
+            96,
+            128,
+            96
+          ]
+        },
+        {
+          "index": 5,
+          "file": "animations/camp_fireflies/frames/camp_fireflies_05.png",
+          "rectTopLeft": [
+            640,
+            0,
+            128,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            640,
+            96,
+            128,
+            96
+          ]
+        },
+        {
+          "index": 6,
+          "file": "animations/camp_fireflies/frames/camp_fireflies_06.png",
+          "rectTopLeft": [
+            768,
+            0,
+            128,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            768,
+            96,
+            128,
+            96
+          ]
+        },
+        {
+          "index": 7,
+          "file": "animations/camp_fireflies/frames/camp_fireflies_07.png",
+          "rectTopLeft": [
+            896,
+            0,
+            128,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            896,
+            96,
+            128,
+            96
+          ]
+        },
+        {
+          "index": 8,
+          "file": "animations/camp_fireflies/frames/camp_fireflies_08.png",
+          "rectTopLeft": [
+            0,
+            96,
+            128,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            0,
+            0,
+            128,
+            96
+          ]
+        },
+        {
+          "index": 9,
+          "file": "animations/camp_fireflies/frames/camp_fireflies_09.png",
+          "rectTopLeft": [
+            128,
+            96,
+            128,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            128,
+            0,
+            128,
+            96
+          ]
+        },
+        {
+          "index": 10,
+          "file": "animations/camp_fireflies/frames/camp_fireflies_10.png",
+          "rectTopLeft": [
+            256,
+            96,
+            128,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            256,
+            0,
+            128,
+            96
+          ]
+        },
+        {
+          "index": 11,
+          "file": "animations/camp_fireflies/frames/camp_fireflies_11.png",
+          "rectTopLeft": [
+            384,
+            96,
+            128,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            384,
+            0,
+            128,
+            96
+          ]
+        },
+        {
+          "index": 12,
+          "file": "animations/camp_fireflies/frames/camp_fireflies_12.png",
+          "rectTopLeft": [
+            512,
+            96,
+            128,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            512,
+            0,
+            128,
+            96
+          ]
+        },
+        {
+          "index": 13,
+          "file": "animations/camp_fireflies/frames/camp_fireflies_13.png",
+          "rectTopLeft": [
+            640,
+            96,
+            128,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            640,
+            0,
+            128,
+            96
+          ]
+        },
+        {
+          "index": 14,
+          "file": "animations/camp_fireflies/frames/camp_fireflies_14.png",
+          "rectTopLeft": [
+            768,
+            96,
+            128,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            768,
+            0,
+            128,
+            96
+          ]
+        },
+        {
+          "index": 15,
+          "file": "animations/camp_fireflies/frames/camp_fireflies_15.png",
+          "rectTopLeft": [
+            896,
+            96,
+            128,
+            96
+          ],
+          "rectBottomLeftUnity": [
+            896,
+            0,
+            128,
+            96
+          ]
+        }
+      ],
+      "role": "ambient twilight forest fireflies / dusk motes for HD-2D camp atmosphere",
+      "footprintColliders": [],
+      "technique": "5 periodic golden-ivory pixel fireflies with gentle blink fade",
+      "blend": "Additive"
+    }
+  ],
+  "note": "Every frame retains the same foot pivot. Light clips are optional. No playback runner included."
+}

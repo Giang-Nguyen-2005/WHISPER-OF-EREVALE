@@ -1,0 +1,845 @@
+fileFormatVersion: 2
+guid: 7c1e9130bcec1d74dacfac93dda07332
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 618127992531418147
+    second: SolarCharge_Core_0
+  - first:
+      213: -608975313171333137
+    second: SolarCharge_Core_1
+  - first:
+      213: 6565931815541748853
+    second: SolarCharge_Core_2
+  - first:
+      213: 6372331661201431767
+    second: SolarCharge_Core_3
+  - first:
+      213: 2456546737277193896
+    second: SolarCharge_Core_4
+  - first:
+      213: 5701936238582911693
+    second: SolarCharge_Core_5
+  - first:
+      213: -4807623294593424080
+    second: SolarCharge_Core_6
+  - first:
+      213: -7852035181851140516
+    second: SolarCharge_Core_7
+  - first:
+      213: 8507765713652926275
+    second: SolarCharge_Core_8
+  - first:
+      213: -509910206928608417
+    second: SolarCharge_Core_9
+  - first:
+      213: -7699937073871307640
+    second: SolarCharge_Core_10
+  - first:
+      213: -4833958641103627867
+    second: SolarCharge_Core_11
+  - first:
+      213: 1660099884074482386
+    second: SolarCharge_Core_12
+  - first:
+      213: 4019332098026198134
+    second: SolarCharge_Core_13
+  - first:
+      213: 2379369755823465648
+    second: SolarCharge_Core_14
+  - first:
+      213: 3583994107736969075
+    second: SolarCharge_Core_15
+  - first:
+      213: -5777005632017355507
+    second: SolarCharge_Core_16
+  - first:
+      213: -1824288062592763181
+    second: SolarCharge_Core_17
+  - first:
+      213: -8020692701485663704
+    second: SolarCharge_Core_18
+  - first:
+      213: 7061228356641718774
+    second: SolarCharge_Core_19
+  - first:
+      213: 1645555525389441197
+    second: SolarCharge_Core_20
+  - first:
+      213: -8408238003343833268
+    second: SolarCharge_Core_21
+  - first:
+      213: 3630450847680299593
+    second: SolarCharge_Core_22
+  - first:
+      213: 8061024088747683478
+    second: SolarCharge_Core_23
+  - first:
+      213: -7904559322548795754
+    second: SolarCharge_Core_24
+  - first:
+      213: -5175627792363223299
+    second: SolarCharge_Core_25
+  - first:
+      213: 2574364869284611876
+    second: SolarCharge_Core_26
+  - first:
+      213: -7061193267367420819
+    second: SolarCharge_Core_27
+  - first:
+      213: 6919122544019383712
+    second: SolarCharge_Core_28
+  - first:
+      213: -6082571961126786423
+    second: SolarCharge_Core_29
+  - first:
+      213: -328182942657896982
+    second: SolarCharge_Core_30
+  - first:
+      213: -2543702583265131498
+    second: SolarCharge_Core_31
+  - first:
+      213: -4918462528354319401
+    second: SolarCharge_Core_32
+  - first:
+      213: 885559232382183553
+    second: SolarCharge_Core_33
+  - first:
+      213: -4544152225340929832
+    second: SolarCharge_Core_34
+  - first:
+      213: -1081529106710961037
+    second: SolarCharge_Core_35
+  - first:
+      213: -2645195212461483691
+    second: SolarCharge_Core_36
+  - first:
+      213: 2205700163178321957
+    second: SolarCharge_Core_37
+  - first:
+      213: -1697936160036063462
+    second: SolarCharge_Core_38
+  - first:
+      213: -7331402374022511431
+    second: SolarCharge_Core_39
+  - first:
+      213: -5452688475606375251
+    second: SolarCharge_Core_40
+  - first:
+      213: -2696440397001925826
+    second: SolarCharge_Core_41
+  - first:
+      213: -3093931072093288701
+    second: SolarCharge_Core_42
+  - first:
+      213: 121445874894740405
+    second: SolarCharge_Core_43
+  - first:
+      213: -8539250363386787826
+    second: SolarCharge_Core_44
+  - first:
+      213: 1508291864810964064
+    second: SolarCharge_Core_45
+  - first:
+      213: 2800192913482996638
+    second: SolarCharge_Core_46
+  - first:
+      213: -4370908840810912433
+    second: SolarCharge_Core_47
+  - first:
+      213: 245362670226984490
+    second: SolarCharge_Core_48
+  - first:
+      213: 4978947746898682249
+    second: SolarCharge_Core_49
+  - first:
+      213: -1479243597437717571
+    second: SolarCharge_Core_50
+  - first:
+      213: -883665006063224878
+    second: SolarCharge_Core_51
+  - first:
+      213: 7321410371871952724
+    second: SolarCharge_Core_52
+  - first:
+      213: 7694827641114820704
+    second: SolarCharge_Core_53
+  - first:
+      213: -6379321730250094223
+    second: SolarCharge_Core_54
+  - first:
+      213: 945137321860118110
+    second: SolarCharge_Core_55
+  - first:
+      213: -7465630056957221622
+    second: SolarCharge_Core_56
+  - first:
+      213: 1256901424512555268
+    second: SolarCharge_Core_57
+  - first:
+      213: 5669157227189830944
+    second: SolarCharge_Core_58
+  - first:
+      213: 1859757796471272978
+    second: SolarCharge_Core_59
+  - first:
+      213: 7499850930876120868
+    second: SolarCharge_Core_60
+  - first:
+      213: -8002993178354634306
+    second: SolarCharge_Core_61
+  - first:
+      213: -8997122658202479933
+    second: SolarCharge_Core_62
+  - first:
+      213: -6127694483984367366
+    second: SolarCharge_Core_63
+  - first:
+      213: -7124788318308560240
+    second: SolarCharge_Core_64
+  - first:
+      213: 4100387976508252441
+    second: SolarCharge_Core_65
+  - first:
+      213: -6206626198894028266
+    second: SolarCharge_Core_66
+  - first:
+      213: -6125814477013828098
+    second: SolarCharge_Core_67
+  - first:
+      213: -2134301109690281201
+    second: SolarCharge_Core_68
+  - first:
+      213: 925944668575486227
+    second: SolarCharge_Core_69
+  - first:
+      213: 8563256780367277123
+    second: SolarCharge_Core_70
+  - first:
+      213: 5654311130991461660
+    second: SolarCharge_Core_71
+  - first:
+      213: -3187339059090281106
+    second: SolarCharge_Core_72
+  - first:
+      213: -5066929717090231904
+    second: SolarCharge_Core_73
+  - first:
+      213: -196504100131645940
+    second: SolarCharge_Core_74
+  - first:
+      213: 1876237843247919624
+    second: SolarCharge_Core_75
+  - first:
+      213: -5673050352288767907
+    second: SolarCharge_Core_76
+  - first:
+      213: 4568666193676668226
+    second: SolarCharge_Core_77
+  - first:
+      213: -589675294332901243
+    second: SolarCharge_Core_78
+  - first:
+      213: -977552505267990721
+    second: SolarCharge_Core_79
+  - first:
+      213: 7758785340701608958
+    second: SolarCharge_Core_80
+  - first:
+      213: 5179593524884174764
+    second: SolarCharge_Core_81
+  - first:
+      213: -1023455127048004773
+    second: SolarCharge_Core_82
+  - first:
+      213: -4573264177187952804
+    second: SolarCharge_Core_83
+  - first:
+      213: -2828072441544733879
+    second: SolarCharge_Core_84
+  - first:
+      213: 6633310736797350822
+    second: SolarCharge_Core_85
+  - first:
+      213: -4705669675139678656
+    second: SolarCharge_Core_86
+  - first:
+      213: -6802578607700661481
+    second: SolarCharge_Core_87
+  - first:
+      213: -4390152394204445900
+    second: SolarCharge_Core_88
+  - first:
+      213: 4554837761641588595
+    second: SolarCharge_Core_89
+  - first:
+      213: 8328464841849435840
+    second: SolarCharge_Core_90
+  - first:
+      213: -2170477772685635010
+    second: SolarCharge_Core_91
+  - first:
+      213: 3966840771352454642
+    second: SolarCharge_Core_92
+  - first:
+      213: -8930459901816657291
+    second: SolarCharge_Core_93
+  - first:
+      213: 1363627344061191336
+    second: SolarCharge_Core_94
+  - first:
+      213: -5646880290131059181
+    second: SolarCharge_Core_95
+  - first:
+      213: -5561834440838503667
+    second: SolarCharge_Core_96
+  - first:
+      213: -2767847921202144504
+    second: SolarCharge_Core_97
+  - first:
+      213: -4981113124907752962
+    second: SolarCharge_Core_98
+  - first:
+      213: -1733882231254102279
+    second: SolarCharge_Core_99
+  - first:
+      213: 5818737920793127700
+    second: SolarCharge_Core_100
+  - first:
+      213: -6097007366758540882
+    second: SolarCharge_Core_101
+  - first:
+      213: 7493012227007958911
+    second: SolarCharge_Core_102
+  - first:
+      213: 1636824404549174962
+    second: SolarCharge_Core_103
+  - first:
+      213: -1916996978353693165
+    second: SolarCharge_Core_104
+  - first:
+      213: 3307177374910788887
+    second: SolarCharge_Core_105
+  - first:
+      213: 4387488213032795633
+    second: SolarCharge_Core_106
+  - first:
+      213: 7707536143064582499
+    second: SolarCharge_Core_107
+  - first:
+      213: -8560679381022730401
+    second: SolarCharge_Core_108
+  - first:
+      213: 8482290051868542384
+    second: SolarCharge_Core_109
+  - first:
+      213: 7876464913640137442
+    second: SolarCharge_Core_110
+  - first:
+      213: -4807511030531847333
+    second: SolarCharge_Core_111
+  - first:
+      213: 5521619623143134995
+    second: SolarCharge_Core_112
+  - first:
+      213: -1508649705316491509
+    second: SolarCharge_Core_113
+  - first:
+      213: 8861729930501910683
+    second: SolarCharge_Core_114
+  - first:
+      213: -774499173756510195
+    second: SolarCharge_Core_115
+  - first:
+      213: -8081719348900829509
+    second: SolarCharge_Core_116
+  - first:
+      213: -2199585646279341606
+    second: SolarCharge_Core_117
+  - first:
+      213: -1984741806370200757
+    second: SolarCharge_Core_118
+  - first:
+      213: -7552125114202588550
+    second: SolarCharge_Core_119
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SolarCharge_Core_10
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c3a0ff604542590800000000000000
+      internalID: -7699937073871307640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Core_11
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a996123a345aecb0800000000000000
+      internalID: -4833958641103627867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Core_12
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da3de98c0cd90710800000000000000
+      internalID: 1660099884074482386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Core_13
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6745d217f3987c730800000000000000
+      internalID: 4019332098026198134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Core_14
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b46a2dbf28350120800000000000000
+      internalID: 2379369755823465648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Core_15
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37f41c4f6a7ecb130800000000000000
+      internalID: 3583994107736969075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Core_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22d53158683d7f547acbcf00a7e1be2d
+      internalID: 2008228437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Core_01
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edba40e9e70cdee4bacdb19b862a9a52
+      internalID: 1998281023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Core_02
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 204be87d2e887b04d9f3395f3e0fad8a
+      internalID: -349650142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Core_03
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f1b729e6808fe14d99e5383acaee0a7
+      internalID: -1142796112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Core_04
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d864e28cb98e9b4f8a7825ba70e7cc8
+      internalID: -1650642107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Core_05
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 973cfa14e4b02d5469dc3a530cb0aa71
+      internalID: -1671571995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Core_06
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e676938132018784e82d553306c9891d
+      internalID: -418964269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Core_07
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 192
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04c65d867f54d7f4283832a195398d06
+      internalID: -386231188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Core_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f21542f267909ab43b8c43810c368a19
+      internalID: -563754502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SolarCharge_Core_09
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7aa1b43135620a147a6d6e5c17893f4f
+      internalID: -363128686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: df0af611a377ad24295bb4dbca4d236a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SolarCharge_Core_00: 2008228437
+      SolarCharge_Core_01: 1998281023
+      SolarCharge_Core_02: -349650142
+      SolarCharge_Core_03: -1142796112
+      SolarCharge_Core_04: -1650642107
+      SolarCharge_Core_05: -1671571995
+      SolarCharge_Core_06: -418964269
+      SolarCharge_Core_07: -386231188
+      SolarCharge_Core_08: -563754502
+      SolarCharge_Core_09: -363128686
+      SolarCharge_Core_10: -7699937073871307640
+      SolarCharge_Core_11: -4833958641103627867
+      SolarCharge_Core_12: 1660099884074482386
+      SolarCharge_Core_13: 4019332098026198134
+      SolarCharge_Core_14: 2379369755823465648
+      SolarCharge_Core_15: 3583994107736969075
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

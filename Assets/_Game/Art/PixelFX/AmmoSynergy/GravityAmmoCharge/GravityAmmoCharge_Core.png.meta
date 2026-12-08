@@ -1,0 +1,927 @@
+fileFormatVersion: 2
+guid: c1d1089076d26924eade85d6f5c5f55d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2038539050053598163
+    second: GravityAmmoCharge_Core_0
+  - first:
+      213: -1299524544932865959
+    second: GravityAmmoCharge_Core_1
+  - first:
+      213: 4755475596783340625
+    second: GravityAmmoCharge_Core_2
+  - first:
+      213: 7752207468452876188
+    second: GravityAmmoCharge_Core_3
+  - first:
+      213: -205183001743172462
+    second: GravityAmmoCharge_Core_4
+  - first:
+      213: -20007882918887913
+    second: GravityAmmoCharge_Core_5
+  - first:
+      213: 5681945474968100710
+    second: GravityAmmoCharge_Core_6
+  - first:
+      213: -754648157484201745
+    second: GravityAmmoCharge_Core_7
+  - first:
+      213: 8770930471474736730
+    second: GravityAmmoCharge_Core_8
+  - first:
+      213: 8478894175159227524
+    second: GravityAmmoCharge_Core_9
+  - first:
+      213: -2310682580104114874
+    second: GravityAmmoCharge_Core_10
+  - first:
+      213: 5921189931003142847
+    second: GravityAmmoCharge_Core_11
+  - first:
+      213: 9196646108614193452
+    second: GravityAmmoCharge_Core_12
+  - first:
+      213: 8494928245751538468
+    second: GravityAmmoCharge_Core_13
+  - first:
+      213: -5839929404271632014
+    second: GravityAmmoCharge_Core_14
+  - first:
+      213: 741821486119349595
+    second: GravityAmmoCharge_Core_15
+  - first:
+      213: 419135232242809892
+    second: GravityAmmoCharge_Core_16
+  - first:
+      213: -7918553090358290777
+    second: GravityAmmoCharge_Core_17
+  - first:
+      213: -6112854362243822105
+    second: GravityAmmoCharge_Core_18
+  - first:
+      213: -5308327382166304124
+    second: GravityAmmoCharge_Core_19
+  - first:
+      213: -259216237768776019
+    second: GravityAmmoCharge_Core_20
+  - first:
+      213: 8368173077499080794
+    second: GravityAmmoCharge_Core_21
+  - first:
+      213: -5097671412863737139
+    second: GravityAmmoCharge_Core_22
+  - first:
+      213: -6111363683023713327
+    second: GravityAmmoCharge_Core_23
+  - first:
+      213: -833358877177417949
+    second: GravityAmmoCharge_Core_24
+  - first:
+      213: 1735376194242264734
+    second: GravityAmmoCharge_Core_25
+  - first:
+      213: 7985272852366185723
+    second: GravityAmmoCharge_Core_26
+  - first:
+      213: 490776247470843191
+    second: GravityAmmoCharge_Core_27
+  - first:
+      213: 2053175597528785312
+    second: GravityAmmoCharge_Core_28
+  - first:
+      213: 4665918201794965982
+    second: GravityAmmoCharge_Core_29
+  - first:
+      213: 8779479288948006274
+    second: GravityAmmoCharge_Core_30
+  - first:
+      213: 5944881452106419404
+    second: GravityAmmoCharge_Core_31
+  - first:
+      213: -356961451144381965
+    second: GravityAmmoCharge_Core_32
+  - first:
+      213: 3670457191033154304
+    second: GravityAmmoCharge_Core_33
+  - first:
+      213: 6629745694829874886
+    second: GravityAmmoCharge_Core_34
+  - first:
+      213: 7692235264537034450
+    second: GravityAmmoCharge_Core_35
+  - first:
+      213: -3468998407928683976
+    second: GravityAmmoCharge_Core_36
+  - first:
+      213: -7546008336749077198
+    second: GravityAmmoCharge_Core_37
+  - first:
+      213: 2506196406714412140
+    second: GravityAmmoCharge_Core_38
+  - first:
+      213: 2998638845032351204
+    second: GravityAmmoCharge_Core_39
+  - first:
+      213: -3386660444988061819
+    second: GravityAmmoCharge_Core_40
+  - first:
+      213: 5078178464926565211
+    second: GravityAmmoCharge_Core_41
+  - first:
+      213: -1224484857676131540
+    second: GravityAmmoCharge_Core_42
+  - first:
+      213: 4876730846076785493
+    second: GravityAmmoCharge_Core_43
+  - first:
+      213: -2319277067503073284
+    second: GravityAmmoCharge_Core_44
+  - first:
+      213: -4891035978882678505
+    second: GravityAmmoCharge_Core_45
+  - first:
+      213: 4175605708726698254
+    second: GravityAmmoCharge_Core_46
+  - first:
+      213: -3279455335326416859
+    second: GravityAmmoCharge_Core_47
+  - first:
+      213: 519664144947959995
+    second: GravityAmmoCharge_Core_48
+  - first:
+      213: 6566613289153908085
+    second: GravityAmmoCharge_Core_49
+  - first:
+      213: -7490592363384943543
+    second: GravityAmmoCharge_Core_50
+  - first:
+      213: 4087969441485988131
+    second: GravityAmmoCharge_Core_51
+  - first:
+      213: -3875236511230542775
+    second: GravityAmmoCharge_Core_52
+  - first:
+      213: 3156513750558845220
+    second: GravityAmmoCharge_Core_53
+  - first:
+      213: -1939688335265264934
+    second: GravityAmmoCharge_Core_54
+  - first:
+      213: 5388088478203166584
+    second: GravityAmmoCharge_Core_55
+  - first:
+      213: 4403079897286519182
+    second: GravityAmmoCharge_Core_56
+  - first:
+      213: -5564233327544120955
+    second: GravityAmmoCharge_Core_57
+  - first:
+      213: 3110207315495328564
+    second: GravityAmmoCharge_Core_58
+  - first:
+      213: 7529051675672458388
+    second: GravityAmmoCharge_Core_59
+  - first:
+      213: -8706279742010019616
+    second: GravityAmmoCharge_Core_60
+  - first:
+      213: 5523932478178089071
+    second: GravityAmmoCharge_Core_61
+  - first:
+      213: -7675976967186047142
+    second: GravityAmmoCharge_Core_62
+  - first:
+      213: 3233006293415320519
+    second: GravityAmmoCharge_Core_63
+  - first:
+      213: -6976700138483579377
+    second: GravityAmmoCharge_Core_64
+  - first:
+      213: -4231871501977511911
+    second: GravityAmmoCharge_Core_65
+  - first:
+      213: -5143374469582266518
+    second: GravityAmmoCharge_Core_66
+  - first:
+      213: -4596772156553083290
+    second: GravityAmmoCharge_Core_67
+  - first:
+      213: 5047749118978267517
+    second: GravityAmmoCharge_Core_68
+  - first:
+      213: -8563861542001573069
+    second: GravityAmmoCharge_Core_69
+  - first:
+      213: -3652674549479662105
+    second: GravityAmmoCharge_Core_70
+  - first:
+      213: 459595208444572048
+    second: GravityAmmoCharge_Core_71
+  - first:
+      213: -4844551769316875317
+    second: GravityAmmoCharge_Core_72
+  - first:
+      213: -7344344126174860310
+    second: GravityAmmoCharge_Core_73
+  - first:
+      213: 8944334221676785149
+    second: GravityAmmoCharge_Core_74
+  - first:
+      213: -6889828197004355905
+    second: GravityAmmoCharge_Core_75
+  - first:
+      213: -8694096762689547607
+    second: GravityAmmoCharge_Core_76
+  - first:
+      213: 4142708579223306887
+    second: GravityAmmoCharge_Core_77
+  - first:
+      213: -786116160152172885
+    second: GravityAmmoCharge_Core_78
+  - first:
+      213: 8947401511204060776
+    second: GravityAmmoCharge_Core_79
+  - first:
+      213: 2022295606181872302
+    second: GravityAmmoCharge_Core_80
+  - first:
+      213: 8253288984608929287
+    second: GravityAmmoCharge_Core_81
+  - first:
+      213: -1535289434910925117
+    second: GravityAmmoCharge_Core_82
+  - first:
+      213: 2257846097171604887
+    second: GravityAmmoCharge_Core_83
+  - first:
+      213: -4023933932218379655
+    second: GravityAmmoCharge_Core_84
+  - first:
+      213: -6512267081832916382
+    second: GravityAmmoCharge_Core_85
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GravityAmmoCharge_Core_10
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d06389f6eceefd0800000000000000
+      internalID: -2310682580104114874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoCharge_Core_11
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2ef05deda4c2250800000000000000
+      internalID: 5921189931003142847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoCharge_Core_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c217dece8ec01af70800000000000000
+      internalID: 9196646108614193452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoCharge_Core_13
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423e3704b3c04e570800000000000000
+      internalID: 8494928245751538468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoCharge_Core_14
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271e709e52764fea0800000000000000
+      internalID: -5839929404271632014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoCharge_Core_15
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d65e616ba7b4a00800000000000000
+      internalID: 741821486119349595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoCharge_Core_16
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42cfea6e54111d500800000000000000
+      internalID: 419135232242809892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoCharge_Core_17
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 128
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a65f1a2be5ab1290800000000000000
+      internalID: -7918553090358290777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoCharge_Core_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed82c64857ca2ba0800000000000000
+      internalID: -6112854362243822105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoCharge_Core_19
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a8f72ee580556b0800000000000000
+      internalID: -5308327382166304124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoCharge_Core_20
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da667c38434176cf0800000000000000
+      internalID: -259216237768776019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoCharge_Core_21
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a50f157d319b12470800000000000000
+      internalID: 8368173077499080794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoCharge_Core_22
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2e79ecbde6149b0800000000000000
+      internalID: -5097671412863737139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoCharge_Core_23
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db06241c13103ba0800000000000000
+      internalID: -6111363683023713327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoCharge_Core_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f741d330254943429f04c3568221b31
+      internalID: 1659420712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoCharge_Core_01
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 556e45ccd2d4e394cb91143518acbf27
+      internalID: -562055631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoCharge_Core_02
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a17a0a1aeb5b8b742bc7d108eb0dce2f
+      internalID: -1173236920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoCharge_Core_03
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 384
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9aac74a80f12e1649adc8e5cf6490c68
+      internalID: -610576505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoCharge_Core_04
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 384
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 132bb8ba119dc6640b942746d05b7645
+      internalID: 652902609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoCharge_Core_05
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 384
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecb4edec49b9a9c4eb1dadaf36690d5f
+      internalID: -986332265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoCharge_Core_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4512c0a62aae2a42b5bc9d109302b35
+      internalID: -1232035202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoCharge_Core_07
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88f7a20964111b0468561dfa82aa0d57
+      internalID: 566561336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoCharge_Core_08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6fc744d2335aeb43b2ae91298bd457f
+      internalID: -1734398030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GravityAmmoCharge_Core_09
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 256
+        width: 192
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17a1a146781097744bd44dc5d9dc806b
+      internalID: -240782957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a7a7a105eb47473429af73ce2ad77752
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GravityAmmoCharge_Core_00: 1659420712
+      GravityAmmoCharge_Core_01: -562055631
+      GravityAmmoCharge_Core_02: -1173236920
+      GravityAmmoCharge_Core_03: -610576505
+      GravityAmmoCharge_Core_04: 652902609
+      GravityAmmoCharge_Core_05: -986332265
+      GravityAmmoCharge_Core_06: -1232035202
+      GravityAmmoCharge_Core_07: 566561336
+      GravityAmmoCharge_Core_08: -1734398030
+      GravityAmmoCharge_Core_09: -240782957
+      GravityAmmoCharge_Core_10: -2310682580104114874
+      GravityAmmoCharge_Core_11: 5921189931003142847
+      GravityAmmoCharge_Core_12: 9196646108614193452
+      GravityAmmoCharge_Core_13: 8494928245751538468
+      GravityAmmoCharge_Core_14: -5839929404271632014
+      GravityAmmoCharge_Core_15: 741821486119349595
+      GravityAmmoCharge_Core_16: 419135232242809892
+      GravityAmmoCharge_Core_17: -7918553090358290777
+      GravityAmmoCharge_Core_18: -6112854362243822105
+      GravityAmmoCharge_Core_19: -5308327382166304124
+      GravityAmmoCharge_Core_20: -259216237768776019
+      GravityAmmoCharge_Core_21: 8368173077499080794
+      GravityAmmoCharge_Core_22: -5097671412863737139
+      GravityAmmoCharge_Core_23: -6111363683023713327
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
