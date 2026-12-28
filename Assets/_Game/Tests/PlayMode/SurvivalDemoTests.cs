@@ -45,10 +45,13 @@ public class SurvivalDemoTests
     private static object Call(object obj, string method, params object[] args) => obj.GetType().GetMethod(method, Flags).Invoke(obj, args);
     private string State => Read<object>(game, "State").ToString();
 
+    [TearDown] public void ResetControls() => ErevaleTestEnvironment.ResetControls();
+
     [UnitySetUp]
     public IEnumerator LoadDemo()
     {
         Time.timeScale = 1f;
+        ErevaleTestEnvironment.UseMemoryProfile(mouseAim: true);
         ErevaleTestEnvironment.LoadSandbox();
         yield return null;
         yield return null;
@@ -61,6 +64,7 @@ public class SurvivalDemoTests
     {
         GameObject.Find("Begin run").GetComponent<Button>().onClick.Invoke();
         Assert.AreEqual("Upgrading", State);
+        ErevaleTestEnvironment.OfferOnly("03");
         yield return ChooseCard();
         Assert.AreEqual("Playing", State);
     }
@@ -147,7 +151,10 @@ public class SurvivalDemoTests
     {
         yield return StartRun();
         var levels = Find("LevelUpManager");
-        Call(Find("ExperienceManager"), "AddExperience", 200);
+        var experience = Find("ExperienceManager");
+        // Exactly three levels of XP, whatever the curve is tuned to.
+        int first = Read<int>(experience, "baseExperience"), step = Read<int>(experience, "experienceStep");
+        Call(experience, "AddExperience", first * 3 + step * 3);
         Assert.AreEqual(3, Read<int>(levels, "PendingChoices"));
         Assert.AreEqual("Upgrading", State);
         var card = Object.FindObjectsByType<MonoBehaviour>(FindObjectsSortMode.None)

@@ -42,15 +42,19 @@ public class VongAmCombatTests
     private static MonoBehaviour ActiveLance() => Object.FindObjectsByType<MonoBehaviour>(FindObjectsSortMode.None)
         .First(c => c.GetType().Name == "VongAmEffect" && c.name.StartsWith("ArcaneLance"));
 
+    [TearDown] public void ResetControls() => ErevaleTestEnvironment.ResetControls();
+
     [UnitySetUp]
     public IEnumerator LoadDemo()
     {
         Time.timeScale = 1f;
+        ErevaleTestEnvironment.UseMemoryProfile(mouseAim: true);
         ErevaleTestEnvironment.LoadSandbox();
         yield return null;
         yield return null;
         game = Find("GameManager");
         Call(game, "BeginRun");
+        ErevaleTestEnvironment.OfferOnly("03");
         var cards = Object.FindObjectsByType<MonoBehaviour>(FindObjectsSortMode.None)
             .Where(x => x.GetType().Name == "UpgradeUI" && x.gameObject.activeInHierarchy)
             .ToArray();
@@ -69,7 +73,7 @@ public class VongAmCombatTests
         Find("EnemySpawner").enabled = false;
         Find("InputHandler").enabled = false;
         Set(Find("ExperienceManager"), "experienceToNextLevel", 1000000);
-        Set(combat, "bonusDamage", 0);
+        Set(combat, "bonusDamage", 0); Set(combat, "bonusDamagePercent", 0f);
         Set(combat, "bonusFireRate", 0f);
         Set(Find("PlayerMovement"), "bonusSpeed", 0f);
         // These tests exercise the retained Arcane Lance v1 path; Suite/ascension

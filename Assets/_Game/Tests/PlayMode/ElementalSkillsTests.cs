@@ -42,11 +42,12 @@ public class ElementalSkillsTests
         Physics2D.SyncTransforms();
         return obj;
     }
+    [TearDown] public void ResetControls() => ErevaleTestEnvironment.ResetControls();
     [UnitySetUp]
     public IEnumerator Load()
     {
-        Time.timeScale = 1f; ErevaleTestEnvironment.LoadSandbox(); yield return null; yield return null;
-        game = Find("GameManager"); Call(game, "BeginRun");
+        Time.timeScale = 1f; ErevaleTestEnvironment.UseMemoryProfile(mouseAim: true); ErevaleTestEnvironment.LoadSandbox(); yield return null; yield return null;
+        game = Find("GameManager"); Call(game, "BeginRun"); ErevaleTestEnvironment.OfferOnly("03");
         var cards = Object.FindObjectsByType<MonoBehaviour>(FindObjectsSortMode.None).Where(x => x.GetType().Name == "UpgradeUI" && x.gameObject.activeInHierarchy).ToArray();
         var card = cards.FirstOrDefault(x => new[] { "01", "02", "03" }.Contains(Read<string>(Read<object>(x, "upgradeData"), "upgradeID"))) ?? cards.First();
         Call(card, "OnClickUpgrade"); yield return null;
@@ -103,12 +104,14 @@ public class ElementalSkillsTests
         Set(skills, "nextSnowTime", Time.time + 100f); Set(skills, "nextGravityTime", Time.time + 100f);
         var manager = Find("LevelUpManager");
         var available = Read<IList>(manager, "allUpgrades");
-        object chain = available.Cast<object>().Single(x => Read<string>(x, "upgradeID") == "smite_5");
-        Assert.AreEqual("smite_4", Read<string>(chain, "requiredUpgradeID"));
+        // Chain lightning is the last level of the one Storm card, so it cannot come before the other four.
+        object chain = available.Cast<object>().Single(x => Read<string>(x, "upgradeID") == "storm");
         available.Clear(); available.Add(chain);
+        Read<IDictionary>(manager, "playerUpgradeLevels")["storm"] = 3;
         Call(manager, "QueueChoice", 9);
-        Assert.IsFalse(Read<bool>(manager, "IsShowingChoice"), "Chain card must require the previous storm rank.");
-        Read<IDictionary>(manager, "playerUpgradeLevels")["smite_4"] = 1;
+        Call(manager, "SelectUpgrade", chain);
+        Assert.IsFalse(Read<bool>(Find("SmiteController"), "isChainLightning"), "Chain must wait for level 5.");
+        yield return null;
         Call(manager, "QueueChoice", 10);
         Assert.IsTrue(Read<bool>(manager, "IsShowingChoice"));
         Call(manager, "SelectUpgrade", chain);
@@ -198,6 +201,34 @@ public class ElementalSkillsTests
         Assert.IsFalse((bool)Call(State(target), "ShatterWithSpear")); Assert.AreEqual(100, Hp(neighbor));
         Fx("IceShatter").GetComponent<Animator>().Update(Read<float>(Call(Read<object>(skills, "vfx"), "Get", "IceShatter"), "impactDelay") + 0.001f);
         Assert.AreEqual(45, Hp(target)); Assert.AreEqual(75, Hp(neighbor)); yield return null;
+    }
+    [UnityTest]
+    public IEnumerator LightningStormOnlyAddsTwoDistinctHalfDamageHitsDuringAwakening()
+    {
+        var a = Spawn(new Vector2(2f, 0f));
+        var b = Spawn(new Vector2(-3f, 0f));
+        var c = Spawn(new Vector2(4f, -1f));
+        var d = Spawn(new Vector2(-5f, -1f));
+        Physics2D.SyncTransforms();
+        Assert.IsTrue((bool)Call(skills, "CastLightning", 20, 1, false));
+        yield return new WaitForSeconds(0.065f);
+        SurvivalDemoTests.Capture("storm-normal", 960, 540);
+        yield return new WaitForSeconds(0.55f);
+        Assert.AreEqual(80, Hp(a));
+        Assert.AreEqual(100, Hp(b));
+        var ult = Find("UltimateController");
+        ult.enabled = false; // Isolate the storm from automatic gunfire.
+        Set(ult, "isUltimateActive", true);
+        Assert.IsTrue((bool)Call(skills, "CastLightning", 20, 1, false));
+        float deadline = Time.time + 2f;
+        while (Hp(c) == 100 && Time.time < deadline) yield return null;
+        SurvivalDemoTests.Capture("storm-awaken", 960, 540);
+        yield return new WaitForSeconds(0.35f);
+        Set(ult, "isUltimateActive", false);
+        Assert.AreEqual(60, Hp(a));
+        Assert.AreEqual(90, Hp(b));
+        Assert.AreEqual(90, Hp(c));
+        Assert.AreEqual(100, Hp(d));
     }
     [UnityTest]
     public IEnumerator LightningDeduplicatesCollidersAndKeepsDamageWhenBoltPoolIsFull()

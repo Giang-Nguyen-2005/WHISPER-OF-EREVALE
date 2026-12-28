@@ -36,7 +36,7 @@ public class UpgradeCardKitTests
     }
 
     [UnityTearDown]
-    public IEnumerator Restore() { Time.timeScale = 1; yield return null; }
+    public IEnumerator Restore() { Time.timeScale = 1; ErevaleTestEnvironment.ResetControls(); yield return null; }
 
     [UnityTest]
     public IEnumerator AllFourFramesSwapSculptedBackgroundAndFrameAndReuseTheirObjects()

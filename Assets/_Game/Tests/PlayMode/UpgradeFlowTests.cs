@@ -19,7 +19,7 @@ public class UpgradeFlowTests
     private static object Call(object obj,string name,params object[] args)=>obj.GetType().GetMethod(name,Flags).Invoke(obj,args);
     private static Type Type(string name)=>Find("GameManager").GetType().Assembly.GetType(name,true);
     [UnitySetUp]public IEnumerator Load(){yield return new VongAmCombatTests().LoadDemo();}
-    [UnityTearDown]public IEnumerator RestoreTime(){Time.timeScale=1;yield return null;}
+    [UnityTearDown]public IEnumerator RestoreTime(){Time.timeScale=1;ErevaleTestEnvironment.ResetControls();yield return null;}
 
     [UnityTest]public IEnumerator UpgradeAndPauseCancelShakeAndHoldCameraUntilGameplayResumes()
     {

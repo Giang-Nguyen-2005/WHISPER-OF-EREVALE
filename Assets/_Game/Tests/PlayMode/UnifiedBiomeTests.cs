@@ -37,7 +37,7 @@ public class UnifiedBiomeTests
         var painter = root.GetComponent(Type("SurvivalTerrainChunk")); Call(painter, "Paint", biome, coordinate, actor); return painter;
     }
     private GameObject New(string name) { var go = new GameObject(name); created.Add(go); return go; }
-    [TearDown] public void Clean() { foreach(var go in created) if(go != null) Object.DestroyImmediate(go); created.Clear(); Time.timeScale = 1; }
+    [TearDown] public void Clean() { foreach(var go in created) if(go != null) Object.DestroyImmediate(go); created.Clear(); Time.timeScale = 1; ErevaleTestEnvironment.ResetControls(); }
     private static bool Tier(object b, int layer, int x, int y) => (bool)Call(b, layer == 1 ? "IsTier1" : "IsTier2", x, y);
     private static int Expected(object b, int layer, int x, int y)
     {
