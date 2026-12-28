@@ -12,7 +12,8 @@ public class BountyRunUI : MonoBehaviour
     private RectTransform arrow, healthFill;
     private TextMeshProUGUI title, status, details;
     private TMP_FontAsset font;
-    private static readonly Color Ink = new Color(0.18f, 0.13f, 0.09f);
+    private (BountyPhase phase, int seconds, int metres, bool exposed, string title, string message)? lastStatus;
+    private static readonly Color Ink = new Color(1f, 0.87f, 0.58f);
 
     private void Start()
     {
@@ -28,14 +29,14 @@ public class BountyRunUI : MonoBehaviour
         scaler.referenceResolution = new Vector2(1280, 720); scaler.matchWidthOrHeight = 0.5f;
         card = Box("Hunt Card", canvas.transform, new Vector2(-18, 115), new Vector2(320, 154), Color.white);
         var rect = (RectTransform)card.transform; rect.anchorMin = rect.anchorMax = new Vector2(1f, 0f); rect.pivot = new Vector2(1f, 0f);
-        var skin = card.GetComponent<Image>(); skin.sprite = theme != null ? theme.panel : null; skin.type = Image.Type.Sliced;
-        if (theme == null) skin.color = new Color(0.9f, 0.8f, 0.6f, 0.96f);
+        var skin = card.GetComponent<Image>(); var kit = GothicUIKit.Load(); skin.sprite = kit != null ? kit.pill : null; skin.type = Image.Type.Sliced;
+        if (kit == null) skin.color = new Color(0.07f, 0.10f, 0.14f);
         title = Label("Hunt Title", new Vector2(16, -14), new Vector2(255, 24), 18);
         status = Label("Hunt Progress", new Vector2(16, -43), new Vector2(280, 22), 16);
         details = Label("Hunt Instructions", new Vector2(16, -89), new Vector2(288, 52), 15);
-        healthBar = Box("Target Health", card.transform, new Vector2(16, -73), new Vector2(288, 6), new Color(0.25f, 0.19f, 0.15f));
+        healthBar = Box("Target Health", card.transform, new Vector2(16, -73), new Vector2(288, 6), new Color(0.04f, 0.05f, 0.08f));
         var bar = (RectTransform)healthBar.transform; bar.anchorMin = bar.anchorMax = new Vector2(0f, 1f); bar.pivot = new Vector2(0f, 1f);
-        var fill = Box("Health Fill", healthBar.transform, Vector2.zero, Vector2.zero, new Color(0.65f, 0.25f, 0.14f));
+        var fill = Box("Health Fill", healthBar.transform, Vector2.zero, Vector2.zero, PixelBar.Health);
         healthFill = (RectTransform)fill.transform; healthFill.anchorMin = Vector2.zero; healthFill.anchorMax = Vector2.one;
         healthFill.offsetMin = healthFill.offsetMax = Vector2.zero;
         var pointer = new GameObject("Target Direction", typeof(RectTransform)); pointer.transform.SetParent(card.transform, false);
@@ -49,30 +50,40 @@ public class BountyRunUI : MonoBehaviour
     private void Update()
     {
         bool visible = game != null && game.State == RunState.Playing && director.Phase != BountyPhase.Idle;
-        card.SetActive(visible); if (!visible) return;
+        if (card.activeSelf != visible) card.SetActive(visible);
+        if (!visible) { lastStatus = null; return; }
         title.text = director.Phase == BountyPhase.Cache ? "SUPPLY CACHE" : director.Phase == BountyPhase.Resolved ? "HUNT RESULT" : director.Title;
-        healthBar.SetActive(director.Phase == BountyPhase.Hunting && director.Target != null);
-        arrow.gameObject.SetActive(director.HasLocation && player != null && director.Distance > 1.6f);
-        if (arrow.gameObject.activeSelf && Camera.main != null)
+        var target = director.Target;
+        bool hunting = director.Phase == BountyPhase.Hunting && target != null;
+        if (healthBar.activeSelf != hunting) healthBar.SetActive(hunting);
+        if (hunting) healthFill.anchorMax = new Vector2(target.HealthFraction, 1f);
+        float distance = director.HasLocation ? director.Distance : 0f;
+        bool showArrow = player != null && distance > 1.6f;
+        if (arrow.gameObject.activeSelf != showArrow) arrow.gameObject.SetActive(showArrow);
+        var view = showArrow ? Camera.main : null;
+        if (view != null)
         {
-            Vector2 direction = Camera.main.WorldToScreenPoint(director.Location) - Camera.main.WorldToScreenPoint(player.position);
+            Vector2 direction = view.WorldToScreenPoint(director.Location) - view.WorldToScreenPoint(player.position);
             arrow.localRotation = Quaternion.Euler(0, 0, Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg);
         }
         int seconds = Mathf.CeilToInt(director.Remaining);
+        int metres = Mathf.FloorToInt(distance + 0.5f);
+        bool exposed = hunting && target.Exposed;
+        var key = (director.Phase, seconds, metres, exposed, director.Title, director.Message);
+        if (lastStatus.HasValue && lastStatus.Value == key) return;
+        lastStatus = key;
         switch (director.Phase)
         {
             case BountyPhase.Warning:
-                status.text = $"OPTIONAL HUNT IN {seconds}s  |  {director.Distance:0}m";
+                status.text = $"OPTIONAL HUNT IN {seconds}s  |  {metres}m";
                 details.text = "Defeat the sentinel within 30s.\nReward: " + director.RewardLabel;
                 break;
             case BountyPhase.Hunting:
-                var target = director.Target;
-                status.text = $"{seconds}s LEFT  |  {director.Distance:0}m  |  {(target != null && target.Exposed ? "EXPOSED +20%" : "HUNTING")}";
-                if (target != null) healthFill.anchorMax = new Vector2(target.HealthFraction, 1f);
+                status.text = $"{seconds}s LEFT  |  {metres}m  |  {(exposed ? "EXPOSED +20%" : "HUNTING")}";
                 details.text = "Dodge the red pulse, then strike.\nReward: " + director.RewardLabel;
                 break;
             case BountyPhase.Cache:
-                status.text = director.CanClaim ? "E - CLAIM SUPPLIES" : $"MOVE TO CACHE  {director.Distance:0}m  |  {seconds}s";
+                status.text = $"MOVE TO CACHE  {metres}m  |  {seconds}s";
                 details.text = director.RewardLabel + "\nSupplies expire if left behind.";
                 break;
             case BountyPhase.Resolved:

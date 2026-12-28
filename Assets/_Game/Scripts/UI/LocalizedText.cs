@@ -16,6 +16,8 @@ public class LocalizedText : MonoBehaviour
         if (text == null || text.GetComponent<LocalizedText>() != null) return;
         text.gameObject.AddComponent<LocalizedText>().Refresh();
     }
+    /// <summary>The pixel font is sharp at whole multiples of its grid: 16, 24, 32... on a 1280x720 canvas.</summary>
+    public static float PixelSize(float size) => size < 20.5f ? 16f : size < 28.5f ? 24f : size < 36.5f ? 32f : size < 44.5f ? 40f : Mathf.Round(size / 8f) * 8f;
     public void SetSourceFont(TMP_FontAsset font)
     {
         Initialize(); originalFont = font; Refresh();
@@ -24,7 +26,7 @@ public class LocalizedText : MonoBehaviour
     {
         if (initialized) return;
         label = GetComponent<TMP_Text>(); originalFont = label.font;
-        float size = label.enableAutoSizing ? label.fontSizeMax : label.fontSize;
+        float size = PixelSize(label.enableAutoSizing ? label.fontSizeMax : label.fontSize);
         label.enableAutoSizing = true;
         label.fontSizeMin = Mathf.Min(label.fontSizeMin, size * 0.7f); label.fontSizeMax = size;
         source = label.text; initialized = true;

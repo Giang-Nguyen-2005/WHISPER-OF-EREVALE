@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23464d9a41108fc4784593796a7bf75e, type: 3}
+  m_Name: MenuArt
+  m_EditorClassIdentifier: Assembly-CSharp::MenuArt
+  wordmark: {fileID: 21300000, guid: e8917c5a78b5597408e5363ecde288ce, type: 3}
+  lance: {fileID: 21300000, guid: a46065e3a7f39d04a84a9d3c227e9d5a, type: 3}
+  rule: {fileID: 21300000, guid: e4cf495b98e9d1a42a0437ef6993f594, type: 3}
+  shadeSide: {fileID: 21300000, guid: e7a6afede41b70046bd40d84cd174660, type: 3}
+  shadeFoot: {fileID: 21300000, guid: c048c8b7a1df30747b1fb8dc52953cf1, type: 3}
+  tile: {fileID: 21300000, guid: d71b6ed0e2fb0674eaf39fa47965cfeb, type: 3}
+  tileFocus: {fileID: 21300000, guid: 74eef0b981607d044ba543d668170b6f, type: 3}
+  tileChosen: {fileID: 21300000, guid: 57832d3a03a136f49b4b3db1cfe88254, type: 3}
+  pipOn: {fileID: 21300000, guid: 987f7995b5b2211489af21760d99cc88, type: 3}
+  pipOff: {fileID: 21300000, guid: 495dfad7fd77f6a4a93b22d878463062, type: 3}
+  pipNext: {fileID: 21300000, guid: c65fc7c79bf50064a9814b2fa572fabe, type: 3}
+  lockIcon: {fileID: 21300000, guid: d58d506a501af65448ba11e5cee6aaa5, type: 3}
+  check: {fileID: 21300000, guid: 61c77720066cb2045b995c001cae1993, type: 3}
+  arrow: {fileID: 21300000, guid: 344589d061c2ed24d9a7e87cc3dcf69e, type: 3}
+  roadOn: {fileID: 21300000, guid: 31f2d69aa9a85ad4a8f28789bea64a1d, type: 3}
+  roadOff: {fileID: 21300000, guid: db69e82dd6fb0054f959d3e2fefbe61d, type: 3}
+  stagePictures:
+  - {fileID: 21300000, guid: 594fdf7236e7cd545b11a05a9b1a9bed, type: 3}
+  - {fileID: 21300000, guid: afd5a8be79941b943ac80bad9216f443, type: 3}
+  - {fileID: 21300000, guid: 96a3bd37d3747884cbfcead56270472c, type: 3}
+  - {fileID: 21300000, guid: 05fb00234dedf0e47819a0fab3d2a3f0, type: 3}
+  shopIcons:
+  - {fileID: 21300000, guid: 3aadfad94b996344d9f63acfe3e298d4, type: 3}
+  - {fileID: 21300000, guid: e8853095f4f3b2b47ae52148ff591a54, type: 3}
+  - {fileID: 21300000, guid: 8cc5a64ae3629454280cba2106875178, type: 3}
+  - {fileID: 21300000, guid: cc43b6e8c096bf54eabd83d3316fa7e4, type: 3}
+  - {fileID: 21300000, guid: c720d488b55d49d49986aa39cff49e12, type: 3}
+  - {fileID: 21300000, guid: ca60828f06a6b4f408333b412acae628, type: 3}
+  guidePictures:
+  - {fileID: 21300000, guid: 8532b707ff4e2b14eae60b80c946b554, type: 3}
+  - {fileID: 21300000, guid: 4ecfb0657b7fd904ea775c927b347a6b, type: 3}
+  - {fileID: 21300000, guid: f26ca59b5fa7c6f49a6481e48a5d9acb, type: 3}
+  - {fileID: 21300000, guid: 3b18cb337ed07dc439e3298a3c0fb97f, type: 3}
+  - {fileID: 21300000, guid: bb79761a2a69dbc47a917f80f4eca916, type: 3}
+  moveSound: {fileID: 8300000, guid: 2916742646cf412d94cc2c9c41a5db68, type: 3}
+  confirmSound: {fileID: 8300000, guid: 4346d6eaea6d7c042b38148c33f14269, type: 3}
+  backSound: {fileID: 8300000, guid: d2b0eb1f437ee7144a20639fc64961a3, type: 3}
+  denySound: {fileID: 8300000, guid: 61b50beab5154707aff36ea497f55ec3, type: 3}

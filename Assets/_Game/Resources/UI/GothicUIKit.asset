@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cebf05db94a53f34fb2f7af261512bab, type: 3}
+  m_Name: GothicUIKit
+  m_EditorClassIdentifier: Assembly-CSharp::GothicUIKit
+  panel: {fileID: 21300000, guid: 2e5c2d4c266361f4dbd9f4b45454ad5b, type: 3}
+  pill: {fileID: 21300000, guid: b79bb3f1bef84f447a4c95fe32f3abb6, type: 3}
+  buttonIdle: {fileID: 21300000, guid: df7c9b87db519374e82f0e6b8564a587, type: 3}
+  buttonPrimary: {fileID: 21300000, guid: 36f6ae382a505e8499356056834abf98, type: 3}
+  keycap: {fileID: 21300000, guid: 02e5bdfcd1851c949873c0eb9ad2c9b1, type: 3}
+  divider: {fileID: 21300000, guid: b36ef1166ce1bf54da49c5f96417b87d, type: 3}
+  titleCrest: {fileID: 21300000, guid: 6ad9d76816e2b5e4bb54d78fabb59bea, type: 3}
+  spiritFrames: []
+  buttonHover: {fileID: 21300000, guid: c5f0c67fa6eeebb40bede685566a6d74, type: 3}
+  buttonPressed: {fileID: 21300000, guid: 01bee817f764ece44bca1a53cd8d026d, type: 3}
+  buttonDisabled: {fileID: 21300000, guid: 09c2ea8711f6cf3468281359a568ddd9, type: 3}
+  primaryHover: {fileID: 21300000, guid: 14802ec33a3bab3469325c3b1fdd46d6, type: 3}
+  primaryPressed: {fileID: 21300000, guid: 750927443c8ea154fa1a979e0f2443e1, type: 3}
+  barFrame: {fileID: 21300000, guid: 3da01f90523d922469098a68056d5ade, type: 3}
+  barFill: {fileID: 21300000, guid: b7d5603cb0f542149a80a7c4f7e616ca, type: 3}
+  slot: {fileID: 21300000, guid: 7fc03b22c551a6f4ebc3ca62e789d956, type: 3}
+  slotGlow: {fileID: 21300000, guid: 31e1d9ea08e52414db2913300980089d, type: 3}
+  dashIcon: {fileID: 21300000, guid: c411a627b748aa34baf49e01c1ddf585, type: 3}
+  awakenIcon: {fileID: 21300000, guid: ac703b02b754d8f4a825a72f17b7c7f8, type: 3}
+  ammoIcons:
+  - {fileID: 0}
+  - {fileID: 21300000, guid: bda9aae4cccbfdb448905ac126e1f1c6, type: 3}
+  - {fileID: 21300000, guid: 1c6d50aa0a5daed48928173611b45d33, type: 3}

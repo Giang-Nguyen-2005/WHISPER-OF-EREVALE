@@ -36,31 +36,23 @@ public class PixelHudEffects : MonoBehaviour
 
     readonly Queue<int> milestones = new Queue<int>();
     Strip[] combos;
-    Strip burst;
-    RawImage badge, sparks;
-    Image trail;
-    Slider slider;
+    RawImage badge;
+    PixelBar bar;
     Vector2 restingPosition;
-    float ghost, ratio, hitTime, badgeTime;
+    float hitTime, badgeTime;
     int kills, playing = -1, previousHp = -1;
     bool hit;
 
-    public void Setup(Slider hp)
+    public void Setup(PixelBar hp)
     {
-        slider = hp;
+        bar = hp;
         restingPosition = ((RectTransform)hp.transform).anchoredPosition;
         combos = new[]{new Strip("Combo_10"),new Strip("Combo_20"),new Strip("Combo_30")};
-        burst = new Strip("HealthHit");
         badge = Graphic<RawImage>("Combo",hp.GetComponentInParent<Canvas>().rootCanvas.transform);
         var rect = badge.rectTransform;
         rect.anchorMin = rect.anchorMax = rect.pivot = Vector2.one;
         rect.anchoredPosition = new Vector2(-16,-16);
-        rect.sizeDelta = new Vector2(312,150);
-        trail = Graphic<Image>("Lost HP",hp.fillRect.parent);
-        trail.rectTransform.SetSiblingIndex(hp.fillRect.GetSiblingIndex());
-        trail.rectTransform.offsetMin = trail.rectTransform.offsetMax = Vector2.zero;
-        sparks = Graphic<RawImage>("HP hit",hp.fillRect.parent);
-        sparks.rectTransform.sizeDelta = new Vector2(64,26);
+        rect.sizeDelta = new Vector2(208,100)*GothicUIKit.UnitsPerPixel;
     }
     static T Graphic<T>(string name, Transform parent) where T : Graphic
     {
@@ -78,22 +70,12 @@ public class PixelHudEffects : MonoBehaviour
     }
     public void Health(int current,int max)
     {
-        float next = Mathf.Clamp01((float)current/Mathf.Max(1,max));
         if(previousHp >= 0 && current < previousHp)
         {
             kills=0; milestones.Clear(); playing=-1; badge.enabled=false;
-            ghost=Mathf.Max(ratio,ghost); hit=true; hitTime=0;
+            hit=true; hitTime=0;
         }
-        else if(current != previousHp || next != ratio)
-        {
-            ghost=next; hit=false; ClearHit();
-        }
-        previousHp=current; ratio=next;
-    }
-    void ClearHit()
-    {
-        ((RectTransform)slider.transform).anchoredPosition=restingPosition;
-        sparks.enabled=trail.enabled=false;
+        previousHp=current;
     }
     void Update()
     {
@@ -104,18 +86,10 @@ public class PixelHudEffects : MonoBehaviour
             badgeTime+=Time.unscaledDeltaTime;
         }
         if(!hit) return;
-        // The source impact occurs 0.2s into the clip. Align it to the real HP event.
-        if(hitTime>.42f) ghost=Mathf.MoveTowards(ghost,ratio,Time.unscaledDeltaTime*2);
-        var rect=trail.rectTransform;
-        rect.anchorMin=new Vector2(ratio,0);rect.anchorMax=new Vector2(ghost,1);
-        rect.offsetMin=rect.offsetMax=Vector2.zero;
-        trail.enabled=ghost>ratio;
-        trail.color=hitTime<.07f?Color.white:new Color(1,.65f,.48f);
-        ((RectTransform)slider.transform).anchoredPosition=restingPosition+Vector2.right*(Mathf.Sin(hitTime*85)*Mathf.Max(0,1-hitTime/.25f)*2);
-        sparks.rectTransform.anchorMin=sparks.rectTransform.anchorMax=new Vector2((ratio+ghost)/2,.5f);
-        sparks.rectTransform.anchoredPosition=Vector2.zero;
-        sparks.enabled=burst.Draw(sparks,hitTime+.2f);
+        // A short shake in whole pixels; the bar itself shows what was lost.
         hitTime+=Time.unscaledDeltaTime;
-        if(!sparks.enabled && ghost<=ratio){hit=false;ClearHit();}
+        float reach=Mathf.Max(0,1-hitTime/.25f)*4;
+        ((RectTransform)bar.transform).anchoredPosition=restingPosition+Vector2.right*Mathf.Round(Mathf.Sin(hitTime*85)*reach/2)*2;
+        if(hitTime>=.25f){hit=false;((RectTransform)bar.transform).anchoredPosition=restingPosition;}
     }
 }

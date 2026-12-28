@@ -1,12 +1,13 @@
 using UnityEngine;
 
+public enum CampPrompt { Hidden, Walking, Merchant, Gate, GateOpening }
+
 public class CampHub : MonoBehaviour
 {
     public CampaignCatalog campaign;
     public Rigidbody2D avatar;
     public Animator animator;
     public Transform shop, gate;
-    public AudioSource music, sound;
     public CampArtistWorld artistWorld;
     public bool useInteractionAreas;
     public Rect shopArea, gateArea;
@@ -14,10 +15,10 @@ public class CampHub : MonoBehaviour
     private CampHubUI ui;
     private bool gateActivating;
     private Vector2 facing = Vector2.down;
+    private void Awake() => facing = initialFacing;
     private void Start()
     {
         Time.timeScale = 1f; ui = GetComponent<CampHubUI>();
-        facing = initialFacing;
         PlayerProfile.ApplyDisplay(PlayerProfile.Current.fullscreen);
         if (animator != null) animator.SetInteger("WeaponType", 0);
         ApplyAudio();
@@ -28,7 +29,7 @@ public class CampHub : MonoBehaviour
         if (!guideOpen && Input.GetKeyDown(KeyCode.Escape))
         {
             if (gateActivating) { gateActivating = false; artistWorld.CancelPortal(); }
-            else if (ui.Open) ui.Close(); else ui.ShowSettings();
+            else if (ui.Open) ui.Close(); else ui.ShowMainMenu();
         }
         bool blocked = ui.Open || guideOpen || gateActivating;
         Vector2 input = blocked ? Vector2.zero : new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical")).normalized;
@@ -41,7 +42,7 @@ public class CampHub : MonoBehaviour
         bool nearShop = useInteractionAreas ? shopArea.Contains(avatar.position) : shopDistance <= 1.8f && shopDistance <= gateDistance;
         bool nearGate = !nearShop && (useInteractionAreas ? gateArea.Contains(avatar.position) : gateDistance <= 1.8f);
         if (artistWorld != null) artistWorld.MerchantNearby(nearShop);
-        ui.SetPrompt(ui.Open || guideOpen ? "" : gateActivating ? "THE GATE IS OPENING...  |  ESC CANCEL" : nearShop ? "E  -  TALK TO THE CAMP MERCHANT" : nearGate ? "E  -  CHOOSE YOUR DESTINATION" : "WASD  MOVE   |   E  INTERACT   |   H  GUIDE   |   ESC  SETTINGS");
+        ui.SetPrompt(ui.Open || guideOpen ? CampPrompt.Hidden : gateActivating ? CampPrompt.GateOpening : nearShop ? CampPrompt.Merchant : nearGate ? CampPrompt.Gate : CampPrompt.Walking);
         if (!blocked && Input.GetKeyDown(KeyCode.E))
         {
             if (nearShop) ui.ShowShop();
@@ -57,12 +58,11 @@ public class CampHub : MonoBehaviour
         if (avatar == null || ui == null) return;
         avatar.linearVelocity = ui.Open || HowToPlayGuideUI.IsOpen || gateActivating ? Vector2.zero : new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical")).normalized * 3.3f;
     }
+    /// <summary>Puts the heroine somewhere for a menu picture.</summary>
+    public void Stand(Vector2 position, Vector2 direction) { avatar.position = position; avatar.transform.position = position; facing = direction; }
     public void ApplyAudio()
     {
-        var profile = PlayerProfile.Current; AudioListener.volume = profile.masterVolume;
+        var profile = PlayerProfile.Current;
         PlayerProfile.ApplyAudio(profile.masterVolume, profile.musicVolume, profile.sfxVolume);
-        if (music != null) music.volume = profile.musicVolume;
-        if (sound != null) sound.volume = profile.sfxVolume;
     }
-    public void PurchaseSound() { if (sound != null && campaign.purchaseSound != null) sound.PlayOneShot(campaign.purchaseSound); }
 }

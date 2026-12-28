@@ -34,7 +34,7 @@ PICKUP RADIUS	BÁN KÍNH NHẶT
 STARTING MANA	MANA KHỞI ĐẦU
 DAMAGE	SÁT THƯƠNG
 RELOAD TIME	THỜI GIAN NẠP
-DASH COOLDOWN	HỒI CHIÊU LƯỚT
+DASH LANCE COOLDOWN	HỒI LƯỚT GIÁO
 RANK	CẤP
 NOW	HIỆN TẠI
 NEXT	TIẾP THEO
@@ -58,6 +58,10 @@ VENOM HOLLOW	HỐC ĐỘC
 FROZEN BASTION	PHÁO ĐÀI BĂNG
 ECLIPSE SANCTUM	ĐỀN NHẬT THỰC
 Learn the hunt. Break the Mire Warden.	Làm quen cuộc săn. Đánh bại Mire Warden.
+Learn the hunt.\nBreak the Mire Warden.	Làm quen cuộc săn.\nĐánh bại Mire Warden.
+Avoid venom pools.\nControl the brood.	Tránh vũng độc.\nKhống chế bầy con.
+Read returning blades.\nEscape the ice ring.	Né lưỡi đao quay về.\nThoát vòng băng.
+Dodge the constellation.\nSurvive totality.	Né trận sao.\nSống sót qua nhật thực.
 Avoid venom pools. Control the brood.	Tránh vũng độc. Khống chế bầy con.
 Read returning blades. Escape the ice ring.	Né lưỡi đao quay về. Thoát vòng băng.
 Dodge the constellation. Survive totality.	Né trận sao. Sống sót qua nhật thực.
@@ -102,7 +106,7 @@ CAMP UPGRADES	NÂNG CẤP TẠI TRẠI
 THE MIRE WARDEN	MIRE WARDEN
 PREPARE FOR THE WARDEN	CHUẨN BỊ ĐỐI ĐẦU HỘ VỆ
 WARDEN IN	BOSS XUẤT HIỆN SAU
-BOSS FIGHT	CHIẾN ĐẤU VỚI BOSS
+BOSS FIGHT	ĐÁNH BOSS
 SURVIVE	SỐNG SÓT
 THE WARDEN APPROACHES	BOSS ĐANG ĐẾN
 ENRAGED	CUỒNG NỘ
@@ -119,14 +123,10 @@ CHARGING	ĐANG LAO TỚI
 SLAM	ĐẬP ĐẤT
 AWAKENING READY	THỨC TỈNH SẴN SÀNG
 AWAKENING ACTIVE	ĐANG THỨC TỈNH
-GUN MARKS > SPEAR BURSTS	SÚNG ĐÁNH DẤU > GIÁO KÍCH NỔ
 MARKED	ĐÃ ĐÁNH DẤU
 GUARD ACTIVE	ĐANG CÓ LÁ CHẮN
 GUARD READY	LÁ CHẮN SẴN SÀNG
 GUARD	LÁ CHẮN
-RMB SPEAR READY	CHUỘT PHẢI: GIÁO SẴN SÀNG
-RMB SPEAR	CHUỘT PHẢI: GIÁO
-THRUSTING	ĐANG ĐÂM
 SNOW	TUYẾT
 BLIZZARD	BÃO TUYẾT
 GRAVITY	TRỌNG LỰC
@@ -153,7 +153,6 @@ Reward:	Thưởng:
 LEFT	CÒN LẠI
 HUNTING	ĐANG SĂN
 Dodge the red pulse, then strike.	Né xung đỏ, rồi phản công.
-E - CLAIM SUPPLIES	E - NHẬN TIẾP TẾ
 MOVE TO CACHE	ĐẾN RƯƠNG TIẾP TẾ
 Supplies expire if left behind.	Tiếp tế sẽ biến mất nếu không nhận kịp.
 MANA	MANA
@@ -176,9 +175,9 @@ Add 50 lightning damage	Tăng 50 sát thương sét
 Chain Lightning	Sét Lan Truyền
 Each lightning strike jumps to up to 2 more enemies within 2.5 units. Each enemy is hit once per cast.	Mỗi tia sét lan sang tối đa 2 địch trong 2,5 đơn vị. Mỗi địch chỉ trúng một lần mỗi lượt sét.
 Echo Lance	Thương Vọng Âm
-Thrust damage 60 > 80. Marked targets still detonate and grant guard. Cooldown 3s.	Sát thương đâm 60 > 80. Kích nổ địch bị đánh dấu và nhận lá chắn. Hồi chiêu 3 giây.
+Dash Lance damage 60 > 80. Dash through marked enemies to detonate them and gain a Guard.	Sát thương lướt giáo 60 > 80. Lao xuyên địch bị đánh dấu để kích nổ và nhận Khiên.
 Long Lance: reach 3 > 4.5 units; damage 80 > 90.	Trường Thương: tầm đâm 3 > 4,5 đơn vị; sát thương 80 > 90.
-Triple Lance: three piercing rays. Each enemy takes one hit per cast. Damage 90 > 100.	Tam Thương: ba mũi đâm xuyên. Mỗi địch trúng một lần mỗi đòn. Sát thương 90 > 100.
+Triple Lance: three piercing rays. Each enemy takes one hit per dash. Damage 90 > 100.	Tam Thương: ba mũi đâm xuyên. Mỗi địch trúng một lần mỗi lượt lướt. Sát thương 90 > 100.
 Grand Lance: reach 4.5 > 6 units, wider thrusts. Damage 100 > 110.	Đại Thương: tầm đâm 4,5 > 6 đơn vị, mũi đâm rộng hơn. Sát thương 100 > 110.
 Sky Lance: every 3 successful thrusts summon a lance from above for 140 area damage. Thrust damage 110 > 120.	Thiên Thương: mỗi 3 đòn đâm trúng triệu hồi giáo từ trời, gây 140 sát thương vùng. Sát thương đâm 110 > 120.
 Snow Spirit	Tinh Linh Tuyết
@@ -205,9 +204,8 @@ project packs	đã nhập vào dự án
 Source inventory:	Danh sách nguồn:
 Build your skills through 3 minutes of waves.	Nâng kỹ năng qua 3 phút chống các đợt địch.
 Defeat the Mire Warden to finish the run.	Hạ Mire Warden để hoàn thành lượt chơi.
-LMB - Gun     RMB - Spear	Chuột trái - Súng     Chuột phải - Giáo
-WASD - Move   Space - Dash	WASD - Di chuyển   Space - Lướt
-Z - Sprint    R - Awakening	Z - Chạy nhanh    R - Thức tỉnh
+WASD - Move   Space - Dash lance	WASD - Di chuyển   Space - Lướt giáo
+R - Awakening   H - Guide	R - Thức tỉnh   H - Cẩm nang
 Earn gold after runs.	Nhận vàng sau mỗi lượt chơi.
 Camp upgrades stay with you.	Nâng cấp tại trại được giữ vĩnh viễn.
 +5 maximum health per rank.	+5 máu tối đa mỗi cấp.
@@ -246,3 +244,183 @@ Epic	Sử thi
 Legendary	Huyền thoại
 HOW TO PLAY	HƯỚNG DẪN CHƠI
 WASD  MOVE   |   E  INTERACT   |   H  GUIDE   |   ESC  SETTINGS	WASD  DI CHUYỂN   |   E  TƯƠNG TÁC   |   H  HƯỚNG DẪN   |   ESC  CÀI ĐẶT
+BOSS IN	BOSS SAU
+THE BOSS APPROACHES	BOSS ĐANG ĐẾN
+PREPARE FOR THE BOSS	CHUẨN BỊ ĐỐI ĐẦU BOSS
+LEVEL REACHED	CẤP ĐẠT ĐƯỢC
+DAMAGE DEALT	SÁT THƯƠNG
+DAMAGE TAKEN	MÁU ĐÃ MẤT
+REPLAY TUTORIAL	XEM LẠI HƯỚNG DẪN
+TUTORIAL TIPS WILL SHOW AGAIN	HƯỚNG DẪN SẼ HIỆN LẠI Ở LƯỢT SAU
+CONTROLS: SIMPLE (AUTO-AIM)	ĐIỀU KHIỂN: ĐƠN GIẢN (TỰ NGẮM)
+CONTROLS: CLASSIC (MOUSE AIM)	ĐIỀU KHIỂN: CỔ ĐIỂN (NGẮM CHUỘT)
+SURGE - ENEMIES FROM ALL SIDES	QUÁI ÀO TỚI TỪ MỌI PHÍA
+Raw Power	Sức Mạnh
+All your attacks deal <color=#FFD36B>10%</color> more damage.	Mọi đòn đánh gây thêm <color=#FFD36B>10%</color> sát thương.
+All your attacks get stronger: 10% to <color=#FFD36B>30%</color> more damage.	Mọi đòn đánh mạnh hơn: từ thêm 10% lên thêm <color=#FFD36B>30%</color> sát thương.
+All your attacks get stronger: 30% to <color=#FFD36B>60%</color> more damage.	Mọi đòn đánh mạnh hơn: từ thêm 30% lên thêm <color=#FFD36B>60%</color> sát thương.
+All your attacks get stronger: 60% to <color=#FFD36B>100%</color> more damage.	Mọi đòn đánh mạnh hơn: từ thêm 60% lên thêm <color=#FFD36B>100%</color> sát thương.
+All your attacks get stronger: 100% to <color=#FFD36B>150%</color> more damage.	Mọi đòn đánh mạnh hơn: từ thêm 100% lên thêm <color=#FFD36B>150%</color> sát thương.
+Your gun fires <color=#FFD36B>15%</color> faster.	Súng bắn nhanh hơn <color=#FFD36B>15%</color>.
+Your gun fires even faster: 15% to <color=#FFD36B>30%</color>.	Súng bắn nhanh hơn nữa: từ 15% lên <color=#FFD36B>30%</color>.
+Your gun fires even faster: 30% to <color=#FFD36B>50%</color>.	Súng bắn nhanh hơn nữa: từ 30% lên <color=#FFD36B>50%</color>.
+Your gun fires even faster: 50% to <color=#FFD36B>70%</color>.	Súng bắn nhanh hơn nữa: từ 50% lên <color=#FFD36B>70%</color>.
+Your gun fires even faster: 70% to <color=#FFD36B>90%</color>.	Súng bắn nhanh hơn nữa: từ 70% lên <color=#FFD36B>90%</color>.
+You move <color=#FFD36B>10%</color> faster.	Bạn di chuyển nhanh hơn <color=#FFD36B>10%</color>.
+You move even faster: 10% to <color=#FFD36B>30%</color>.	Bạn di chuyển nhanh hơn nữa: từ 10% lên <color=#FFD36B>30%</color>.
+You move even faster: 30% to <color=#FFD36B>50%</color>.	Bạn di chuyển nhanh hơn nữa: từ 30% lên <color=#FFD36B>50%</color>.
+You move even faster: 50% to <color=#FFD36B>70%</color>.	Bạn di chuyển nhanh hơn nữa: từ 50% lên <color=#FFD36B>70%</color>.
+You move even faster: 70% to <color=#FFD36B>100%</color>.	Bạn di chuyển nhanh hơn nữa: từ 70% lên <color=#FFD36B>100%</color>.
+<color=#FFD36B>A fire orb</color> circles you and hits enemies it touches.	<color=#FFD36B>Một cầu lửa</color> bay quanh bạn và đánh quái nó chạm vào.
+<color=#FFD36B>2 fire orbs</color> circle you.	<color=#FFD36B>2 cầu lửa</color> bay quanh bạn.
+<color=#FFD36B>3 fire orbs</color> circle you and set enemies on fire.	<color=#FFD36B>3 cầu lửa</color> bay quanh bạn và làm quái bốc cháy.
+<color=#FFD36B>4 fire orbs</color> circle you.	<color=#FFD36B>4 cầu lửa</color> bay quanh bạn.
+5 sun orbs circle you and build up to a <color=#FFD36B>huge explosion</color>.	5 mặt trời nhỏ bay quanh bạn, tích đủ sẽ tạo <color=#FFD36B>vụ nổ lớn</color>.
+Lightning strikes an enemy every <color=#FFD36B>3 seconds</color>.	Cứ <color=#FFD36B>3 giây</color>, sét đánh một con quái.
+Lightning strikes more often: every <color=#FFD36B>2 seconds</color>.	Sét đánh dồn dập hơn: cứ <color=#FFD36B>2 giây</color> một lần.
+Lightning strikes <color=#FFD36B>2 enemies</color> at once.	Sét đánh <color=#FFD36B>2 con quái</color> cùng lúc.
+Lightning deals <color=#FFD36B>50%</color> more damage.	Sét gây thêm <color=#FFD36B>50%</color> sát thương.
+Each bolt jumps on to <color=#FFD36B>2 more enemies</color>.	Mỗi tia sét lan sang <color=#FFD36B>2 con quái nữa</color>.
+A snow spirit blows cold wind that <color=#FFD36B>slows or freezes</color> enemies.	Tinh linh tuyết thổi gió lạnh làm quái <color=#FFD36B>chậm lại hoặc đóng băng</color>.
+The cold wind reaches <color=#FFD36B>50%</color> farther and comes more often.	Gió lạnh thổi xa hơn <color=#FFD36B>50%</color> và thường xuyên hơn.
+The spirit blows <color=#FFD36B>2 winds</color> at once.	Tinh linh thổi <color=#FFD36B>2 luồng gió</color> cùng lúc.
+The wind covers a <color=#FFD36B>much wider area</color> and freezes for longer.	Gió phủ <color=#FFD36B>vùng rộng hơn nhiều</color> và đóng băng lâu hơn.
+Every 3rd wind becomes a <color=#FFD36B>blizzard</color>.	Cứ 3 lần thổi gió lại tạo một <color=#FFD36B>trận bão tuyết</color>.
+Every 10 seconds, a vortex <color=#FFD36B>pulls enemies together</color>.	Cứ 10 giây, một vòng xoáy <color=#FFD36B>hút quái lại gần nhau</color>.
+The vortex appears every <color=#FFD36B>8 seconds</color>.	Vòng xoáy xuất hiện mỗi <color=#FFD36B>8 giây</color>.
+The vortex lasts <color=#FFD36B>3 seconds</color>.	Vòng xoáy kéo dài <color=#FFD36B>3 giây</color>.
+The vortex pulls <color=#FFD36B>50%</color> harder.	Vòng xoáy hút mạnh hơn <color=#FFD36B>50%</color>.
+The vortex ends in a <color=#FFD36B>huge blast</color>.	Vòng xoáy kết thúc bằng một <color=#FFD36B>vụ nổ lớn</color>.
+Your dash deals <color=#FFD36B>33%</color> more damage.	Cú lướt giáo gây thêm <color=#FFD36B>33%</color> sát thương.
+Your dash thrust reaches <color=#FFD36B>50%</color> farther.	Cú đâm khi lướt vươn xa hơn <color=#FFD36B>50%</color>.
+Your dash thrusts <color=#FFD36B>3 lances</color> at once.	Khi lướt, bạn đâm <color=#FFD36B>3 ngọn giáo</color> cùng lúc.
+Your dash thrust reaches <color=#FFD36B>twice as far</color> as at the start.	Cú đâm khi lướt vươn xa <color=#FFD36B>gấp đôi</color> ban đầu.
+Every 3rd dash that hits calls a <color=#FFD36B>giant lance</color> from the sky.	Cứ 3 cú lướt trúng quái lại gọi <color=#FFD36B>ngọn giáo khổng lồ</color> từ trời xuống.
+Pin Shot	Đạn Ghim
+Bullets stick to enemies and <color=#FFD36B>explode</color> when you reload. Replaces your current bullets.	Đạn ghim vào quái và <color=#FFD36B>phát nổ</color> khi bạn nạp đạn. Thay loại đạn đang dùng.
+Return Shot	Đạn Hồi
+Bullets pass through enemies and <color=#FFD36B>fly back</color> to hit again. Replaces your current bullets.	Đạn xuyên qua quái rồi <color=#FFD36B>bay ngược về</color> đánh thêm lần nữa. Thay loại đạn đang dùng.
+Toughness	Dẻo Dai
+Your maximum health rises by <color=#FFD36B>8</color> and you heal a little.	Máu tối đa tăng <color=#FFD36B>8</color> và bạn hồi lại một ít máu.
+NEW	MỚI
+EVOLVES	TIẾN HÓA
+MAX	TỐI ĐA
+COMBO: lightning links pinned enemies	COMBO: sét nối các quái bị ghim
+COMBO: the vortex burns enemies	COMBO: vòng xoáy thiêu cháy quái
+COMBO: fire on ice makes steam that slows enemy shots	COMBO: lửa gặp băng tạo hơi nước làm chậm đạn địch
+DAMAGE NUMBERS: ON	SỐ SÁT THƯƠNG: BẬT
+DAMAGE NUMBERS: OFF	SỐ SÁT THƯƠNG: TẮT
+# Menus
+Play	Chơi
+Camp	Trại
+Guide	Hướng dẫn
+Settings	Cài đặt
+Credits	Đội ngũ
+Quit	Thoát
+Choose	Chọn
+Select	Xác nhận
+Back	Quay lại
+Change	Thay đổi
+Section	Chuyển mục
+Choose a stage	Chọn màn
+Set out	Lên đường
+Victory reward	Thưởng chiến thắng
+Start	Bắt đầu
+Locked	Đang khóa
+The first hunt. It slams the ground: step out of the red circle.	Cuộc săn đầu tiên. Nó giậm đất rất mạnh: hãy ra khỏi vòng đỏ.
+Venom pools stay on the ground. Stop its brood early.	Vũng độc đọng lại trên đất. Diệt bầy con của nó thật sớm.
+Thrown blades fly back. Leave the ice ring before it closes.	Lưỡi băng ném ra sẽ bay ngược về. Thoát vòng băng trước khi nó khép lại.
+Stars fall in patterns. Survive the total eclipse.	Sao rơi theo hình. Hãy sống sót qua nhật thực toàn phần.
+Beat the stage before this one first.	Hãy vượt qua màn trước đã.
+Merchant	Thương nhân
+Buy	Mua
+Maxed	Tối đa
+Vitality	Sinh lực
+Gem reach	Tầm hút ngọc
+Arcane spark	Tia bí thuật
+Sharpened arms	Vũ khí sắc bén
+Quick reload	Nạp đạn nhanh
+Quickstep	Bước lướt
+Maximum health	Máu tối đa
+Gem pickup radius	Bán kính hút ngọc
+Mana at the start of a run	Mana khi vào trận
+Weapon damage	Sát thương vũ khí
+Reload time	Thời gian nạp đạn
+Dash lance cooldown	Hồi chiêu lướt giáo
+Nothing more to learn here.	Đã đạt cấp cao nhất.
+Gold still needed:	Còn thiếu vàng:
+Works from the next run.	Có hiệu lực từ trận sau.
+Upgrade saved	Đã lưu nâng cấp
+Sound	Âm thanh
+Display	Hiển thị
+Controls	Điều khiển
+Game	Trò chơi
+Master	Tổng
+Music	Nhạc nền
+Effects	Hiệu ứng
+Fullscreen	Toàn màn hình
+On	Bật
+Off	Tắt
+In a window the game runs at 1280 x 720.	Ở chế độ cửa sổ, game chạy ở 1280 x 720.
+Aiming	Ngắm bắn
+Automatic	Tự động
+Mouse	Chuột
+Automatic: the weapon finds and shoots the nearest enemy.\nMouse: aim yourself, hold left click to fire, F to reload.	Tự động: vũ khí tự tìm và bắn kẻ địch gần nhất.\nChuột: tự ngắm, giữ chuột trái để bắn, F để nạp đạn.
+Language	Ngôn ngữ
+Damage numbers	Số sát thương
+Replay the tutorial	Xem lại hướng dẫn đầu game
+The tips will show again in your next run.	Các mẹo sẽ hiện lại ở trận sau.
+Move	Di chuyển
+Dash lance	Lướt giáo
+Awakening, with full mana	Thức tỉnh, khi đầy mana
+Pause	Tạm dừng
+Menu	Menu
+Talk to the merchant	Nói chuyện với thương nhân
+Close the gate	Đóng cổng
+Leave the game?	Thoát game?
+Gold and upgrades are already saved.	Vàng và nâng cấp đã được lưu.
+Stay	Ở lại
+Start over?	Chơi lại từ đầu?
+This run ends here and pays no gold.	Trận này sẽ kết thúc và không nhận vàng.
+Restart	Chơi lại
+Leave this run?	Rời trận này?
+Leave	Rời trận
+Resume	Tiếp tục
+Back to camp	Về trại
+Paused	Tạm dừng
+This run	Trận này
+HP	Máu
+Time	Thời gian
+Level	Cấp
+No skills yet.	Chưa có kỹ năng nào.
+Victory	Chiến thắng
+Defeated	Gục ngã
+The boss has fallen. The road goes on.	Boss đã bị hạ. Hành trình tiếp tục.
+The gold you earned is yours. Spend it at camp and come back stronger.	Vàng kiếm được vẫn là của bạn. Về trại nâng cấp rồi quay lại mạnh hơn.
+Enemies	Kẻ địch đã hạ
+Gold earned	Vàng nhận được
+Skills used	Kỹ năng đã dùng
+Play again	Chơi lại
+Save again	Lưu lại
+Save the reward before leaving.	Hãy lưu phần thưởng trước khi rời màn hình này.
+Campaign complete. All four bosses have fallen.	Hoàn thành chiến dịch. Bạn đã hạ cả bốn boss.
+Next stage unlocked. Continue or upgrade at camp.	Đã mở màn tiếp theo. Đi tiếp hoặc về trại nâng cấp.
+Reward saved	Đã lưu phần thưởng
+Next stage	Màn tiếp theo
+The reward is not saved yet.	Phần thưởng chưa được lưu.
+Move and shoot	Di chuyển và bắn
+Keep moving. The weapon finds the nearest enemy and fires by itself.	Hãy luôn di chuyển. Vũ khí tự tìm kẻ địch gần nhất và tự bắn.
+Dash through a marked enemy to blow the mark up. Nothing can hurt you during the dash.	Lướt xuyên kẻ địch có dấu ấn để kích nổ. Khi đang lướt, không gì làm bạn bị thương.
+Grow stronger	Mạnh lên từng cấp
+Gems raise your level: pick one of three cards. When mana is full, start the Awakening.	Nhặt ngọc để lên cấp và chọn một trong ba thẻ. Khi đầy mana, hãy Thức tỉnh.
+Red means danger	Màu đỏ là nguy hiểm
+Leave the red area before it fills. The boss arrives after three minutes.	Ra khỏi vùng đỏ trước khi nó đầy. Boss xuất hiện sau ba phút.
+Back at camp	Trở về trại
+Every finished run pays gold. The merchant turns it into upgrades that stay.	Mỗi trận hoàn thành đều có vàng. Thương nhân đổi vàng lấy nâng cấp vĩnh viễn.
+Next	Tiếp
+Got it	Đã hiểu
+Turn the page	Lật trang
+Close	Đóng
+Locked. Beat Mire Warden to open the way.	Đang khóa. Hạ Mire Warden để mở đường.
+Locked. Beat Blight Matriarch to open the way.	Đang khóa. Hạ Blight Matriarch để mở đường.
+Locked. Beat Rime Bastion to open the way.	Đang khóa. Hạ Rime Bastion để mở đường.

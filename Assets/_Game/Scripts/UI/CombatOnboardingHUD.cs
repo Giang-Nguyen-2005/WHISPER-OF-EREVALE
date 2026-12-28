@@ -6,7 +6,7 @@ using UnityEngine.UI;
 /// <summary>
 /// Layer 2 Player Guide: Lightweight, non-blocking first-run combat checklist.
 /// Appears in the top-right corner during the player's first combat run only,
-/// auto-ticks 3 core actions (LMB Mark, RMB Detonate/Guard, Q Ammo or Space Dash),
+/// auto-ticks 3 core actions (move, dash through a marked enemy, pick up a gem and choose a card),
 /// then saves tutorialDone = true to PlayerProfile and fades out cleanly.
 /// </summary>
 public class CombatOnboardingHUD : MonoBehaviour
@@ -26,15 +26,28 @@ public class CombatOnboardingHUD : MonoBehaviour
     private TextMeshProUGUI hintLabel;
 
     private VongAmCombat vongAm;
-    private PlayerMovement movement;
-    private bool stepMarkDone;
-    private bool stepDetonateDone;
-    private bool stepMoveTechDone;
+    private ExperienceManager experience;
+    private InputHandler input;
+    private bool stepMoveDone;
+    private bool stepDashDone;
+    private bool stepCardDone;
+    // Totals seen when the checklist starts, so earlier progress in this run does not tick a step.
+    private int startDetonations = -1, startLevel = -1;
     private bool completed;
     private float completedAt;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetSession() => instance = null;
+
+    /// <summary>Called by Settings > Replay tutorial so the checklist starts from step one.</summary>
+    public static void ResetProgress()
+    {
+        if (instance == null) return;
+        instance.stepMoveDone = instance.stepDashDone = instance.stepCardDone = false;
+        instance.startDetonations = instance.startLevel = -1;
+        instance.completed = false;
+        if (instance.canvasRoot != null) instance.canvasRoot.SetActive(false);
+    }
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
     private static void Bootstrap()
@@ -65,7 +78,9 @@ public class CombatOnboardingHUD : MonoBehaviour
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
         vongAm = null;
-        movement = null;
+        experience = null;
+        input = null;
+        startDetonations = startLevel = -1;
         if (canvasRoot != null) canvasRoot.SetActive(false);
     }
 
@@ -77,7 +92,7 @@ public class CombatOnboardingHUD : MonoBehaviour
             return;
         }
 
-        if (GameManager.Instance == null || GameManager.Instance.State != RunState.Playing || HowToPlayGuideUI.IsOpen)
+        if (GameManager.Instance == null || GameManager.Instance.State != RunState.Playing || HowToPlayGuideUI.IsOpen || BossTime)
         {
             if (canvasRoot != null && canvasRoot.activeSelf) canvasRoot.SetActive(false);
             return;
@@ -106,33 +121,36 @@ public class CombatOnboardingHUD : MonoBehaviour
         }
 
         if (vongAm == null) vongAm = FindFirstObjectByType<VongAmCombat>();
-        if (movement == null) movement = FindFirstObjectByType<PlayerMovement>();
+        if (experience == null) experience = FindFirstObjectByType<ExperienceManager>();
+        if (input == null) input = FindFirstObjectByType<InputHandler>();
+        if (startDetonations < 0 && vongAm != null) startDetonations = vongAm.Detonations;
+        if (startLevel < 0 && experience != null) startLevel = experience.currentLevel;
 
         bool changed = false;
 
-        if (!stepMarkDone && vongAm != null && vongAm.MarkedEnemyCount > 0)
+        if (!stepMoveDone && input != null && input.moveInput.sqrMagnitude > 0f)
         {
-            stepMarkDone = true;
+            stepMoveDone = true;
             changed = true;
         }
 
-        if (!stepDetonateDone && vongAm != null && vongAm.IsGuardActive)
+        if (!stepDashDone && vongAm != null && vongAm.Detonations > startDetonations)
         {
-            stepMarkDone = true;
-            stepDetonateDone = true;
+            stepDashDone = true;
             changed = true;
         }
 
-        if (!stepMoveTechDone && (Input.GetKeyDown(KeyCode.Q) || Input.GetKeyDown(KeyCode.Space) || (movement != null && movement.isDashing)))
+        // Back in the Playing state with a higher level: the card for it has been chosen.
+        if (!stepCardDone && experience != null && experience.currentLevel > startLevel)
         {
-            stepMoveTechDone = true;
+            stepCardDone = true;
             changed = true;
         }
 
         if (changed)
         {
             RefreshText();
-            if (stepMarkDone && stepDetonateDone && stepMoveTechDone)
+            if (stepMoveDone && stepDashDone && stepCardDone)
             {
                 completed = true;
                 completedAt = Time.unscaledTime;
@@ -141,6 +159,9 @@ public class CombatOnboardingHUD : MonoBehaviour
             }
         }
     }
+
+    // The boss fight needs the whole screen; unfinished steps come back in the next run.
+    private static bool BossTime => GameManager.Instance.RequiresBossVictory && GameManager.Instance.RemainingTime <= 0f;
 
     private void EnsureUI()
     {
@@ -163,34 +184,21 @@ public class CombatOnboardingHUD : MonoBehaviour
         var rect = (RectTransform)panelGo.transform;
         rect.anchorMin = rect.anchorMax = new Vector2(1f, 1f);
         rect.pivot = new Vector2(1f, 1f);
-        rect.anchoredPosition = new Vector2(-18f, -86f);
-        rect.sizeDelta = new Vector2(310f, 148f);
+        rect.anchoredPosition = new Vector2(-16f, -96f); // Below the kill combo badge.
+        rect.sizeDelta = new Vector2(316f, 136f);
 
         var bg = panelGo.GetComponent<Image>();
-        bg.color = BgColor;
+        var kit = GothicUIKit.Load(); bg.sprite = kit != null ? kit.pill : null; bg.type = Image.Type.Sliced; bg.color = kit != null ? Color.white : BgColor;
         bg.raycastTarget = false;
         group = panelGo.GetComponent<CanvasGroup>();
         group.blocksRaycasts = false;
         group.interactable = false;
 
-        // Gold top border accent
-        var accent = new GameObject("Accent", typeof(RectTransform), typeof(Image));
-        accent.transform.SetParent(panelGo.transform, false);
-        var accentRect = (RectTransform)accent.transform;
-        accentRect.anchorMin = new Vector2(0f, 1f);
-        accentRect.anchorMax = new Vector2(1f, 1f);
-        accentRect.pivot = new Vector2(0.5f, 1f);
-        accentRect.anchoredPosition = Vector2.zero;
-        accentRect.sizeDelta = new Vector2(0f, 3f);
-        var accentImg = accent.GetComponent<Image>();
-        accentImg.color = BorderColor;
-        accentImg.raycastTarget = false;
-
-        titleLabel = MakeLine("Title", panelGo.transform, -14f, 15, Gold, FontStyles.Bold);
-        stepLabels[0] = MakeLine("Step 1", panelGo.transform, -42f, 13.5f, PendingColor, FontStyles.Normal);
-        stepLabels[1] = MakeLine("Step 2", panelGo.transform, -68f, 13.5f, PendingColor, FontStyles.Normal);
-        stepLabels[2] = MakeLine("Step 3", panelGo.transform, -94f, 13.5f, PendingColor, FontStyles.Normal);
-        hintLabel = MakeLine("Hint", panelGo.transform, -124f, 12.5f, HintColor, FontStyles.Italic);
+        titleLabel = MakeLine("Title", panelGo.transform, -10f, 16f, Gold, FontStyles.Normal);
+        stepLabels[0] = MakeLine("Step 1", panelGo.transform, -36f, 16f, PendingColor, FontStyles.Normal);
+        stepLabels[1] = MakeLine("Step 2", panelGo.transform, -58f, 16f, PendingColor, FontStyles.Normal);
+        stepLabels[2] = MakeLine("Step 3", panelGo.transform, -80f, 16f, PendingColor, FontStyles.Normal);
+        hintLabel = MakeLine("Hint", panelGo.transform, -106f, 16f, HintColor, FontStyles.Normal);
 
         canvasRoot.SetActive(false);
     }
@@ -204,12 +212,12 @@ public class CombatOnboardingHUD : MonoBehaviour
         rect.anchorMax = new Vector2(1f, 1f);
         rect.pivot = new Vector2(0.5f, 1f);
         rect.anchoredPosition = new Vector2(0f, yFromTop);
-        rect.sizeDelta = new Vector2(-24f, 24f);
+        rect.sizeDelta = new Vector2(-24f, 20f);
 
         var label = go.GetComponent<TextMeshProUGUI>();
         label.font = ResolveFont();
         label.fontSize = fontSize;
-        label.fontStyle = style;
+        label.fontStyle = style; label.enableAutoSizing = true; label.fontSizeMin = 11f; label.fontSizeMax = fontSize; label.textWrappingMode = TextWrappingModes.NoWrap;
         label.color = color;
         label.alignment = TextAlignmentOptions.MidlineLeft;
         label.raycastTarget = false;
@@ -236,27 +244,19 @@ public class CombatOnboardingHUD : MonoBehaviour
         titleLabel.color = completed ? DoneColor : Gold;
 
         string[] texts = vi
-            ? new[]
-            {
-                (stepMarkDone ? "[✓] " : "[ ] ") + "Bắn [LMB] gắn Ấn Vọng Âm",
-                (stepDetonateDone ? "[✓] " : "[ ] ") + "Đâm thương [RMB] nổ Ấn + Khiên",
-                (stepMoveTechDone ? "[✓] " : "[ ] ") + "Đổi đạn [Q] hoặc Lướt [Space]"
-            }
-            : new[]
-            {
-                (stepMarkDone ? "[✓] " : "[ ] ") + "Shoot [LMB] to apply Echo Mark",
-                (stepDetonateDone ? "[✓] " : "[ ] ") + "Spear [RMB] to detonate + Guard",
-                (stepMoveTechDone ? "[✓] " : "[ ] ") + "Switch Ammo [Q] or Dash [Space]"
-            };
+            ? new[] { "Di chuyển bằng [WASD]", "Nhấn [Space] lao xuyên quái có Ấn", "Nhặt ngọc, lên cấp và chọn thẻ" }
+            : new[] { "Move with [WASD]", "Press [Space] through a marked enemy", "Pick up gems, then choose a card" };
 
-        bool[] states = { stepMarkDone, stepDetonateDone, stepMoveTechDone };
+        bool[] states = { stepMoveDone, stepDashDone, stepCardDone };
         for (int i = 0; i < 3; i++)
         {
             stepLabels[i].font = font;
-            stepLabels[i].text = texts[i];
+            stepLabels[i].text = (states[i] ? "[x] " : "[ ] ") + texts[i];
             stepLabels[i].color = states[i] ? DoneColor : PendingColor;
         }
 
-        hintLabel.text = vi ? "Nhấn [H] mở Cẩm Nang bất cứ lúc nào" : "Press [H] anytime for Full Guide";
+        hintLabel.text = PlayerProfile.SimpleControls
+            ? (vi ? "Súng tự bắn và gắn Ấn. [H] mở Cẩm Nang" : "The gun fires and marks by itself. [H] Guide")
+            : (vi ? "Giữ chuột trái để bắn và gắn Ấn. [H] Cẩm Nang" : "Hold left click to fire and mark. [H] Guide");
     }
 }

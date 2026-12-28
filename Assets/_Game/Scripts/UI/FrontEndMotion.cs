@@ -15,7 +15,7 @@ public class FrontEndMotion : MonoBehaviour
     private IEnumerator Animate(bool opening, Action finished)
     {
         group.blocksRaycasts = false;
-        group.interactable = false;
+        group.interactable = opening; // so buttons do not open in their disabled look; clicks are blocked above
         float time = 0f, duration = opening ? 0.18f : 0.12f;
         while (time < duration)
         {
@@ -40,9 +40,11 @@ public class FrontEndButtonMotion : MonoBehaviour, IPointerEnterHandler, IPointe
     private Vector2 origin;
     private bool hover, pressed;
     private void Awake() { rect = (RectTransform)transform; origin = rect.anchoredPosition; button = GetComponent<Button>(); }
+    /// <summary>Moves the button for good; setting only its position would be undone by the hover motion.</summary>
+    public void MoveTo(Vector2 position) { ((RectTransform)transform).anchoredPosition = origin = position; }
     private void Update()
     {
-        float offset = button.interactable ? pressed ? -2f : hover ? 1f : 0f : 0f;
+        float offset = button.interactable ? pressed ? -2f * GothicUIKit.UnitsPerPixel : hover ? GothicUIKit.UnitsPerPixel : 0f : 0f;
         rect.anchoredPosition = Vector2.Lerp(rect.anchoredPosition, origin + Vector2.up * offset, 1f - Mathf.Exp(-25f * Time.unscaledDeltaTime));
     }
     public void OnPointerEnter(PointerEventData _) => hover = true;

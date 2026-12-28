@@ -18,7 +18,7 @@ public static class GameLocalization
     public static event Action Changed;
     public static bool IsVietnamese => PlayerProfile.Current.language != "en";
     public static string LanguageLabel => IsVietnamese ? "LANGUAGE: VIETNAMESE" : "LANGUAGE: ENGLISH";
-    public static TMP_FontAsset VietnameseFont => font != null ? font : (font = Resources.Load<TMP_FontAsset>("UI/BilingualFont"));
+    public static TMP_FontAsset VietnameseFont => font != null ? font : (font = Resources.Load<TMP_FontAsset>("UI/PixelFont"));
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetSession() { Changed = null; observedLanguage = null; font = null; vietnamese = null; phrases = null; }
