@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{{ PRODUCT_NAME }}}</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #0c101a; overflow: hidden; }
+    body { display: grid; place-items: center; }
+    /* The largest 16:9 picture that fits the window. */
+    canvas#game { width: min(100vw, 177.78vh); height: min(100vh, 56.25vw); display: block; outline: none; }
+    div#status { position: fixed; bottom: 12vh; width: 260px; color: #e8e2d0; font: 14px monospace; text-align: center; }
+    div#bar { height: 6px; margin-top: 8px; background: #26304a; }
+    div#fill { height: 100%; width: 0; background: #ffcc57; }
+  </style>
+</head>
+<body>
+  <canvas id="game" tabindex="-1"></canvas>
+  <div id="status"><span id="text">Loading</span><div id="bar"><div id="fill"></div></div></div>
+  <script>
+    // A browser may refuse full screen. Without this, Unity shows the refusal in an alert that stops the game.
+    addEventListener("unhandledrejection", event => {
+      if (event.reason instanceof TypeError && /fullscreen|not granted|permissions check/i.test(event.reason.message)) { event.preventDefault(); event.stopImmediatePropagation(); }
+    });
+  </script>
+  <script src="Build/{{{ LOADER_FILENAME }}}"></script>
+  <script>
+    const status = document.getElementById("status"), text = document.getElementById("text"), canvas = document.getElementById("game");
+    createUnityInstance(canvas, {
+      dataUrl: "Build/{{{ DATA_FILENAME }}}",
+      frameworkUrl: "Build/{{{ FRAMEWORK_FILENAME }}}",
+      codeUrl: "Build/{{{ CODE_FILENAME }}}",
+      streamingAssetsUrl: "StreamingAssets",
+      companyName: {{{ JSON.stringify(COMPANY_NAME) }}},
+      productName: {{{ JSON.stringify(PRODUCT_NAME) }}},
+      productVersion: {{{ JSON.stringify(PRODUCT_VERSION) }}},
+      autoSyncPersistentDataPath: true // The save reaches the browser's storage without extra code.
+    }, progress => document.getElementById("fill").style.width = 100 * progress + "%")
+      .then(() => { status.remove(); canvas.focus(); })
+      .catch(message => { text.textContent = message; });
+    // The game uses Space and the arrow keys; the page must not scroll with them.
+    addEventListener("keydown", event => { if ([" ", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].includes(event.key)) event.preventDefault(); });
+  </script>
+</body>
+</html>

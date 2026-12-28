@@ -14,7 +14,13 @@ public class MainMenuScreen : MenuScreen
     public Action Escaped;
 
     /// <summary>The first entry is the main action. Call before the screen opens for the first time.</summary>
-    public MainMenuScreen With(string text, Action action) { entries.Add((text, action)); return this; }
+    public MainMenuScreen With(string text, Action action)
+    {
+#if UNITY_WEBGL
+        if (text == "Quit") return this; // A web page is closed by its tab.
+#endif
+        entries.Add((text, action)); return this;
+    }
 
     public override bool ShowsWallet => true;
     public override (string, string)[] Hints => new[] { ("W S", "Choose"), ("Enter", "Select") };

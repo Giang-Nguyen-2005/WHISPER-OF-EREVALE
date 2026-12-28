@@ -101,7 +101,12 @@ public class CampHubUI : MonoBehaviour
         loading = true; enteredCamp = true;
         Time.timeScale = 1f; FrontEndUI.StartOnReload = false; SceneManager.LoadScene(catalog.stages[index].sceneName);
     }
-    private void AskQuit() => menus.Confirm("Leave the game?", "Gold and upgrades are already saved.", "Quit", Quit);
+    private void AskQuit()
+    {
+#if !UNITY_WEBGL
+        menus.Confirm("Leave the game?", "Gold and upgrades are already saved.", "Quit", Quit);
+#endif
+    }
     private void Quit()
     {
         settings.Draft.Flush();

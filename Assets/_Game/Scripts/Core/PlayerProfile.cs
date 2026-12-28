@@ -242,7 +242,13 @@ public static class PlayerProfile
     {
         // Captures keep the resolution given on the command line.
         if (Application.isEditor || DryRun) return;
+#if UNITY_WEBGL
+        // The page sets the canvas size; only full screen is ours to change.
+        if (Screen.fullScreen != fullscreen) Screen.fullScreen = fullscreen;
+        return;
+#else
         if (fullscreen) Screen.SetResolution(Screen.currentResolution.width, Screen.currentResolution.height, FullScreenMode.FullScreenWindow);
         else Screen.SetResolution(1280, 720, FullScreenMode.Windowed);
+#endif
     }
 }

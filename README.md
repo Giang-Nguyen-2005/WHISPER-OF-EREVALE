@@ -32,6 +32,7 @@ The gun aims and fires by itself. Mouse aim can be switched on in Settings: hold
 1. Open the folder in Unity Hub with **6000.3.10f1**.
 2. Open [CampHub](Assets/_Game/Scenes/CampHub.unity) and press Play.
 3. For a Windows build, choose **Tools > Erevale > Build Windows (Portfolio)**. The result is in `Builds/WhisperOfErevale`.
+4. For a web build, choose **Tools > Erevale > Build Web (Portfolio)**. It needs the Web module of Unity and a web server to open.
 
 Tests are in **Window > General > Test Runner > PlayMode**.
 
