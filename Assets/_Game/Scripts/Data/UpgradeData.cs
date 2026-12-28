@@ -9,6 +9,10 @@ public class UpgradeData : ScriptableObject
     public Sprite icon;
     public StatModifier modifier;
     public string requiredUpgradeID;
+    [Tooltip("Off for one-time switches such as ammo, which do not use up one of the run's build lines.")]
+    public bool countsAsLine = true;
+    [Tooltip("The last level turns the skill into something new, so its card is tagged EVOLVES.")]
+    public bool evolves;
     [Header("Level Settings")]
     public int maxLevel=5;
     public float[] valuesPerLevel =new float[5];

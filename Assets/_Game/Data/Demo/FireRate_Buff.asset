@@ -14,8 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   upgradeID: 02
   upgradeName: Rapid Fire
-  icon: {fileID: 922493419872847121, guid: c1febac88f6e920498f7c4e3bd2d6c82, type: 3}
+  icon: {fileID: 21300000, guid: f5fa8cd34a3c92d4cb0de28e54dec18a, type: 3}
   modifier: {fileID: 11400000, guid: 98e3690f0de88634e87f5f4276a69a30, type: 2}
+  requiredUpgradeID: 
+  countsAsLine: 1
+  evolves: 0
   maxLevel: 5
   valuesPerLevel:
   - 0.15
@@ -24,8 +27,8 @@ MonoBehaviour:
   - 0.2
   - 0.2
   descriptionsPerLevel:
-  - "Attack speed: +15% total"
-  - "Attack speed: +30% total"
-  - "Attack speed: +50% total"
-  - "Attack speed: +70% total"
-  - "Attack speed: +90% total"
+  - Your gun fires <color=#FFD36B>15%</color> faster.
+  - 'Your gun fires even faster: 15% to <color=#FFD36B>30%</color>.'
+  - 'Your gun fires even faster: 30% to <color=#FFD36B>50%</color>.'
+  - 'Your gun fires even faster: 50% to <color=#FFD36B>70%</color>.'
+  - 'Your gun fires even faster: 70% to <color=#FFD36B>90%</color>.'

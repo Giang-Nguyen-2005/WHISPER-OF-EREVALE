@@ -14,9 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   upgradeID: gravity_well
   upgradeName: Gravity Well
-  icon: {fileID: 1137029807, guid: e2e7817641b19134395412cf94562c93, type: 3}
+  icon: {fileID: 21300000, guid: 2689a78807219fd4e9e4ac8ac001bbec, type: 3}
   modifier: {fileID: 11400000, guid: 0d2e74040ef610046bcbe7efc8530010, type: 2}
   requiredUpgradeID: 
+  countsAsLine: 1
+  evolves: 1
   maxLevel: 5
   valuesPerLevel:
   - 1
@@ -25,8 +27,8 @@ MonoBehaviour:
   - 4
   - 5
   descriptionsPerLevel:
-  - 'Every 10s: pull enemies into a vortex for 2s, then collapse for 25 damage.'
-  - Gravity cooldown 10s > 8s.
-  - Vortex duration 2s > 3s. Gather enemies for spear and flame combos.
-  - Pull speed 1.5 > 2.3. Stronger control of the marked area.
-  - 'Singularity: collapse damage 25 > 65, with one final inward pull.'
+  - Every 10 seconds, a vortex <color=#FFD36B>pulls enemies together</color>.
+  - The vortex appears every <color=#FFD36B>8 seconds</color>.
+  - The vortex lasts <color=#FFD36B>3 seconds</color>.
+  - The vortex pulls <color=#FFD36B>50%</color> harder.
+  - The vortex ends in a <color=#FFD36B>huge blast</color>.

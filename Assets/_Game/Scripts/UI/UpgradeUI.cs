@@ -25,7 +25,8 @@ public class UpgradeUI : MonoBehaviour
         if (theme != null)
         {
             var skin = GetComponent<UpgradeCardSkin>() ?? gameObject.AddComponent<UpgradeCardSkin>();
-            levelBadgeText = skin.Apply(theme, data, nextLevel, iconImage, nameText, descriptionText, levelBadgeText);
+            string synergy = levelUpManager != null ? UpgradeSynergies.LineFor(data.upgradeID, nextLevel, levelUpManager.GetActiveLevel) : null;
+            levelBadgeText = skin.Apply(theme, data, nextLevel, iconImage, nameText, descriptionText, levelBadgeText, synergy);
         }
         else ConfigureTextLayout();
         upgradeData = data;
@@ -37,7 +38,8 @@ public class UpgradeUI : MonoBehaviour
         // Hiển thị mô tả tương ứng với Level tiếp theo
         descriptionText.text = data.GetDescriptionForLevel(nextLevel);
         
-        if (levelBadgeText != null) levelBadgeText.text = "Lv." + nextLevel;
+        // One-time cards have no levels to count.
+        if (levelBadgeText != null) levelBadgeText.text = data.maxLevel > 1 ? $"{nextLevel}/{data.maxLevel}" : "";
     }
 
     private void ConfigureTextLayout()

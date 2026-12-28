@@ -47,9 +47,9 @@ public static class AscensionImporter
         ArcaneLanceImporter.RetimePlayer(player, 5f / 30f, 16f / 30f);
 
         var spearUpgrade = ElementalSkillsImporter.MakeUpgrade("SpearAscension", "spear_ascension", "Echo Lance", ElementalSkillModifier.Skill.Spear, library.Get("SpearThrust_Long"), new[] {
-            "Thrust damage 60 > 80. Marked targets still detonate and grant guard. Cooldown 3s.",
+            "Dash Lance damage 60 > 80. Dash through marked enemies to detonate them and gain a Guard.",
             "Long Lance: reach 3 > 4.5 units; damage 80 > 90.",
-            "Triple Lance: three piercing rays. Each enemy takes one hit per cast. Damage 90 > 100.",
+            "Triple Lance: three piercing rays. Each enemy takes one hit per dash. Damage 90 > 100.",
             "Grand Lance: reach 4.5 > 6 units, wider thrusts. Damage 100 > 110.",
             "Sky Lance: every 3 successful thrusts summon a lance from above for 140 area damage. Thrust damage 110 > 120."
         });
@@ -62,14 +62,6 @@ public static class AscensionImporter
             "Ascended Wind: reach 6, cone 120 degrees; 35% freeze for 1.2s. Damage 24.",
             "Snow Queen: every 3 casts creates a 2.5s blizzard. Spear shatters frozen enemies for 25 area damage. Wind damage 28."
         });
-        var flame = AssetDatabase.LoadAssetAtPath<UpgradeData>(Data + "/FireBall_Buff.asset");
-        flame.descriptionsPerLevel = new[] {
-            "Add the first orbiting flame.", "Add a second flame.",
-            "Add a third flame. Contact burns for 2s. Gravity + Flame creates a burning vortex.",
-            "Add a fourth flame for more coverage.",
-            "Solar Ascension: five solar orbs. Hits and burning deaths charge an 80-damage burst plus scorched ground (8s minimum cooldown). Burning deaths also explode."
-        };
-        EditorUtility.SetDirty(flame);
         var levels = new SerializedObject(UnityEngine.Object.FindFirstObjectByType<LevelUpManager>());
         var list = levels.FindProperty("allUpgrades");
         if (!Enumerable.Range(0, list.arraySize).Any(i => list.GetArrayElementAtIndex(i).objectReferenceValue == spearUpgrade))

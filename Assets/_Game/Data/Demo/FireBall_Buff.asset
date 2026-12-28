@@ -14,9 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   upgradeID: 04
   upgradeName: Flame Orbit
-  icon: {fileID: -7217642359789187899, guid: d03c700aa08336e45bd778e321df60af, type: 3}
+  icon: {fileID: 21300000, guid: bcd0960d80230474f95e00fe0b1857c3, type: 3}
   modifier: {fileID: 11400000, guid: 2abcb18886fb6174c9618807ae05d91b, type: 2}
   requiredUpgradeID: 
+  countsAsLine: 1
+  evolves: 1
   maxLevel: 5
   valuesPerLevel:
   - 1
@@ -25,9 +27,8 @@ MonoBehaviour:
   - 1
   - 1
   descriptionsPerLevel:
-  - Add the first orbiting flame.
-  - Add a second flame.
-  - Add a third flame. Contact burns for 2s. Gravity + Flame creates a burning vortex.
-  - Add a fourth flame for more coverage.
-  - 'Solar Ascension: five solar orbs. Hits and burning deaths charge an 80-damage
-    burst plus scorched ground (8s minimum cooldown). Burning deaths also explode.'
+  - <color=#FFD36B>A fire orb</color> circles you and hits enemies it touches.
+  - <color=#FFD36B>2 fire orbs</color> circle you.
+  - <color=#FFD36B>3 fire orbs</color> circle you and set enemies on fire.
+  - <color=#FFD36B>4 fire orbs</color> circle you.
+  - 5 sun orbs circle you and build up to a <color=#FFD36B>huge explosion</color>.

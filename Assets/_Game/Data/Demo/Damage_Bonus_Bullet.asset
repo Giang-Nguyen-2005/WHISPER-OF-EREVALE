@@ -13,19 +13,22 @@ MonoBehaviour:
   m_Name: Demo_Damage_Bonus_Bullet
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   upgradeID: 01
-  upgradeName: Power Shot
-  icon: {fileID: -3442918164337222157, guid: 51db452e455b3274ba8706ddbb39912e, type: 3}
-  modifier: {fileID: 11400000, guid: e0a2b86d5d9f7d04e9e5397db4ea6c59, type: 2}
+  upgradeName: Raw Power
+  icon: {fileID: 21300000, guid: f3a1178b3420ae94b8f1e263ab15dcc8, type: 3}
+  modifier: {fileID: 11400000, guid: c1a0000000000000000000000000d001, type: 2}
+  requiredUpgradeID: 
+  countsAsLine: 1
+  evolves: 0
   maxLevel: 5
   valuesPerLevel:
-  - 5
-  - 10
-  - 15
-  - 20
-  - 25
+  - 0.1
+  - 0.2
+  - 0.3
+  - 0.4
+  - 0.5
   descriptionsPerLevel:
-  - "+5 gun and spell damage"
-  - "+10 gun and spell damage"
-  - "+15 gun and spell damage"
-  - "+20 gun and spell damage"
-  - "+25 gun and spell damage"
+  - All your attacks deal <color=#FFD36B>10%</color> more damage.
+  - 'All your attacks get stronger: 10% to <color=#FFD36B>30%</color> more damage.'
+  - 'All your attacks get stronger: 30% to <color=#FFD36B>60%</color> more damage.'
+  - 'All your attacks get stronger: 60% to <color=#FFD36B>100%</color> more damage.'
+  - 'All your attacks get stronger: 100% to <color=#FFD36B>150%</color> more damage.'

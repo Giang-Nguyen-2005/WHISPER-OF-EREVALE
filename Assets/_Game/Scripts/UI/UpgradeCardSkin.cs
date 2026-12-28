@@ -4,20 +4,25 @@ using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
 // Gothic Relic HD-2D card skin with exact 320:448 aspect lock, back-layered aura,
-// soft gradient foil sheen, unscaled-time hover lift, and immediate 1-click selection.
+// unscaled-time hover lift, and immediate 1-click selection.
 [DisallowMultipleComponent]
 public class UpgradeCardSkin : MonoBehaviour, ISelectHandler, IDeselectHandler, IPointerEnterHandler, IPointerExitHandler
 {
-    private RectTransform root, visualRoot, sheenRect;
-    private Image aura, cardBg, frame, leftEdge, rightEdge, emblem, focus, sheen;
-    private TextMeshProUGUI rarityLabel;
+    private RectTransform root, visualRoot;
+    private Image aura, cardBg, frame, leftEdge, rightEdge, emblem, focus;
+    private TextMeshProUGUI rarityLabel, tagLabel, synergyLabel;
+    private Image tagPlate;
+    private Image[] pips;
+    private static readonly Color NewColor = new Color(0.45f, 0.92f, 0.62f), EvolveColor = new Color(1f, 0.80f, 0.32f), SynergyColor = new Color(0.55f, 0.95f, 0.94f);
+    // Native card units, like the regions of the theme.
+    private static readonly Rect TagRegion = new Rect(122, 47, 76, 22), PipRegion = new Rect(110, 206, 100, 10), SynergyRegion = new Rect(48, 358, 224, 40);
+    private const float SynergyFontSize = 13f;
     private bool built, hovered, selected, useSculpted;
     private Color accentColor = Color.white;
-    private float sheenTriggerAt = -10f;
     private float currentScale = 1f;
     public UpgradeCardRarity Rarity { get; private set; }
 
-    public TextMeshProUGUI Apply(UpgradeCardTheme theme, UpgradeData data, int nextLevel, Image icon, TextMeshProUGUI title, TextMeshProUGUI description, TextMeshProUGUI level)
+    public TextMeshProUGUI Apply(UpgradeCardTheme theme, UpgradeData data, int nextLevel, Image icon, TextMeshProUGUI title, TextMeshProUGUI description, TextMeshProUGUI level, string synergy = null)
     {
         if (!built) level = Build(theme, icon, title, description, level);
         Rarity = theme.GetRarity(data.upgradeID, nextLevel);
@@ -75,12 +80,6 @@ public class UpgradeCardSkin : MonoBehaviour, ISelectHandler, IDeselectHandler, 
             UpdateAura(0f);
         }
 
-        if (sheen != null)
-        {
-            sheen.sprite = theme.glowHalo;
-            sheen.color = new Color(1f, 1f, 1f, 0f);
-        }
-
         if (focus != null)
         {
             focus.sprite = theme.focus;
@@ -92,12 +91,14 @@ public class UpgradeCardSkin : MonoBehaviour, ISelectHandler, IDeselectHandler, 
         hovered = selected = false;
         currentScale = 1f;
         visualRoot.localScale = Vector3.one;
-        sheenTriggerAt = -10f;
 
         Region(icon.rectTransform, theme.iconRegion, theme.nativeSize);
         icon.preserveAspect = true;
         Region(title.rectTransform, theme.titleRegion, theme.nativeSize);
-        Region(description.rectTransform, theme.descriptionRegion, theme.nativeSize);
+        bool hasSynergy = !string.IsNullOrEmpty(synergy);
+        Rect textRegion = theme.descriptionRegion;
+        if (hasSynergy) textRegion.yMax = SynergyRegion.yMin - 2f;
+        Region(description.rectTransform, textRegion, theme.nativeSize);
         Region(level.rectTransform, theme.levelRegion, theme.nativeSize);
         Region(rarityLabel.rectTransform, theme.rarityRegion, theme.nativeSize);
 
@@ -111,7 +112,42 @@ public class UpgradeCardSkin : MonoBehaviour, ISelectHandler, IDeselectHandler, 
         Text(level, theme.font, theme.levelColor, theme.labelFontSize * scale, TextAlignmentOptions.MidlineRight);
         Text(rarityLabel, theme.font, variant.textColor, theme.labelFontSize * scale, TextAlignmentOptions.MidlineLeft);
         rarityLabel.text = Rarity.ToString();
+
+        bool isNew = nextLevel == 1, last = nextLevel >= data.maxLevel && data.maxLevel > 1;
+        tagPlate.enabled = tagLabel.enabled = isNew || last;
+        if (tagPlate.enabled)
+        {
+            Color tag = isNew ? NewColor : EvolveColor;
+            var kit = GothicUIKit.Load(); tagPlate.sprite = kit != null ? kit.pill : null; tagPlate.type = Image.Type.Sliced; tagPlate.color = kit != null ? Color.white : new Color(0.07f, 0.10f, 0.14f);
+            Region(tagPlate.rectTransform, TagRegion, theme.nativeSize);
+            Region(tagLabel.rectTransform, TagRegion, theme.nativeSize);
+            Text(tagLabel, theme.font, tag, theme.labelFontSize * scale, TextAlignmentOptions.Center);
+            tagLabel.text = isNew ? "NEW" : data.evolves ? "EVOLVES" : "MAX";
+        }
+        synergyLabel.enabled = hasSynergy;
+        if (hasSynergy)
+        {
+            Region(synergyLabel.rectTransform, SynergyRegion, theme.nativeSize);
+            Text(synergyLabel, theme.font, SynergyColor, SynergyFontSize * scale, TextAlignmentOptions.BottomLeft);
+            synergyLabel.text = synergy;
+        }
+        LayoutPips(theme, data.maxLevel, nextLevel);
         return level;
+    }
+
+    // Owned levels in the card's colour, the level on offer in bright gold, the rest empty.
+    private void LayoutPips(UpgradeCardTheme theme, int levels, int nextLevel)
+    {
+        bool show = levels > 1 && levels <= pips.Length;
+        float size = PipRegion.height, gap = show ? (PipRegion.width - levels * size) / (levels - 1) : 0f;
+        for (int i = 0; i < pips.Length; i++)
+        {
+            pips[i].enabled = show && i < levels;
+            if (!pips[i].enabled) continue;
+            Region(pips[i].rectTransform, new Rect(PipRegion.x + i * (size + gap), PipRegion.y, size, size), theme.nativeSize);
+            pips[i].rectTransform.localRotation = Quaternion.Euler(0f, 0f, 45f);
+            pips[i].color = i < nextLevel - 1 ? accentColor : i == nextLevel - 1 ? EvolveColor : new Color(1f, 1f, 1f, 0.16f);
+        }
     }
 
     private TextMeshProUGUI Build(UpgradeCardTheme theme, Image icon, TextMeshProUGUI title, TextMeshProUGUI description, TextMeshProUGUI level)
@@ -156,27 +192,6 @@ public class UpgradeCardSkin : MonoBehaviour, ISelectHandler, IDeselectHandler, 
         // Layer 2: Per-rarity Card background (CardBG_<Rarity>)
         cardBg = MakeImage(visualRoot, "Card background");
 
-        // Layer 3: Masked soft diagonal foil sheen (uses radial glow sprite, never harsh white box)
-        var maskGo = new GameObject("Card sheen mask", typeof(RectTransform), typeof(RectMask2D));
-        maskGo.layer = gameObject.layer;
-        maskGo.transform.SetParent(visualRoot, false);
-        var mr = (RectTransform)maskGo.transform;
-        mr.anchorMin = new Vector2(0.08f, 0.04f);
-        mr.anchorMax = new Vector2(0.92f, 0.91f);
-        mr.offsetMin = mr.offsetMax = Vector2.zero;
-        var sheenGo = new GameObject("Card sheen", typeof(RectTransform), typeof(Image));
-        sheenGo.layer = gameObject.layer;
-        sheenGo.transform.SetParent(maskGo.transform, false);
-        sheen = sheenGo.GetComponent<Image>();
-        sheen.raycastTarget = false;
-        sheen.color = new Color(1f, 1f, 1f, 0f);
-        sheenRect = sheen.rectTransform;
-        sheenRect.anchorMin = new Vector2(0.5f, 0.5f);
-        sheenRect.anchorMax = new Vector2(0.5f, 0.5f);
-        sheenRect.sizeDelta = new Vector2(110f, 540f);
-        sheenRect.localRotation = Quaternion.Euler(0f, 0f, -24f);
-        sheenRect.anchoredPosition = new Vector2(-340f, 0f);
-
         // Layer 4: Sculpted Card frame (CardFrame_<Rarity>)
         frame = MakeImage(visualRoot, "Card frame");
         leftEdge = MakeImage(visualRoot, "Left edge ornament");
@@ -189,6 +204,11 @@ public class UpgradeCardSkin : MonoBehaviour, ISelectHandler, IDeselectHandler, 
         level.transform.SetAsLastSibling();
         rarityLabel = Label(visualRoot, "Card rarity");
         emblem = MakeImage(visualRoot, "Rarity emblem");
+        tagPlate = MakeImage(visualRoot, "Card tag plate");
+        tagLabel = Label(visualRoot, "Card tag");
+        synergyLabel = Label(visualRoot, "Card synergy");
+        pips = new Image[5];
+        for (int i = 0; i < pips.Length; i++) pips[i] = MakeImage(visualRoot, "Level pip " + (i + 1));
 
         // Layer 6: Focus highlight overlay
         focus = MakeImage(visualRoot, "Card focus");
@@ -209,7 +229,6 @@ public class UpgradeCardSkin : MonoBehaviour, ISelectHandler, IDeselectHandler, 
         visualRoot.localScale = Vector3.one * currentScale;
 
         UpdateAura(t);
-        UpdateSheen(t);
     }
 
     private void UpdateAura(float t)
@@ -220,40 +239,6 @@ public class UpgradeCardSkin : MonoBehaviour, ISelectHandler, IDeselectHandler, 
         float pulse = 0.86f + 0.14f * Mathf.Sin(t * (Rarity == UpgradeCardRarity.Legendary ? 3.0f : 2.2f) + GetInstanceID() * 0.1f);
         float a = Mathf.Clamp01(baseAlpha * pulse + (active ? 0.25f : 0f));
         aura.color = new Color(accentColor.r, accentColor.g, accentColor.b, a);
-    }
-
-    private void UpdateSheen(float t)
-    {
-        if (sheen == null || sheenRect == null || sheen.sprite == null) return;
-        float u = -1f;
-        float peakAlpha = 0f;
-        if (Rarity == UpgradeCardRarity.Legendary)
-        {
-            float cycle = (t * 0.42f + (GetInstanceID() & 7) * 0.13f) % 1f;
-            if (cycle < 0.45f) { u = cycle / 0.45f; peakAlpha = 0.30f; }
-        }
-        else if (Rarity == UpgradeCardRarity.Epic)
-        {
-            float cycle = (t * 0.28f + (GetInstanceID() & 7) * 0.17f) % 1f;
-            if (cycle < 0.36f) { u = cycle / 0.36f; peakAlpha = 0.22f; }
-        }
-        else if (Rarity == UpgradeCardRarity.Rare && sheenTriggerAt > 0f)
-        {
-            float elapsed = t - sheenTriggerAt;
-            if (elapsed >= 0f && elapsed <= 0.65f) { u = elapsed / 0.65f; peakAlpha = 0.22f; }
-        }
-
-        if (u >= 0f)
-        {
-            float halfW = Mathf.Max(180f, visualRoot.rect.width * 0.9f);
-            sheenRect.anchoredPosition = new Vector2(Mathf.Lerp(-halfW, halfW, u), 0f);
-            float bell = Mathf.Sin(u * Mathf.PI);
-            sheen.color = new Color(accentColor.r * 0.45f + 0.55f, accentColor.g * 0.45f + 0.55f, accentColor.b * 0.45f + 0.55f, peakAlpha * bell);
-        }
-        else
-        {
-            sheen.color = new Color(1f, 1f, 1f, 0f);
-        }
     }
 
     private void SyncFocus()
@@ -310,7 +295,7 @@ public class UpgradeCardSkin : MonoBehaviour, ISelectHandler, IDeselectHandler, 
         text.color = color;
         text.enableAutoSizing = true;
         text.fontSizeMax = size;
-        text.fontSizeMin = Mathf.Max(14f, size * 0.7f);
+        text.fontSizeMin = Mathf.Min(size, Mathf.Max(14f, size * 0.7f));
         text.alignment = alignment;
         text.margin = Vector4.zero;
         text.textWrappingMode = TextWrappingModes.Normal;
@@ -318,9 +303,9 @@ public class UpgradeCardSkin : MonoBehaviour, ISelectHandler, IDeselectHandler, 
         text.raycastTarget = false;
     }
 
-    public void OnSelect(BaseEventData data) { selected = true; sheenTriggerAt = Time.unscaledTime; SyncFocus(); }
+    public void OnSelect(BaseEventData data) { selected = true; SyncFocus(); }
     public void OnDeselect(BaseEventData data) { selected = false; SyncFocus(); }
-    public void OnPointerEnter(PointerEventData data) { hovered = true; sheenTriggerAt = Time.unscaledTime; SyncFocus(); }
+    public void OnPointerEnter(PointerEventData data) { hovered = true; MenuSound.Move(); SyncFocus(); }
     public void OnPointerExit(PointerEventData data) { hovered = false; SyncFocus(); }
 
     private void OnDisable()

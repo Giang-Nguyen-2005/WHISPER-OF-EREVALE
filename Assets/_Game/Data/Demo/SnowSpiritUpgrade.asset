@@ -14,9 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   upgradeID: snow_spirit
   upgradeName: Snow Spirit
-  icon: {fileID: -1504221795, guid: 7397410544f49a343b1d2667924b759f, type: 3}
+  icon: {fileID: 21300000, guid: f84622f4a7c39a447884a04d154d2339, type: 3}
   modifier: {fileID: 11400000, guid: 2ad9c5ddbd2067244945f060e0fddad8, type: 2}
   requiredUpgradeID: 
+  countsAsLine: 1
+  evolves: 1
   maxLevel: 5
   valuesPerLevel:
   - 1
@@ -25,10 +27,8 @@ MonoBehaviour:
   - 4
   - 5
   descriptionsPerLevel:
-  - 'Summon a snow spirit. Every 6s: 3-unit frost fan; 25% freeze, otherwise slow.
-    Damage 12.'
-  - 'Wide Wind: reach 3 > 4.5, cone 60 > 90 degrees. Cooldown 6s > 5s. Damage 16.'
-  - Wind splits into two fans; one hit per enemy per cast. Damage 20.
-  - 'Ascended Wind: reach 6, cone 120 degrees; 35% freeze for 1.2s. Damage 24.'
-  - 'Snow Queen: every 3 casts creates a 2.5s blizzard. Spear shatters frozen enemies
-    for 25 area damage. Wind damage 28.'
+  - A snow spirit blows cold wind that <color=#FFD36B>slows or freezes</color> enemies.
+  - The cold wind reaches <color=#FFD36B>50%</color> farther and comes more often.
+  - The spirit blows <color=#FFD36B>2 winds</color> at once.
+  - The wind covers a <color=#FFD36B>much wider area</color> and freezes for longer.
+  - Every 3rd wind becomes a <color=#FFD36B>blizzard</color>.

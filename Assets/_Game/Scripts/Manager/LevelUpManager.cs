@@ -9,6 +9,7 @@ public class LevelUpManager : MonoBehaviour
     [SerializeField] private UpgradeUI[] upgradeButtons;
     [Header("Data")]
     [SerializeField] private List<UpgradeData> allUpgrades;
+    [SerializeField] private UpgradeOffer.Rules offerRules = new UpgradeOffer.Rules();
     private readonly Dictionary<string, int> playerUpgradeLevels = new Dictionary<string, int>();
     private readonly List<UpgradeData> offeredUpgrades = new List<UpgradeData>();
     private GameManager game;
@@ -52,38 +53,49 @@ public class LevelUpManager : MonoBehaviour
     {
         if (game == null) game = GameManager.Instance;
         if (pendingChoices == 0 || IsShowingChoice || (game != null && game.State != RunState.Playing)) return;
-        var candidates = new List<UpgradeData>();
-        foreach (UpgradeData data in allUpgrades)
-        {
-            if (data == null || string.IsNullOrEmpty(data.upgradeID) || data.modifier == null || data.maxLevel < 1) continue;
-            if (GetUpgradeLevel(data.upgradeID) >= data.maxLevel) continue;
-            if (!string.IsNullOrEmpty(data.requiredUpgradeID) && GetUpgradeLevel(data.requiredUpgradeID) == 0) continue;
-            if (!candidates.Exists(u => u.upgradeID == data.upgradeID)) candidates.Add(data);
-        }
+        List<UpgradeData> offer = UpgradeOffer.Roll(allUpgrades, GetUpgradeLevel, upgradeButtons.Length, offerRules, () => Random.value);
         // Finite upgrade trees are allowed to run out. Never pause with no choices.
-        if (candidates.Count == 0 || upgradeButtons.Length == 0)
+        if (offer.Count == 0)
         {
             pendingChoices = 0;
             levelUpPanel.SetActive(false);
             return;
         }
-        offeredUpgrades.Clear();
-        for (int i = 0; i < upgradeButtons.Length; i++)
-        {
-            bool show = candidates.Count > 0;
-            upgradeButtons[i].gameObject.SetActive(show);
-            if (!show) continue;
-            int index = Random.Range(0, candidates.Count);
-            UpgradeData data = candidates[index];
-            candidates.RemoveAt(index);
-            offeredUpgrades.Add(data);
-            upgradeButtons[i].Setup(data, this, GetUpgradeLevel(data.upgradeID) + 1);
-        }
+        ShowOffer(offer);
         IsShowingChoice = true;
         levelUpPanel.SetActive(true);
         if (game != null) game.BeginUpgrade();
         else Time.timeScale = 0f;
-        AudioManager.Instance?.PlaySFX(AudioManager.Instance.levelUpSFX);
+        AudioManager.Play(GameSound.LevelUp);
+    }
+
+    private void ShowOffer(List<UpgradeData> offer)
+    {
+        offeredUpgrades.Clear();
+        for (int i = 0; i < upgradeButtons.Length; i++)
+        {
+            bool show = i < offer.Count;
+            upgradeButtons[i].gameObject.SetActive(show);
+            if (!show) continue;
+            offeredUpgrades.Add(offer[i]);
+            upgradeButtons[i].Setup(offer[i], this, GetUpgradeLevel(offer[i].upgradeID) + 1);
+        }
+    }
+    /// <summary>Screenshot runner only: sets levels without their effects and shows exactly these cards.</summary>
+    internal void ShowForCapture(Dictionary<string, int> levels, params string[] ids)
+    {
+        foreach (var pair in levels) playerUpgradeLevels[pair.Key] = pair.Value;
+        ShowOffer(allUpgrades.FindAll(u => System.Array.IndexOf(ids, u.upgradeID) >= 0));
+    }
+    public IReadOnlyList<UpgradeData> Upgrades => allUpgrades;
+    public IReadOnlyDictionary<string, int> OwnedLevels => playerUpgradeLevels;
+    /// <summary>Like GetUpgradeLevel, but an ammo card only counts while its ammo is loaded.</summary>
+    public int GetActiveLevel(string id)
+    {
+        int level = GetUpgradeLevel(id);
+        if (level == 0 || player == null || !player.TryGetComponent(out AmmoLoadout ammo)) return level;
+        if (id == "ammo_pin" && ammo.Kind != AmmoLoadout.AmmoKind.Pin) return 0;
+        return id == "ammo_return" && ammo.Kind != AmmoLoadout.AmmoKind.Return ? 0 : level;
     }
 
     public int GetUpgradeLevel(string id) => playerUpgradeLevels.TryGetValue(id, out int level) ? level : 0;
@@ -92,6 +104,7 @@ public class LevelUpManager : MonoBehaviour
     {
         if (!IsShowingChoice || Time.frameCount < nextSelectionFrame || !offeredUpgrades.Contains(data)) return;
         if (game != null && game.State != RunState.Upgrading) return;
+        AudioManager.Play(GameSound.CardPick);
         IsShowingChoice = false;
         nextSelectionFrame = Time.frameCount + 1;
         offeredUpgrades.Clear();

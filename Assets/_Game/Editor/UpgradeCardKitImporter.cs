@@ -81,8 +81,8 @@ public static class UpgradeCardKitImporter
         theme.nativeSize = new Vector2(manifest.nativeSize[0], manifest.nativeSize[1]);
         theme.glowHalo = AssetDatabase.LoadAssetAtPath<Sprite>(Art + "/CardGlowHalo.png");
         theme.focus = AssetDatabase.LoadAssetAtPath<Sprite>(LegacyFocusPath);
-        theme.rarityRegion = ToRect(manifest.regions.rarityBadge);
-        theme.levelRegion = ToRect(manifest.regions.levelPips);
+        theme.rarityRegion = ToRect(manifest.regions.rarityBadge); theme.rarityRegion.xMin += 12f; // clear of the corner piece
+        theme.levelRegion = ToRect(manifest.regions.levelPips); theme.levelRegion.xMax -= 12f;
         theme.iconRegion = ToRect(manifest.regions.icon);
         theme.titleRegion = ToRect(manifest.regions.title);
         theme.descriptionRegion = ToRect(manifest.regions.description);
@@ -93,7 +93,8 @@ public static class UpgradeCardKitImporter
         theme.titleFontSize = 20f;
         theme.descriptionFontSize = 15.5f;
         theme.labelFontSize = 13.5f;
-        theme.font = AssetDatabase.LoadAssetAtPath<TMPro.TMP_FontAsset>(LocalizationImporter.FontPath);
+        theme.font = AssetDatabase.LoadAssetAtPath<TMPro.TMP_FontAsset>(PixelArtImporter.FontPath)
+            ?? AssetDatabase.LoadAssetAtPath<TMPro.TMP_FontAsset>(LocalizationImporter.FontPath);
         if (theme.font == null) throw new InvalidDataException("Bilingual font is missing.");
 
         theme.variants = manifest.rarities.Select(r => new UpgradeCardTheme.Variant
@@ -113,9 +114,7 @@ public static class UpgradeCardKitImporter
             theme.rarityRules = new[]
             {
                 Rule("04", skill), Rule("snow_spirit", skill), Rule("gravity_well", skill), Rule("spear_ascension", skill),
-                Rule("smite_1", UpgradeCardRarity.Rare), Rule("smite_2", UpgradeCardRarity.Rare),
-                Rule("smite_3", UpgradeCardRarity.Epic), Rule("smite_4", UpgradeCardRarity.Epic),
-                Rule("smite_5", UpgradeCardRarity.Legendary)
+                Rule("storm", skill), Rule("ammo_pin", UpgradeCardRarity.Rare), Rule("ammo_return", UpgradeCardRarity.Rare)
             };
             theme.rarityDefaultsInitialized = true;
         }

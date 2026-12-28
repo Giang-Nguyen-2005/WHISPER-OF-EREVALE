@@ -14,9 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
   upgradeID: spear_ascension
   upgradeName: Echo Lance
-  icon: {fileID: 446481657, guid: afd9184a2d80cde429b767ab44043f19, type: 3}
+  icon: {fileID: 21300000, guid: c411a627b748aa34baf49e01c1ddf585, type: 3}
   modifier: {fileID: 11400000, guid: e29983122440a3146abdbbce27c230c2, type: 2}
   requiredUpgradeID: 
+  countsAsLine: 1
+  evolves: 1
   maxLevel: 5
   valuesPerLevel:
   - 1
@@ -25,11 +27,9 @@ MonoBehaviour:
   - 4
   - 5
   descriptionsPerLevel:
-  - Thrust damage 60 > 80. Marked targets still detonate and grant guard. Cooldown
-    3s.
-  - 'Long Lance: reach 3 > 4.5 units; damage 80 > 90.'
-  - 'Triple Lance: three piercing rays. Each enemy takes one hit per cast. Damage
-    90 > 100.'
-  - 'Grand Lance: reach 4.5 > 6 units, wider thrusts. Damage 100 > 110.'
-  - 'Sky Lance: every 3 successful thrusts summon a lance from above for 140 area
-    damage. Thrust damage 110 > 120.'
+  - Your dash deals <color=#FFD36B>33%</color> more damage.
+  - Your dash thrust reaches <color=#FFD36B>50%</color> farther.
+  - Your dash thrusts <color=#FFD36B>3 lances</color> at once.
+  - Your dash thrust reaches <color=#FFD36B>twice as far</color> as at the start.
+  - Every 3rd dash that hits calls a <color=#FFD36B>giant lance</color> from the
+    sky.
