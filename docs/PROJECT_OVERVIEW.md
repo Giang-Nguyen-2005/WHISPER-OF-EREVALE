@@ -2,13 +2,13 @@
 
 ## Bản demo GroundCleanA ngày 30/11/2026
 
-Combo Vọng Âm đã được thêm vào scene này, dùng bốn VFX xuất bằng code. Xem [báo cáo Vọng Âm](VONG_AM_IMPLEMENTATION.md) cho luồng mới, tầm giáo và kết quả 25 ca kiểm tra.
+Combo Vọng Âm đã được thêm vào scene này, dùng bốn VFX xuất bằng code. Xem báo cáo Vọng Âm cho luồng mới, tầm giáo và kết quả 25 ca kiểm tra.
 
 Scene phát hành hiện là `Assets/_Game/Scenes/SampleScene_GroundCleanA.unity`, được bật trong EditorBuildSettings. Lượt chơi đi qua màn hướng dẫn, thẻ mở đầu, sinh tồn 180 giây, thắng/thua và chơi lại. ESC mở pause; thời gian nâng cấp/pause không tính vào lượt. Súng được trang bị khi khởi tạo player.
 
 `GameManager` quản lý Ready, Playing, Upgrading, Paused, Ending và Ended. Các điểm vào gameplay dùng `AllowsGameplay`. `SurvivalRunUI` tạo giao diện bắt đầu/pause/kết quả riêng cho scene mới, còn HUD và thẻ nâng cấp có sẵn tiếp tục được dùng. `LevelUpManager` xử lý từng lượt chọn qua hàng đợi. Pool mở rộng có giới hạn và không tái cấp object đang sống. Dữ liệu cân bằng demo nằm trong `Assets/_Game/Data/Demo`.
 
-Xem [báo cáo thay đổi và phần ôn code](PORTFOLIO_DEMO_CHANGES.md) để biết công thức, file cần đọc và kết quả kiểm tra. Tệp scene cũ và prefab nền mới giữ nguyên nội dung; các script dùng chung đã thay đổi.
+Xem báo cáo thay đổi và phần ôn code để biết công thức, file cần đọc và kết quả kiểm tra. Tệp scene cũ và prefab nền mới giữ nguyên nội dung; các script dùng chung đã thay đổi.
 
 ## Snapshot prototype trước cập nhật
 

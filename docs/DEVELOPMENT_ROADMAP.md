@@ -12,9 +12,9 @@ Cập nhật wave/boss 01/12/2026: đã triển khai 6 giai đoạn, 4 vai trò 
 
 Cập nhật 01/12/2026: đã tích hợp Tinh Linh Tuyết v2, Gravity v2, sét nối, cháy/nổ và các thẻ nâng cấp vào GroundCleanA. Điều khiển chuột trái/phải giữ nguyên. Xem [báo cáo skill nguyên tố](ELEMENTAL_SKILLS_INTEGRATION.md); cân wave, boss và sảnh/shop vẫn là phần tiếp theo.
 
-Cập nhật Vọng Âm: combo đã có trên GroundCleanA, 25/25 kiểm thử pass và Windows build thành công. Bước gameplay tiếp theo là cân HP địch, sức mạnh player và nhịp wave dựa trên chơi thử; xem [báo cáo Vọng Âm](VONG_AM_IMPLEMENTATION.md).
+Cập nhật Vọng Âm: combo đã có trên GroundCleanA, 25/25 kiểm thử pass và Windows build thành công. Bước gameplay tiếp theo là cân HP địch, sức mạnh player và nhịp wave dựa trên chơi thử; xem báo cáo Vọng Âm.
 
-Cập nhật 30/11/2026: bản demo GroundCleanA đã có vòng chơi 180 giây, menu/kết quả/restart, sửa pool/nâng cấp/vũ khí, build Windows và 12 ca Play Mode pass. README và báo cáo ôn code đã có. Các tiêu chí chơi bằng input thật, cân bằng, Profiler, thử trên máy khác và video vẫn cần thực hiện. Chi tiết tại [báo cáo triển khai](PORTFOLIO_DEMO_CHANGES.md).
+Cập nhật 30/11/2026: bản demo GroundCleanA đã có vòng chơi 180 giây, menu/kết quả/restart, sửa pool/nâng cấp/vũ khí, build Windows và 12 ca Play Mode pass. README và báo cáo ôn code đã có. Các tiêu chí chơi bằng input thật, cân bằng, Profiler, thử trên máy khác và video vẫn cần thực hiện. Chi tiết tại báo cáo triển khai.
 
 Project có đủ hệ thống để kể câu chuyện kỹ thuật về combat theo animation, wave theo dữ liệu và tái sử dụng đối tượng. Bản demo dùng trong CV cần chứng minh người khác có thể tự mở build, hiểu cách chơi và kết thúc một lượt. Các chỉ tiêu sau là mục tiêu cho công việc tiếp theo.
 

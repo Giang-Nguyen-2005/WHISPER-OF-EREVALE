@@ -1,10 +1,10 @@
 # Tích hợp Vọng Âm ngày 30/11/2026
 
-Bản GroundCleanA có combo súng đánh dấu → giáo kích nổ → hộ thân đã vượt 25/25 ca Play Mode và build Windows thành công (0 lỗi, 1 cảnh báo). Xem [báo cáo tích hợp Vọng Âm](VONG_AM_IMPLEMENTATION.md) cho trạng thái mới nhất và phần ôn code. Các mục dưới là các mốc trước khi thêm combo.
+Bản GroundCleanA có combo súng đánh dấu → giáo kích nổ → hộ thân đã vượt 25/25 ca Play Mode và build Windows thành công (0 lỗi, 1 cảnh báo). Xem báo cáo tích hợp Vọng Âm cho trạng thái mới nhất và phần ôn code. Các mục dưới là các mốc trước khi thêm combo.
 
 # Cập nhật demo GroundCleanA ngày 30/11/2026
 
-Bản Windows phát hành từ scene GroundCleanA đã build thành công: 0 lỗi, 1 cảnh báo. Bộ kiểm hồi quy đạt 12/12 ca Play Mode. Xem [báo cáo trước/sau và bằng chứng kiểm tra](PORTFOLIO_DEMO_CHANGES.md) để đọc trạng thái hiện tại, giới hạn phép thử và phần ôn code. Phần dưới giữ lịch sử audit prototype ngày 10/11.
+Bản Windows phát hành từ scene GroundCleanA đã build thành công: 0 lỗi, 1 cảnh báo. Bộ kiểm hồi quy đạt 12/12 ca Play Mode. Xem báo cáo trước/sau và bằng chứng kiểm tra để đọc trạng thái hiện tại, giới hạn phép thử và phần ôn code. Phần dưới giữ lịch sử audit prototype ngày 10/11.
 
 # Audit kỹ thuật · 10/11/2026
 

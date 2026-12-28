@@ -78,7 +78,7 @@ Các cặp đối xứng giữ tâm ổn định. Preview 4× chỉ nhân pixel 
 
 Báo cáo xuất ảnh: `validation.json`, `timing-validation.json`. Bộ VFX đã được import
 và kiểm tra trong Unity 6000.3.10f1 cùng combo gameplay trên GroundCleanA.
-Xem [báo cáo tích hợp Unity](../VONG_AM_IMPLEMENTATION.md) để đọc kết quả và phần ôn code.
+Kết quả tích hợp Unity nằm trong báo cáo riêng, không kèm repo.
 PNG/JSON gốc giữ nguyên; các clip/controller/prefab được sinh riêng trong project.
 
 Trong Unity có thể dùng **Tools > PixelFX > Import Vong Am Assets**, sau đó mở
