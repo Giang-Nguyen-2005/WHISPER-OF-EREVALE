@@ -15,7 +15,7 @@ using UnityEngine.Rendering;
 using UnityEngine.SceneManagement;
 
 /// <summary>
-/// "-video &lt;folder&gt; [-autostage &lt;scene&gt;] [-videolate] [-videoseed n] [-videomax seconds] [-videoshop rank]" plays one scripted run and writes every frame (JPG),
+/// "-video &lt;folder&gt; [-autostage &lt;scene&gt;] [-videolate] [-videoseed n] [-videomax seconds] [-videoshop rank] [-videolang en]" plays one scripted run and writes every frame (JPG),
 /// the game's sound (audio.f32, 32-bit float) and a log of what happens when (events.tsv).
 /// -videolate skips the menus and starts late in the run with a grown build. The save file is never touched (PlayerProfile.DryRun).
 /// </summary>
@@ -35,7 +35,7 @@ public class VideoCapture : MonoBehaviour
         if (Array.IndexOf(args, "-video") < 0) return;
         PlayerProfile.DryRun = true;
         PlayerProfile.SimpleControlsOverride = true;
-        PlayerProfile.SaveLanguage("vi", out _);
+        PlayerProfile.SaveLanguage(Value("-videolang", "vi"), out _);
         var profile = PlayerProfile.Current;
         profile.coins = 48; profile.unlockedStage = 0; profile.clearedStages.Clear();
         profile.vitality = profile.gemReach = profile.startingMana = profile.damage = profile.reloadSpeed = profile.quickstep = int.Parse(Value("-videoshop", "3"));
