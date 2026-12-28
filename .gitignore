@@ -26,3 +26,16 @@ Thumbs.db
 note.txt
 WHISPER OF EREVALE.txt
 
+# Downloads, recordings and generated files. Folder rules start at the root so nothing inside Assets is hidden.
+/Downloads/
+/Recordings/
+/Builds*/
+/*.mp4
+/*.mkv
+__pycache__/
+*.pyc
+
+# Keys
+.env
+.env.*
+*_key.txt
