@@ -7,6 +7,15 @@ public sealed class EnemyQuery
     private readonly Collider2D[] colliders = new Collider2D[256];
     private readonly HashSet<EnemyBase> seen = new HashSet<EnemyBase>();
     private readonly List<EnemyBase> enemies = new List<EnemyBase>(128);
+    // A hit can trigger another query synchronously. Keep each caller's iteration independent.
+    public UnityEngine.Pool.PooledObject<List<EnemyBase>> Snapshot(Vector2 center, float radius, LayerMask layer, out List<EnemyBase> snapshot)
+    {
+        var found = Find(center, radius, layer);
+        var lease = UnityEngine.Pool.ListPool<EnemyBase>.Get(out snapshot);
+        snapshot.AddRange(found);
+        return lease;
+    }
+
     public List<EnemyBase> Find(Vector2 center, float radius, LayerMask layer)
     {
         enemies.Clear();

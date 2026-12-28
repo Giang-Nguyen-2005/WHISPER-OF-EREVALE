@@ -1,5 +1,4 @@
 using System;
-using Unity.VisualScripting;
 using UnityEngine;
 
 public class ExperienceManager : MonoBehaviour
@@ -45,11 +44,5 @@ public class ExperienceManager : MonoBehaviour
         experienceToNextLevel = useLinearThresholds ? Mathf.Max(1, baseExperience + (currentLevel - 1) * experienceStep)
             : Mathf.Max(1, Mathf.RoundToInt(baseExperience * Mathf.Pow(currentLevel, multiplier)));
         PlayerEvents.OnLevelUp?.Invoke(currentLevel);
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-
     }
 }

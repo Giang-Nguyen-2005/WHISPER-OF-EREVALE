@@ -26,6 +26,7 @@ public class GunWeapon : WeaponBase
         resonance = owner.GetComponent<VongAmCombat>();
         loadout = owner.GetComponent<AmmoLoadout>();
         if (!initialized) { currentAmmo = MagazineSize; initialized = true; }
+        if (IsReloading) player.anim.SetReloadBool(true); // Back from a dash thrust with the reload still running.
         PublishAmmo();
     }
     public override void Attack()
@@ -44,8 +45,18 @@ public class GunWeapon : WeaponBase
     public override void OnUnequip()
     {
         StopAttack();
-        if (reloadRoutine != null) StopCoroutine(reloadRoutine);
+        if (reloadRoutine != null)
+        {
+            StopCoroutine(reloadRoutine);
+            AudioManager.Stop(GameSound.ReloadStart); AudioManager.Stop(GameSound.ReloadEnd);
+        }
         reloadRoutine = null;
+        if (player != null) player.anim.SetReloadBool(false);
+    }
+    // The reload timer keeps running behind the thrust; only its pose is hidden. Setup shows it again.
+    public override void OnDashSwap()
+    {
+        StopAttack();
         if (player != null) player.anim.SetReloadBool(false);
     }
     private void OnDisable() => OnUnequip();
@@ -57,28 +68,42 @@ public class GunWeapon : WeaponBase
         float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
         if (loadout != null)
         {
-            if (!loadout.Shoot(position, direction, data.damage + player.combat.bonusDamage, data.speed)) return;
+            if (!loadout.Shoot(position, direction, player.combat.ScaleDamage(data.damage), data.speed)) return;
         }
         else
         {
             GameObject obj = ObjectPooler.Instance.GetFromPool(tagBullet, position, Quaternion.Euler(0, 0, angle));
             if (obj == null) return;
             if (obj.TryGetComponent(out Bullet bullet))
-                bullet.Init(player.combat.bonusDamage + data.damage, data.speed, LayerMask.GetMask("Player"), data.bulletLifeTime, markSource: resonance);
+                bullet.Init(player.combat.ScaleDamage(data.damage), data.speed, LayerMask.GetMask("Player"), data.bulletLifeTime, markSource: resonance);
         }
         currentAmmo--;
         player.anim.TriggerShoot();
         ManualCameraControl.Instance?.RequestShake(data.fireShake);
-        AudioManager.Instance?.PlaySFX(AudioManager.Instance.shootSFX);
+        AudioManager.Play(ShotSound);
         PublishAmmo();
     }
+    // Each ammo card has its own gun voice.
+    private GameSound ShotSound => loadout == null || loadout.Kind == AmmoLoadout.AmmoKind.Ricochet ? GameSound.ShotRicochet :
+        loadout.Kind == AmmoLoadout.AmmoKind.Pin ? GameSound.ShotPin : GameSound.ShotReturn;
     private IEnumerator Reload()
     {
         loadout?.OnReload();
         player.anim.SetShootBool(false);
         player.anim.SetReloadBool(true);
-        AudioManager.Instance?.PlaySFX(AudioManager.Instance.reloadSFX);
-        yield return new WaitForSeconds(data.reloadTime * Mathf.Clamp(ReloadTimeMultiplier, 0.4f, 1f));
+        // Magazine out now; magazine in and slide so that the slide is heard exactly when the gun is full again.
+        // Game time stands still behind cards and pause, so the second sound waits with the reload.
+        AudioManager.Play(GameSound.ReloadStart);
+        float finish = Time.time + data.reloadTime * Mathf.Clamp(ReloadTimeMultiplier, 0.4f, 1f);
+        float endSoundAt = finish - AudioManager.Lead(GameSound.ReloadEnd);
+        bool endSoundPlayed = false;
+        while (Time.time < finish)
+        {
+            yield return null;
+            if (endSoundPlayed || Time.time < endSoundAt) continue;
+            endSoundPlayed = true;
+            AudioManager.Play(GameSound.ReloadEnd);
+        }
         currentAmmo = MagazineSize;
         reloadRoutine = null;
         player.anim.SetReloadBool(false);

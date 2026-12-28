@@ -67,7 +67,7 @@ public class ArcaneProjectile : MonoBehaviour, IPoolable
             var enemy = collider != null ? collider.GetComponentInParent<EnemyBase>() : null;
             if (enemy == null || enemy.IsDead || !hitLives.Add(AmmoLoadout.Life(enemy))) continue;
             Vector2 point = collisions[i].point;
-            bool frozen = enemy.GetComponent<EnemyElementalState>()?.IsFrozen == true;
+            bool frozen = enemy.Elements != null && enemy.Elements.IsFrozen;
             owner.Hit(enemy, kind, damage, direction, point, fragment);
             if (owner == null || !owner.CombatActive) return;
             if (fragment || kind == AmmoLoadout.AmmoKind.Pin) { Release(); return; }

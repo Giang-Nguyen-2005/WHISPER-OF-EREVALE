@@ -2,6 +2,9 @@ using UnityEngine;
 
 public class ManualCameraControl : MonoBehaviour
 {
+    /// <summary>How far the gameplay camera sees (half the view height, in units). Bigger = farther. Used by every stage.</summary>
+    public const float ViewSize = 7.5f;
+
     [Header("Target Settings")]
     [SerializeField] private Transform playerTransform;
     [SerializeField] private Vector3 offset = new Vector3(0, 0, -10f);
@@ -23,7 +26,11 @@ public class ManualCameraControl : MonoBehaviour
 
     public static ManualCameraControl Instance;
 
-    private void Awake() => Instance = this;
+    private void Awake()
+    {
+        Instance = this;
+        if (mainCam != null) mainCam.orthographicSize = ViewSize;
+    }
 
     void OnEnable() => PlayerEvents.OnPlayerHit += RequestShake;
     void OnDisable()
@@ -54,7 +61,8 @@ public class ManualCameraControl : MonoBehaviour
         float clampedDistance = Mathf.Clamp(distanceToMouse, 0f, mouseInfluence);
         //Mathf.Clamp(value, min, max) ==> min <=value <=max
 
-        targetPos += directionToMouse * clampedDistance;
+        // Simple controls aim automatically, so the camera stays centred on the player.
+        if (!PlayerProfile.SimpleControls) targetPos += directionToMouse * clampedDistance;
 
         // Shake
         HandleShake();

@@ -2,15 +2,17 @@ using UnityEngine;
 
 public class UltimateController : MonoBehaviour
 {
-    public int maxMana = 100;
+    public int maxMana = 60;
     public int currentMana;
-    public float duration = 10f;
+    public float duration = 6f;
     public float speedBoost = 2f;
     public GameObject specialGunObject;
     public string specialBulletTag = "SpecialBullet";
-    public float fireRate = 0.1f;
+    public float fireRate = 0.14f;
     public GameObject screenVFX;
     public bool isUltimateActive;
+    public int Activations { get; private set; }
+    public int ShotsFired { get; private set; }
     private PlayerManager player;
     private WeaponBase savedWeapon;
     private float fireTimer;
@@ -23,27 +25,35 @@ public class UltimateController : MonoBehaviour
     }
     private void Update()
     {
-        if (!GameManager.AllowsGameplay) return;
+        if (!GameManager.AllowsGameplay || HowToPlayGuideUI.IsOpen) return;
         if (Input.GetKeyDown(KeyCode.R)) ActivateUltimate();
         if (!isUltimateActive) return;
         timeLeft -= Time.deltaTime;
         if (timeLeft <= 0f) { CancelUltimate(); return; }
-        fireTimer -= Time.deltaTime;
+        if (fireTimer > 0f) fireTimer -= Time.deltaTime;
         if (fireTimer > 0f) return;
-        fireTimer = Mathf.Max(0.05f, fireRate);
+        // Carry frame rounding forward without banking a burst after a long frame.
+        float interval = Mathf.Max(0.05f, fireRate);
+        fireTimer = Mathf.Max(interval * 0.5f, fireTimer + interval);
         Vector2 direction = player.movement.lastDirection;
         float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
         GameObject obj = ObjectPooler.Instance.GetFromPool(specialBulletTag,
             transform.position + (Vector3)direction * 0.5f, Quaternion.Euler(0, 0, angle));
         if (obj != null && obj.TryGetComponent(out Bullet bullet))
-            bullet.Init(50f + player.combat.bonusDamage, 15f, LayerMask.GetMask("Player"), 2f);
+        {
+            ShotsFired++;
+            AudioManager.Play(GameSound.ShotAwakened);
+            bullet.Init(player.combat.ScaleDamage(50f), 15f, LayerMask.GetMask("Player"), 2f);
+        }
     }
     public void ActivateUltimate()
     {
-        if (!GameManager.AllowsGameplay || isUltimateActive || currentMana < maxMana) return;
+        if (!GameManager.AllowsGameplay || HowToPlayGuideUI.IsOpen || isUltimateActive || currentMana < maxMana) return;
         savedWeapon = player.combat.WeaponToRestore;
         player.combat.SwitchWeapon(null);
         isUltimateActive = true;
+        Activations++;
+        AudioManager.Play(GameSound.Awaken);
         timeLeft = duration;
         fireTimer = 0f;
         currentMana = 0;

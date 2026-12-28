@@ -17,15 +17,32 @@ public static class PlayerProfile
         public float masterVolume = 1f, musicVolume = 0.6f, sfxVolume = 0.8f;
         public bool fullscreen;
         public bool tutorialDone;
+        public List<string> seenTips = new List<string>();
+        // False (also for saves written before this field existed) means auto-aim and auto-fire.
+        public bool manualAim;
+        // False (also for older saves) means damage numbers are shown.
+        public bool hideDamageNumbers;
         public string language = "vi";
         public List<Receipt> rewards = new List<Receipt>();
     }
     private static Data current;
+    private static bool recoveredFromBackup;
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-    private static void ResetSession() { current = null; LoadNotice = null; Changed = null; }
+    private static void ResetSession()
+    {
+        current = null; LoadNotice = null; Changed = null;
+        recoveredFromBackup = false;
+        DryRun = false; SimpleControlsOverride = null;
+    }
     public static Data Current => current ?? (current = Load());
     public static string SavePath => Path.Combine(Application.persistentDataPath, "profile-v1.json");
     public static string LoadNotice { get; private set; }
+    public static string ConsumeLoadNotice()
+    {
+        string notice = LoadNotice;
+        LoadNotice = null;
+        return notice;
+    }
     public static event Action Changed;
     public const int MaxRank = 3;
     public static int Rank(Upgrade upgrade)
@@ -59,6 +76,8 @@ public static class PlayerProfile
         data.damage = Mathf.Clamp(data.damage, 0, MaxRank); data.reloadSpeed = Mathf.Clamp(data.reloadSpeed, 0, MaxRank); data.quickstep = Mathf.Clamp(data.quickstep, 0, MaxRank);
         data.unlockedStage = Mathf.Clamp(data.unlockedStage, 0, 128);
         if (data.clearedStages == null) data.clearedStages = new List<string>();
+        if (data.seenTips == null) data.seenTips = new List<string>();
+        data.seenTips.RemoveAll(string.IsNullOrEmpty);
         data.clearedStages.RemoveAll(string.IsNullOrEmpty);
         data.masterVolume = Volume(data.masterVolume); data.musicVolume = Volume(data.musicVolume); data.sfxVolume = Volume(data.sfxVolume);
         if (data.rewards == null) data.rewards = new List<Receipt>();
@@ -75,6 +94,7 @@ public static class PlayerProfile
     }
     private static Data Load()
     {
+        recoveredFromBackup = false;
         string path = SavePath;
         if (File.Exists(path))
         {
@@ -83,7 +103,13 @@ public static class PlayerProfile
         }
         if (File.Exists(path + ".bak"))
         {
-            try { var backup = Read(path + ".bak"); LoadNotice = "Progress recovered from backup."; return backup; }
+            try
+            {
+                var backup = Read(path + ".bak");
+                recoveredFromBackup = true;
+                LoadNotice = "Progress recovered from backup.";
+                return backup;
+            }
             catch (Exception error) { Debug.LogWarning("Backup could not be read: " + error.Message); }
         }
         if (File.Exists(path))
@@ -94,9 +120,19 @@ public static class PlayerProfile
         }
         return new Data();
     }
+    /// <summary>Automated capture runs keep the profile in memory only, so they never change the player's save.</summary>
+    public static bool DryRun;
+    /// <summary>Runtime-only: true forces auto-aim, false forces mouse aim, null follows the profile. Never saved.</summary>
+    public static bool? SimpleControlsOverride;
     private static bool Commit(Data candidate, out string error)
     {
         error = null;
+        if (DryRun)
+        {
+            Normalize(candidate); current = candidate;
+            try { Changed?.Invoke(); } catch (Exception listenerError) { Debug.LogException(listenerError); }
+            return true;
+        }
         string temporary = SavePath + ".tmp";
         try
         {
@@ -106,8 +142,10 @@ public static class PlayerProfile
                 using (var writer = new StreamWriter(stream, new UTF8Encoding(false), 1024, true)) { writer.Write(JsonUtility.ToJson(candidate, true)); writer.Flush(); }
                 stream.Flush(true);
             }
-            if (File.Exists(SavePath)) File.Replace(temporary, SavePath, SavePath + ".bak", true);
+            // Never rotate an unreadable primary over the last known good backup.
+            if (File.Exists(SavePath)) File.Replace(temporary, SavePath, recoveredFromBackup ? null : SavePath + ".bak", true);
             else File.Move(temporary, SavePath);
+            recoveredFromBackup = false;
             current = candidate;
             try { Changed?.Invoke(); } catch (Exception listenerError) { Debug.LogException(listenerError); }
             return true;
@@ -167,6 +205,34 @@ public static class PlayerProfile
         var candidate = Copy(); candidate.tutorialDone = true;
         return Commit(candidate, out _);
     }
+    /// <summary>Auto-aim + auto-fire. The default everywhere; PC players can switch to mouse aim in Settings.</summary>
+    public static bool SimpleControls => SimpleControlsOverride ?? (!Current.manualAim || Application.isMobilePlatform);
+    public static string ControlsLabel => SimpleControls ? "CONTROLS: SIMPLE (AUTO-AIM)" : "CONTROLS: CLASSIC (MOUSE AIM)";
+    public static bool ToggleSimpleControls(out string error)
+    {
+        var candidate = Copy(); candidate.manualAim = !candidate.manualAim;
+        return Commit(candidate, out error);
+    }
+    public static bool ShowDamageNumbers => !Current.hideDamageNumbers;
+    public static string DamageNumbersLabel => ShowDamageNumbers ? "DAMAGE NUMBERS: ON" : "DAMAGE NUMBERS: OFF";
+    public static bool ToggleDamageNumbers(out string error)
+    {
+        var candidate = Copy(); candidate.hideDamageNumbers = !candidate.hideDamageNumbers;
+        return Commit(candidate, out error);
+    }
+    public static bool HasSeenTip(string id) => Current.seenTips != null && Current.seenTips.Contains(id);
+    public static bool MarkTipSeen(string id)
+    {
+        if (string.IsNullOrEmpty(id) || HasSeenTip(id)) return true;
+        var candidate = Copy(); candidate.seenTips.Add(id);
+        return Commit(candidate, out _);
+    }
+    /// <summary>Shows the combat checklist and every context tip again from the next run.</summary>
+    public static bool ResetTutorial(out string error)
+    {
+        var candidate = Copy(); candidate.tutorialDone = false; candidate.seenTips.Clear();
+        return Commit(candidate, out error);
+    }
     public static void ApplyAudio(float master, float music, float sfx)
     {
         AudioListener.volume = Volume(master);
@@ -174,7 +240,8 @@ public static class PlayerProfile
     }
     public static void ApplyDisplay(bool fullscreen)
     {
-        if (Application.isEditor) return;
+        // Captures keep the resolution given on the command line.
+        if (Application.isEditor || DryRun) return;
         if (fullscreen) Screen.SetResolution(Screen.currentResolution.width, Screen.currentResolution.height, FullScreenMode.FullScreenWindow);
         else Screen.SetResolution(1280, 720, FullScreenMode.Windowed);
     }

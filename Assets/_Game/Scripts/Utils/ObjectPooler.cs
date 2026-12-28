@@ -14,10 +14,49 @@ public class ObjectPooler : MonoBehaviour
     }
     public List<Pool> pools;
 
-    private class Bucket
+    private readonly struct Entry
     {
-        public Pool settings;
-        public readonly Queue<GameObject> objects = new Queue<GameObject>();
+        public readonly GameObject Object;
+        public readonly IPoolable Callback;
+        public Entry(GameObject obj)
+        {
+            Object = obj;
+            Callback = obj.GetComponent<IPoolable>();
+        }
+    }
+
+    private sealed class Bucket
+    {
+        public readonly Pool settings;
+        public readonly List<Entry> objects;
+        private int cursor;
+
+        public Bucket(Pool pool)
+        {
+            settings = pool;
+            objects = new List<Entry>(Mathf.Max(0, pool.size));
+        }
+
+        public Entry TakeInactive()
+        {
+            // A full sweep wraps once. Only a destroyed instance requires moving entries.
+            for (int left = objects.Count; left > 0; left--)
+            {
+                if (cursor >= objects.Count) cursor = 0;
+                Entry entry = objects[cursor];
+                if (entry.Object == null) { objects.RemoveAt(cursor); continue; }
+                cursor++;
+                if (!entry.Object.activeSelf) return entry;
+            }
+            return default;
+        }
+
+        public void Grow(Entry entry)
+        {
+            // After a full sweep the new instance belongs at the back of the rotation.
+            if (cursor == 0 || cursor >= objects.Count) { objects.Add(entry); cursor = 0; }
+            else { objects.Insert(cursor, entry); cursor++; }
+        }
     }
     private readonly Dictionary<string, Bucket> buckets = new Dictionary<string, Bucket>();
     private Transform inactiveRoot;
@@ -37,9 +76,9 @@ public class ObjectPooler : MonoBehaviour
                 Debug.LogError("Pool needs a unique tag and a prefab.", this);
                 continue;
             }
-            var bucket = new Bucket { settings = pool };
+            var bucket = new Bucket(pool);
             buckets.Add(pool.tag, bucket);
-            for (int i = 0; i < pool.size; i++) bucket.objects.Enqueue(CreateObject(pool));
+            for (int i = 0; i < pool.size; i++) bucket.objects.Add(new Entry(CreateObject(pool)));
         }
     }
 
@@ -59,25 +98,19 @@ public class ObjectPooler : MonoBehaviour
             Debug.LogError($"Unknown pool tag: {tag}", this);
             return null;
         }
-        GameObject available = null;
-        int count = bucket.objects.Count;
-        for (int i = 0; i < count; i++)
-        {
-            GameObject candidate = bucket.objects.Dequeue();
-            if (candidate == null) continue;
-            bucket.objects.Enqueue(candidate);
-            if (!candidate.activeSelf) { available = candidate; break; }
-        }
-        if (available == null)
+        Entry entry = bucket.TakeInactive();
+        if (entry.Object == null)
         {
             int limit = Mathf.Max(bucket.settings.size, bucket.settings.maxSize > 0 ? bucket.settings.maxSize : 256);
             if (bucket.objects.Count >= limit) return null;
-            available = CreateObject(bucket.settings);
-            bucket.objects.Enqueue(available);
+            entry = new Entry(CreateObject(bucket.settings));
+            bucket.Grow(entry);
         }
+        GameObject available = entry.Object;
         available.transform.SetPositionAndRotation(position, rotation);
         available.SetActive(true); // Awake caches components on an instance's first activation.
-        available.GetComponent<IPoolable>()?.OnSpawn();
+        if (entry.Callback is Component component && component != null) entry.Callback.OnSpawn();
+        else available.GetComponent<IPoolable>()?.OnSpawn();
         return available;
     }
 
@@ -86,7 +119,7 @@ public class ObjectPooler : MonoBehaviour
     {
         if (!buckets.TryGetValue(tag, out Bucket bucket)) return 0;
         int count = 0;
-        foreach (GameObject obj in bucket.objects) if (obj != null && obj.activeSelf) count++;
+        foreach (var entry in bucket.objects) if (entry.Object != null && entry.Object.activeSelf) count++;
         return count;
     }
     private void OnDestroy() { if (Instance == this) Instance = null; }

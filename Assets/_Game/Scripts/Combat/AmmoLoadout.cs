@@ -21,6 +21,7 @@ public class AmmoLoadout : MonoBehaviour
     private VongAmCombat resonance;
     private GameManager game;
     private readonly EnemyQuery query = new EnemyQuery();
+    private UltimateController ultimate;
     private readonly HashSet<ArcaneProjectile> shots = new HashSet<ArcaneProjectile>();
     private readonly HashSet<VongAmEffect> loops = new HashSet<VongAmEffect>();
     private readonly List<Pins> pins = new List<Pins>();
@@ -39,6 +40,7 @@ public class AmmoLoadout : MonoBehaviour
     private void Awake()
     {
         Skills = GetComponent<ElementalSkills>(); player = GetComponent<PlayerManager>();
+        ultimate = GetComponent<UltimateController>();
         gun = GetComponent<PlayerCombat>().gunWeapon as GunWeapon; resonance = GetComponent<VongAmCombat>();
     }
     private void OnEnable() => Instance = this;
@@ -46,11 +48,9 @@ public class AmmoLoadout : MonoBehaviour
     private void OnState(RunState state) { if (state == RunState.Ending || state == RunState.Ended) Clear(); }
     private void Update()
     {
-        if (!CombatActive) return;
-        var ult = GetComponent<UltimateController>();
-        if (Input.GetKeyDown(KeyCode.Q) && player.combat.currentWeapon == gun && !player.combat.IsQuickThrustActive && (ult == null || !ult.isUltimateActive))
-            gun.SwitchAmmo((AmmoKind)(((int)Kind + 1) % 3));
-        if (Input.GetKeyDown(KeyCode.F) && player.combat.currentWeapon == gun && (ult == null || !ult.isUltimateActive)) gun.RequestReload();
+        if (!CombatActive || HowToPlayGuideUI.IsOpen) return;
+        // The ammo kind only changes through upgrade cards (AmmoModifier), in both aiming modes.
+        if (!PlayerProfile.SimpleControls && Input.GetKeyDown(KeyCode.F) && player.combat.currentWeapon == gun && (ultimate == null || !ultimate.isUltimateActive)) gun.RequestReload();
         for (int i = pins.Count - 1; i >= 0; i--)
             if (!pins[i].Valid || Time.time >= pins[i].expires) { ReleasePins(pins[i]); pins.RemoveAt(i); }
         if (Skills.GravityActive && CapturedCount > 0 && gravityRing == null) gravityRing = Loop("GravityAmmoCharge", Skills.GravityCenter);
@@ -115,7 +115,9 @@ public class AmmoLoadout : MonoBehaviour
     public void OnReload()
     {
         if (!CombatActive || Kind != AmmoKind.Pin) return;
-        var detonate = pins.ToArray(); pins.Clear();
+        using var lease = UnityEngine.Pool.ListPool<Pins>.Get(out var detonate);
+        detonate.AddRange(pins);
+        pins.Clear();
         foreach (var pin in detonate)
         {
             ReleasePins(pin);
@@ -164,7 +166,7 @@ public class AmmoLoadout : MonoBehaviour
                 if (tick >= 0.4f)
                 {
                     tick -= 0.4f;
-                    var enemies = query.Find((a + b) * 0.5f, Vector2.Distance(a, b) * 0.5f + 0.3f, Skills.enemyLayer).ToArray();
+                    using var lease = query.Snapshot((a + b) * 0.5f, Vector2.Distance(a, b) * 0.5f + 0.3f, Skills.enemyLayer, out var enemies);
                     foreach (var enemy in enemies)
                     {
                         if (!CombatActive) yield break;
@@ -173,7 +175,7 @@ public class AmmoLoadout : MonoBehaviour
                         float t = ab.sqrMagnitude > 0f ? Mathf.Clamp01(Vector2.Dot((Vector2)enemy.transform.position - a, ab) / ab.sqrMagnitude) : 0f;
                         if (Vector2.Distance(enemy.transform.position, a + ab * t) > 0.35f) continue;
                         Skills.PlayEffect("CircuitHit", enemy.transform.position);
-                        enemy.TakeDamage(8 + player.combat.bonusDamage / 2);
+                        enemy.TakeHit(player.combat.ScaleDamage(8f, 0.5f), DamageSource.Storm);
                     }
                 }
             }

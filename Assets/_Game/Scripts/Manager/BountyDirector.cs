@@ -63,7 +63,7 @@ public class BountyDirector : MonoBehaviour
                 if (hunts != null && nextHunt < hunts.Length && now >= hunts[nextHunt].startsAt) Begin(hunts[nextHunt++]);
                 break;
             case BountyPhase.Warning:
-                warning.Circle(location, 1.1f, 1f - Remaining / 3f, new Color(1f, 0.75f, 0.2f));
+                warning.Marker(location, 1.1f, 1f - Remaining / 3f);
                 if (now >= deadline) SpawnTarget();
                 break;
             case BountyPhase.Hunting:
@@ -72,9 +72,9 @@ public class BountyDirector : MonoBehaviour
                 else if (now >= deadline) { CancelTarget(); Resolve("TARGET ESCAPED - SURVIVAL CONTINUES", 4f); }
                 break;
             case BountyPhase.Cache:
-                cacheRing.Circle(location, 0.75f, (Mathf.Sin(now * 4f) + 1f) * 0.5f, new Color(0.5f, 1f, 0.65f));
+                cacheRing.Marker(location, 0.75f, (Mathf.Sin(now * 4f) + 1f) * 0.5f);
                 if (now >= deadline) { HideCache(); Resolve("SUPPLIES EXPIRED", 4f); }
-                else if (CanClaim && Input.GetKeyDown(KeyCode.E)) Claim();
+                else if (CanClaim) Claim();
                 break;
             case BountyPhase.Resolved:
                 if (now >= deadline) { HideCache(); Phase = BountyPhase.Idle; }
@@ -98,6 +98,7 @@ public class BountyDirector : MonoBehaviour
         if (target == null) { if (obj != null) obj.SetActive(false); Resolve("HUNT UNAVAILABLE - SURVIVAL CONTINUES", 4f); return; }
         target.SetTarget(player.transform); target.Defeated += TargetDefeated;
         deadline = game.ElapsedTime + current.duration; Phase = BountyPhase.Hunting;
+        AudioManager.Play(GameSound.EliteAppear);
     }
     private void TargetDefeated(EliteEnemy defeated)
     {
@@ -117,7 +118,7 @@ public class BountyDirector : MonoBehaviour
         player.GetComponent<UltimateController>()?.AddMana(current.mana);
         chest.sprite = chestOpen; cacheRing.Hide();
         Resolve($"SUPPLIES CLAIMED: {current.experience} XP  +{restoredHealth} HP", 4f);
-        AudioManager.Instance?.PlaySFX(AudioManager.Instance.gemCollectSFX);
+        AudioManager.Play(GameSound.ChestOpen);
         // XP can open the level-up panel: finish the claim before publishing it.
         ExperienceManager.Instance?.AddExperience(current.experience);
     }

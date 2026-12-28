@@ -7,24 +7,38 @@ public class InputHandler : MonoBehaviour
     public Vector2 mouseWorldPosition;
     
     [Header("Skill Inputs")]
-    public bool isRunSkillDown;
     public bool isDashKeyDown;
     public bool isAttackKeyDown;
     public bool isPrimaryAttackHeld;
-    public bool isSecondaryAttackDown;
 
     [Header("Weapon Switch")]
     public bool isWeapon1KeyDown;
     public bool isWeapon2KeyDown;
     public bool isWeapon3KeyDown;
 
+    // Auto-aim: the gun aims at the nearest enemy and fires on its own, so only movement,
+    // the dash lance and Awakening are left to the player (and to touch later).
+    private const float AutoAimRadius = 7f, AutoAimRefresh = 0.1f;
+    private readonly EnemyQuery autoAimQuery = new EnemyQuery();
+    private EnemyBase autoAimTarget;
+    private float nextAutoAimAt;
+    private LayerMask autoAimLayer;
+    public EnemyBase AutoAimTarget => autoAimTarget;
+
+    void Awake()
+    {
+        // Search enemies only: gems and projectiles would otherwise fill the query buffer in a crowded fight.
+        var skills = GetComponent<ElementalSkills>();
+        autoAimLayer = skills != null && skills.enemyLayer.value != 0 ? skills.enemyLayer : (LayerMask)Physics2D.AllLayers;
+    }
+
     void Update()
     {
-        if (!GameManager.AllowsGameplay)
+        if (!GameManager.AllowsGameplay || HowToPlayGuideUI.IsOpen)
         {
             moveInput = Vector2.zero;
-            isRunSkillDown = isDashKeyDown = isAttackKeyDown = false;
-            isPrimaryAttackHeld = isSecondaryAttackDown = false;
+            isDashKeyDown = isAttackKeyDown = false;
+            isPrimaryAttackHeld = false;
             isWeapon1KeyDown = isWeapon2KeyDown = isWeapon3KeyDown = false;
             return;
         }
@@ -37,13 +51,39 @@ public class InputHandler : MonoBehaviour
             mouseWorldPosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);
         }
 
-        isRunSkillDown = Input.GetKeyDown(KeyCode.Z); 
         isDashKeyDown = Input.GetKeyDown(KeyCode.Space);
         isAttackKeyDown = Input.GetMouseButtonDown(0);
         isPrimaryAttackHeld = Input.GetMouseButton(0);
-        isSecondaryAttackDown = Input.GetMouseButtonDown(1);
+        if (PlayerProfile.SimpleControls) ApplyAutoAim();
 
         HandleWeaponInput();
+    }
+
+    private void ApplyAutoAim()
+    {
+        Vector2 origin = transform.position;
+        if (Time.time >= nextAutoAimAt || autoAimTarget == null || autoAimTarget.IsDead || !autoAimTarget.gameObject.activeInHierarchy)
+        {
+            nextAutoAimAt = Time.time + AutoAimRefresh;
+            autoAimTarget = null;
+            float best = float.MaxValue;
+            foreach (EnemyBase enemy in autoAimQuery.Find(origin, AutoAimRadius, autoAimLayer))
+            {
+                float distance = ((Vector2)enemy.transform.position - origin).sqrMagnitude;
+                if (distance < best) { best = distance; autoAimTarget = enemy; }
+            }
+        }
+        if (autoAimTarget != null)
+        {
+            mouseWorldPosition = autoAimTarget.transform.position;
+            isPrimaryAttackHeld = true;
+        }
+        else
+        {
+            // No target: face the walking direction and hold fire to save ammo.
+            if (moveInput.sqrMagnitude > 0f) mouseWorldPosition = origin + moveInput * 2f;
+            isPrimaryAttackHeld = false;
+        }
     }
 
     private void HandleWeaponInput()

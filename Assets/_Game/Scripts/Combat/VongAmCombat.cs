@@ -31,11 +31,13 @@ public class VongAmCombat : MonoBehaviour
     private GameManager game;
     private VongAmEffect guardVisual;
     private float guardLeft, cooldownLeft;
+    public static bool IsResolvingBurst { get; private set; }
     public bool IsGuardActive => guardLeft > 0f;
     public float GuardRemaining => guardLeft;
     public float GuardCooldownRemaining => cooldownLeft;
     public int MarkedEnemyCount => marks.Count;
     public float BurstRadius => burstRadius;
+    public int Detonations { get; private set; }
 
     private void Awake()
     {
@@ -81,6 +83,9 @@ public class VongAmCombat : MonoBehaviour
         if (!isActiveAndEnabled || !GameManager.AllowsGameplay || enemy == null || enemy.IsDead || health.IsDead) return false;
         var mark = enemy.GetComponent<ResonanceMark>();
         if (mark == null || !mark.Consume(this)) return false;
+        Detonations++;
+        AudioManager.Play(GameSound.EchoBurst);
+        if (player.anim.Fx != null) player.anim.Fx.DetonationFlash(enemy);
         Vector3 position = enemy.transform.position;
         VongAmEffect effect = SpawnEffect(burstTag, position);
         if (effect != null) effect.Play(() => ResolveBurst(position));
@@ -103,12 +108,30 @@ public class VongAmCombat : MonoBehaviour
         filter.useTriggers = true;
         int count = Physics2D.OverlapCircle(position, burstRadius, filter, hitBuffer);
         hitEnemies.Clear();
-        int damage = burstDamage + player.combat.bonusDamage;
-        for (int i = 0; i < count; i++)
+        int damage = player.combat.ScaleDamage(burstDamage);
+        int hitCount = 0;
+        IsResolvingBurst = true;
+        try
         {
-            EnemyBase target = hitBuffer[i].GetComponentInParent<EnemyBase>();
-            if (target != null && !target.IsDead && hitEnemies.Add(target)) target.TakeDamage(damage);
-            hitBuffer[i] = null;
+            for (int i = 0; i < count; i++)
+            {
+                EnemyBase target = hitBuffer[i].GetComponentInParent<EnemyBase>();
+                if (target != null && !target.IsDead && hitEnemies.Add(target))
+                {
+                    target.TakeDamage(damage);
+                    hitCount++;
+                }
+                hitBuffer[i] = null;
+            }
+        }
+        finally
+        {
+            IsResolvingBurst = false;
+        }
+        if (hitCount > 0)
+        {
+            CombatJuiceSystem.TriggerHitstop(0.032f);
+            CombatJuiceSystem.ShowCallout(position + Vector3.up * 0.85f, GameLocalization.IsVietnamese ? "VỌNG ÂM!" : "ECHO!", new Color(0.52f, 0.96f, 1f));
         }
         GrantGuard();
     }

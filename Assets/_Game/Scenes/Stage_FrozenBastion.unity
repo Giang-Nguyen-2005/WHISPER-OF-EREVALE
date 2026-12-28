@@ -482,13 +482,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cdf93a36509228c439ef93adcfe0157e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UltimateController
-  maxMana: 20
+  maxMana: 60
   currentMana: 0
-  duration: 10
+  duration: 6
   speedBoost: 2
   specialGunObject: {fileID: 107897284}
   specialBulletTag: Bullet
-  fireRate: 0.1
+  fireRate: 0.14
   screenVFX: {fileID: 0}
   isUltimateActive: 0
 --- !u!114 &48909825
@@ -3018,14 +3018,18 @@ MonoBehaviour:
   - {fileID: 11400000, guid: c3dccc68e6d74041b282b5fe6684dd7a, type: 2}
   - {fileID: 11400000, guid: 439961294860469e9eddde9709a7c17c, type: 2}
   - {fileID: 11400000, guid: 4463279daaca40f1b229d3865d26edcd, type: 2}
-  - {fileID: 11400000, guid: 47d6414714a3416e80d537858f9a5f43, type: 2}
-  - {fileID: 11400000, guid: 77a2895165e84996abc0d80c544e2365, type: 2}
-  - {fileID: 11400000, guid: e0913daf218845d9b9c8ba1f644084f6, type: 2}
-  - {fileID: 11400000, guid: 04c4a483d8584cdda1ba6ca27c2c1cbb, type: 2}
+  - {fileID: 11400000, guid: c1a0000000000000000000000000d006, type: 2}
   - {fileID: 11400000, guid: 46ebf527a4bb57f4b8d24dffdfd04bcd, type: 2}
   - {fileID: 11400000, guid: bc652f39bf28184418d20bebbc067414, type: 2}
-  - {fileID: 11400000, guid: a9d8103771609074d95ed6629a9badfc, type: 2}
   - {fileID: 11400000, guid: 6a7d1a5af027089409a0853fca509de8, type: 2}
+  - {fileID: 11400000, guid: c1a0000000000000000000000000d007, type: 2}
+  - {fileID: 11400000, guid: c1a0000000000000000000000000d008, type: 2}
+  - {fileID: 11400000, guid: c1a0000000000000000000000000d009, type: 2}
+  offerRules:
+    newCard: 1
+    ownedLine: 1
+    perOwnedLevel: 4
+    maxLines: 5
 --- !u!4 &675205399
 Transform:
   m_ObjectHideFlags: 0
@@ -5839,11 +5843,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ExperienceManager
   currentLevel: 1
   currentExperience: 0
-  experienceToNextLevel: 30
-  baseExperience: 30
+  experienceToNextLevel: 120
+  baseExperience: 120
   multiplier: 1.1
   useLinearThresholds: 1
-  experienceStep: 14
+  experienceStep: 105
 --- !u!4 &1724966048
 Transform:
   m_ObjectHideFlags: 0
@@ -6493,17 +6497,17 @@ MonoBehaviour:
   stages:
   - title: FIRST CONTACT
     startsAt: 0
-    interval: 1.15
+    interval: 0.4
     batch: 1
-    maxAlive: 12
+    maxAlive: 30
     mix:
     - tag: Encounter_Swarm
       weight: 100
   - title: QUICKENING
     startsAt: 30
-    interval: 0.95
+    interval: 0.6
     batch: 2
-    maxAlive: 22
+    maxAlive: 40
     mix:
     - tag: Encounter_Swarm
       weight: 65
@@ -6511,9 +6515,9 @@ MonoBehaviour:
       weight: 35
   - title: COLD ADVANCE
     startsAt: 60
-    interval: 1.1
+    interval: 1.3
     batch: 2
-    maxAlive: 28
+    maxAlive: 32
     mix:
     - tag: Encounter_Swarm
       weight: 45
@@ -6523,9 +6527,9 @@ MonoBehaviour:
       weight: 25
   - title: BREAK THE LINE
     startsAt: 100
-    interval: 1.15
+    interval: 1.7
     batch: 3
-    maxAlive: 36
+    maxAlive: 32
     mix:
     - tag: Encounter_Swarm
       weight: 35
@@ -6537,9 +6541,9 @@ MonoBehaviour:
       weight: 25
   - title: LAST PUSH
     startsAt: 140
-    interval: 0.9
+    interval: 1.6
     batch: 3
-    maxAlive: 42
+    maxAlive: 34
     mix:
     - tag: Encounter_Swarm
       weight: 35
@@ -6555,6 +6559,31 @@ MonoBehaviour:
     batch: 0
     maxAlive: 18
     mix: []
+  surges:
+  - startsAt: 36
+    count: 30
+    maxAlive: 60
+    mix:
+    - tag: Encounter_Swarm
+      weight: 30
+    - tag: Encounter_Runner
+      weight: 70
+  - startsAt: 90
+    count: 26
+    maxAlive: 58
+    mix:
+    - tag: Encounter_Swarm
+      weight: 50
+    - tag: Encounter_Runner
+      weight: 50
+  - startsAt: 150
+    count: 28
+    maxAlive: 60
+    mix:
+    - tag: Encounter_Swarm
+      weight: 55
+    - tag: Encounter_Runner
+      weight: 45
   bossPoolTag: Boss_RimeBastion
   bossSpawnOffset: {x: 4.5, y: 0.8}
 --- !u!4 &1845411548

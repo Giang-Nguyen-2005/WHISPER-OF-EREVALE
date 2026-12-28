@@ -33,13 +33,13 @@ public class FireballDamage : MonoBehaviour
             int finalDamage = baseDamage;
             if (player != null && player.combat != null)
             {
-                finalDamage = Mathf.RoundToInt((baseDamage + player.combat.bonusDamage));
+                finalDamage = player.combat.ScaleDamage(baseDamage);
             }
 
             EnemyBase enemy = other.GetComponentInParent<EnemyBase>();
             if (enemy != null) elemental?.Ignite(enemy);
             // Apply burn before the direct hit, so a lethal flame hit can explode.
-            hitTarget.TakeDamage(finalDamage);
+            if (enemy != null) enemy.TakeHit(finalDamage, DamageSource.Fire); else hitTarget.TakeDamage(finalDamage);
 
             // 5. Ghi lại thời gian vừa đốt
             lastHitTimes[other] = Time.time;

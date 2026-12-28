@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
   actorName: Runner
   maxHealth: 70
-  baseSpeed: 2.45
+  baseSpeed: 2.9
   attackRange: 0.65
   attackCooldown: 1.4
   contactDamage: 5

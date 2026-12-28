@@ -1,20 +1,22 @@
 using System.Collections;
-using Unity.VisualScripting;
 using UnityEngine;
 
 public class RangedEnemy : EnemyBase
 {
     private RangedEnemyData rangedData;
-    [SerializeField, Min(0f)] private float warningSeconds;
+    [SerializeField, Min(0f)] private float warningSeconds = 0.42f;
     private CombatTelegraph warning;
     private bool shotPending;
+    private bool hasLockedAim;
+    private Vector2 lockedDirection = Vector2.right;
+    private float EffectiveWarningSeconds => warningSeconds > 0f ? warningSeconds : 0.42f;
     protected override void Awake()
     {
         base.Awake();
         rangedData = (RangedEnemyData)data;
-        if (warningSeconds > 0f) warning = new CombatTelegraph(transform);
+        warning = new CombatTelegraph(transform);
     }
-    public override void ResetEnemy() { base.ResetEnemy(); shotPending = false; warning?.Hide(); }
+    public override void ResetEnemy() { base.ResetEnemy(); shotPending = false; hasLockedAim = false; warning?.Hide(); }
 
     protected override void FixedUpdate()
     {
@@ -58,13 +60,38 @@ public class RangedEnemy : EnemyBase
     {
         isAttacking = true;
         rb.linearVelocity = Vector2.zero;
+        hasLockedAim = false;
+        PixelFx.Play("WindupGlint", (Vector2)transform.position + Vector2.up * 0.3f);
 
-        if (warningSeconds > 0f)
+        float warnTime = EffectiveWarningSeconds;
+        float elapsed = 0f;
+        Vector2 aimDir = playerTransform != null ? ((Vector2)(playerTransform.position - transform.position)).normalized : Vector2.right;
+        if (aimDir.sqrMagnitude < 0.0001f) aimDir = Vector2.right;
+
+        while (elapsed < warnTime)
         {
-            warning?.Circle(transform.position, 0.45f, 0.5f, new Color(1f, 0.65f, 0.2f));
-            yield return new WaitForSeconds(warningSeconds);
-            warning?.Hide();
+            if (!GameManager.AllowsGameplay || isDead || IsControlLocked || playerTransform == null)
+            {
+                warning?.Hide();
+                isAttacking = false;
+                yield break;
+            }
+            float progress = elapsed / warnTime;
+            // Track player gently for the first 60% of the warning, then lock aim so the player can dodge!
+            if (progress < 0.6f)
+            {
+                Vector2 toPlayer = playerTransform.position - transform.position;
+                if (toPlayer.sqrMagnitude > 0.0001f) aimDir = toPlayer.normalized;
+            }
+            lockedDirection = aimDir;
+            hasLockedAim = true;
+            float dist = Mathf.Clamp(Vector2.Distance(transform.position, playerTransform.position), 2.2f, 4.5f);
+            warning?.AimShot(transform.position, lockedDirection, dist, progress);
+            elapsed += Time.deltaTime;
+            yield return null;
         }
+        warning?.Hide();
+
         if (GameManager.AllowsGameplay && !isDead && !IsControlLocked) { shotPending = true; anim.SetTrigger("Attack"); }
         
         yield return new WaitForSeconds(data.attackCooldown);
@@ -73,7 +100,11 @@ public class RangedEnemy : EnemyBase
     }
     void SpawnBullet()
     {
-        Vector2 direction = (playerTransform.position - transform.position).normalized;
+        Vector2 direction = hasLockedAim
+            ? lockedDirection
+            : (playerTransform.position - transform.position).normalized;
+        if (direction.sqrMagnitude < 0.0001f) direction = Vector2.right;
+        hasLockedAim = false;
         float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
 
         Vector2 spawnPos = (Vector2)transform.position + direction * 0.5f;
@@ -85,12 +116,13 @@ public class RangedEnemy : EnemyBase
         if (bulletObj != null && bulletObj.TryGetComponent(out Bullet bulletScpript))
         {
             LayerMask enemyLayer = LayerMask.GetMask("TargetSpear");
-            bulletScpript.Init(data.contactDamage, rangedData.bulletSpeed, enemyLayer, rangedData.bulletLifeTime , data.shakeData);
+            bulletScpript.Init(ContactDamage, rangedData.bulletSpeed, enemyLayer, rangedData.bulletLifeTime , data.shakeData);
+            AudioManager.Play(GameSound.EnemyShot);
         }
     }
     public override void PerformAttackLogic()
     {
-        if (!GameManager.AllowsGameplay || isDead || IsPushed || IsControlLocked || playerTransform == null || (warningSeconds > 0f && !shotPending))
+        if (!GameManager.AllowsGameplay || isDead || IsPushed || IsControlLocked || playerTransform == null || !shotPending)
         {
             if (rb != null) rb.linearVelocity = Vector2.zero;
             return;
@@ -98,5 +130,5 @@ public class RangedEnemy : EnemyBase
         shotPending = false;
         SpawnBullet();
     }
-    protected override void OnDisable() { shotPending = false; warning?.Hide(); base.OnDisable(); }
+    protected override void OnDisable() { shotPending = false; hasLockedAim = false; warning?.Hide(); base.OnDisable(); }
 }

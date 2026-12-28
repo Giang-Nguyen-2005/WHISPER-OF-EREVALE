@@ -24,14 +24,12 @@ public static class CampaignImporter
         catalog.theme=AssetDatabase.LoadAssetAtPath<FrontEndTheme>("Assets/_Game/Data/UI/FrontEndTheme.asset");
         catalog.heroController=player.transform.Find("Visuals").GetComponent<Animator>().runtimeAnimatorController;
         catalog.heroSprite=player.transform.Find("Visuals").GetComponent<SpriteRenderer>().sprite;
-        catalog.purchaseSound=UnityEngine.Object.FindFirstObjectByType<AudioManager>().gemCollectSFX;
-        PrepareAudio(UnityEngine.Object.FindFirstObjectByType<AudioManager>());
         catalog.shopIcons=new[]{catalog.theme.vitalityIcon,catalog.theme.gemIcon,catalog.theme.manaIcon,
             Icon("Icon_Ricochet"),Icon("Icon_Return"),FindSpeedIcon()};
         CampaignBossImporter.Import(pool);
         var allPools=pool.pools.Select(CopyPool).ToArray();
         catalog.stages=new[]{
-            Stage("mire_fen","MIRE FEN",0,"Boss_MireWarden","Learn the hunt.\nBreak the Mire Warden.",Color.white,new Color(0.12f,0.17f,0.12f),pool),
+            Stage("mire_fen","MIRE FEN",0,"Boss_MireWarden","Learn the hunt.\nBreak the Mire Warden.",new Color(0.93f,0.97f,0.94f),new Color(0.12f,0.17f,0.12f),pool),
             Stage("venom_hollow","VENOM HOLLOW",1,"Boss_BlightMatriarch","Avoid venom pools.\nControl the brood.",new Color(0.78f,1f,0.8f),new Color(0.08f,0.16f,0.11f),pool),
             Stage("frozen_bastion","FROZEN BASTION",2,"Boss_RimeBastion","Read returning blades.\nEscape the ice ring.",new Color(0.75f,0.87f,1f),new Color(0.12f,0.17f,0.24f),pool),
             Stage("eclipse_sanctum","ECLIPSE SANCTUM",3,"Boss_EclipseArchon","Dodge the constellation.\nSurvive totality.",new Color(0.8f,0.7f,0.96f),new Color(0.12f,0.08f,0.19f),pool)
@@ -66,13 +64,21 @@ public static class CampaignImporter
         var spawner=UnityEngine.Object.FindFirstObjectByType<EnemySpawner>();
         string[] tags={"Encounter_Swarm","Encounter_Runner","Encounter_Bulwark","Encounter_Ranged"};
         int ranged=index==3?35:25,runner=index==1?40:30,tank=index==2?30:20;
+        // Later stages ease off after 60 s: enemies are tougher and a run only collects 10-12 cards (docs/BALANCE.md).
+        float[] cross={0.95f,1.15f,1.3f,1.4f},line={1f,1.4f,1.7f,1.9f},push={0.8f,1.25f,1.6f,1.8f};
+        int[] crossCap={38,34,32,30},lineCap={42,36,32,30},pushCap={48,38,34,32};
         spawner.ConfigureEncounter(player.transform,tags,new[]{
-            Wave("FIRST CONTACT",0,1.15f,1,12, Mix(tags[0],100)),
-            Wave("QUICKENING",30,0.95f,2,22,Mix(tags[0],65),Mix(tags[1],35)),
-            Wave(index==1?"THE BROOD STIRS":index==2?"COLD ADVANCE":index==3?"FALLING STARS":"CROSSFIRE",60,1.1f,2,28,Mix(tags[0],45),Mix(tags[1],runner),Mix(tags[3],ranged)),
-            Wave("BREAK THE LINE",100,1.15f,3,36,Mix(tags[0],35),Mix(tags[1],runner),Mix(tags[2],tank),Mix(tags[3],ranged)),
-            Wave("LAST PUSH",140,0.9f,3,42,Mix(tags[0],35),Mix(tags[1],runner),Mix(tags[2],tank),Mix(tags[3],ranged)),
+            Wave("FIRST CONTACT", 0, 0.4f, 1, 30, Mix(tags[0],100)),
+            Wave("QUICKENING", 30, 0.6f, 2, 40, Mix(tags[0],65),Mix(tags[1],35)),
+            Wave(index==1?"THE BROOD STIRS":index==2?"COLD ADVANCE":index==3?"FALLING STARS":"CROSSFIRE", 60, cross[index], 2, crossCap[index], Mix(tags[0],45),Mix(tags[1],runner),Mix(tags[3],ranged)),
+            Wave("BREAK THE LINE", 100, line[index], 3, lineCap[index], Mix(tags[0],35),Mix(tags[1],runner),Mix(tags[2],tank),Mix(tags[3],ranged)),
+            Wave("LAST PUSH", 140, push[index], 3, pushCap[index], Mix(tags[0],35),Mix(tags[1],runner),Mix(tags[2],tank),Mix(tags[3],ranged)),
             Wave("GATHER YOUR STRENGTH",165,3,0,18)
+        }, new[] { // Surges
+            // Give players a few seconds to read the new runners before the first encirclement.
+            new EnemySpawner.Surge { startsAt = 40 - 2 * index, count = 30, maxAlive = 60, mix = new[] { Mix(tags[0], 30), Mix(tags[1], 70) } },
+            new EnemySpawner.Surge { startsAt = 90, count = 26, maxAlive = 58, mix = new[] { Mix(tags[0], 50), Mix(tags[1], 50) } },
+            new EnemySpawner.Surge { startsAt = 150, count = 28, maxAlive = 60, mix = new[] { Mix(tags[0], 55), Mix(tags[1], 45) } }
         });
         spawner.SetBossTag(catalog.stages[index].bossTag);
         spawner.SetBossSpawnOffset(index==0?new Vector2(0,5.5f):new Vector2(4.5f,0.8f));
@@ -124,8 +130,7 @@ public static class CampaignImporter
         var map=floor.GetComponentsInChildren<Tilemap>().OrderByDescending(t=>t.cellBounds.size.x*t.cellBounds.size.y).FirstOrDefault();
         if(map!=null)floor.transform.position-=map.transform.TransformPoint(map.localBounds.center);
         foreach(var collider in floor.GetComponentsInChildren<Collider2D>())collider.enabled=false;
-        var director=new GameObject("Camp",typeof(CampHub),typeof(CampHubUI),typeof(AudioSource));var hub=director.GetComponent<CampHub>();hub.campaign=catalog;
-        hub.sound=director.GetComponent<AudioSource>();hub.sound.playOnAwake=false;
+        var director=new GameObject("Camp",typeof(CampHub),typeof(CampHubUI));var hub=director.GetComponent<CampHub>();hub.campaign=catalog;
         var actor=new GameObject("Camp Adventurer",typeof(Rigidbody2D),typeof(CapsuleCollider2D));actor.transform.position=new Vector3(0,-2,0);
         var rb=actor.GetComponent<Rigidbody2D>();rb.gravityScale=0;rb.constraints=RigidbodyConstraints2D.FreezeRotation;
         actor.GetComponent<CapsuleCollider2D>().size=new Vector2(0.42f,0.55f);
@@ -149,16 +154,6 @@ public static class CampaignImporter
         EditorSceneManager.SaveScene(scene,HubScene);
     }
     private static Material Core=>AssetDatabase.LoadAssetAtPath<Material>("Assets/_Game/Art/PixelFX/ElementalSkills/ElementalCore.mat");
-    private static void PrepareAudio(AudioManager source)
-    {
-        Folder("Assets/_Game/Prefabs/Campaign");var root=new GameObject("Camp Audio",typeof(AudioManager));
-        try {
-            var manager=root.GetComponent<AudioManager>();EditorUtility.CopySerialized(source,manager);
-            var music=root.AddComponent<AudioSource>();var sound=root.AddComponent<AudioSource>();music.playOnAwake=sound.playOnAwake=false;music.loop=true;
-            var settings=new SerializedObject(manager);settings.FindProperty("musicSource").objectReferenceValue=music;settings.FindProperty("sfxSource").objectReferenceValue=sound;settings.ApplyModifiedPropertiesWithoutUndo();
-            PrefabUtility.SaveAsPrefabAsset(root,"Assets/_Game/Prefabs/Campaign/CampAudio.prefab");
-        } finally {UnityEngine.Object.DestroyImmediate(root);}
-    }
     private static GameObject Prop(string name,Sprite sprite,Vector2 position,float scale)
     {var obj=new GameObject(name,typeof(SpriteRenderer));obj.transform.position=position;obj.transform.localScale=Vector3.one*scale;var renderer=obj.GetComponent<SpriteRenderer>();renderer.sprite=sprite;renderer.sharedMaterial=Core;renderer.sortingLayerName="Player";renderer.sortingOrder=-Mathf.RoundToInt(position.y*100);return obj;}
     private static void Obstacle(GameObject obj,Vector2 size,Vector2 offset){var collider=obj.AddComponent<BoxCollider2D>();collider.size=size;collider.offset=offset;}

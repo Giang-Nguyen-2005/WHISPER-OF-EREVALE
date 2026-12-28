@@ -28,10 +28,11 @@ public class MapController : MonoBehaviour
             if (Camera.main != null)
             {
                 Camera.main.gameObject.AddComponent<BiomeWeather>().Configure(biome);
-                if (Camera.main.GetComponent<BiomePixelCamera>() == null) Camera.main.gameObject.AddComponent<BiomePixelCamera>();
             }
             if (biome.biomeId == "AshenDesert") player.gameObject.AddComponent<BiomeWaterRipple>().Configure(biome);
         }
+        // Every stage draws on whole screen pixels; otherwise a hairline of the next tile shows between tiles.
+        if (Camera.main != null && Camera.main.GetComponent<BiomePixelCamera>() == null) Camera.main.gameObject.AddComponent<BiomePixelCamera>();
         currentChunkPosition = PlayerCoordinate(); UpdateMapChunks();
     }
     private Vector2Int PlayerCoordinate() => new Vector2Int(Mathf.RoundToInt(player.position.x / chunkSize), Mathf.RoundToInt(player.position.y / chunkSize));
@@ -65,6 +66,7 @@ public class MapController : MonoBehaviour
         chunk.transform.position = position;
         if (biome != null) chunk.GetComponent<SurvivalTerrainChunk>().Paint(biome, coordinate, player);
         StageRun.ApplyChunk(chunk);
+        GroundScatter.Apply(chunk, coordinate, chunkSize, biome);
         chunk.SetActive(true); activeChunks.Add(coordinate, chunk);
     }
 }

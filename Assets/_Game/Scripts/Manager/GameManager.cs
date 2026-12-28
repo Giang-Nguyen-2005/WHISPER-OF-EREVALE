@@ -37,6 +37,7 @@ public class GameManager : MonoBehaviour
     {
         if (Instance != null && Instance != this) { Destroy(gameObject); return; }
         Instance = this;
+        if (GetComponent<RunTelemetry>() == null) gameObject.AddComponent<RunTelemetry>();
         State = waitForStart ? RunState.Ready : RunState.Playing;
         Time.timeScale = waitForStart ? 0f : 1f;
         if (gameOverPanel != null) gameOverPanel.SetActive(false);
@@ -85,6 +86,7 @@ public class GameManager : MonoBehaviour
     {
         if (!requireBossVictory || State != RunState.Playing || boss == null || ActiveBoss != null) return false;
         ActiveBoss = boss;
+        AudioManager.Play(GameSound.BossAppear);
         return true;
     }
 
@@ -131,6 +133,7 @@ public class GameManager : MonoBehaviour
         if (!requireBossVictory) ElapsedTime = Mathf.Min(ElapsedTime, survivalDuration);
         if (GetComponent<FrontEndUI>() != null) TryClaimReward();
         SetState(RunState.Ended);
+        AudioManager.Play(won ? GameSound.Victory : GameSound.Defeat);
         StopPlayer();
         if (gameOverPanel != null) gameOverPanel.SetActive(true);
     }
@@ -147,7 +150,7 @@ public class GameManager : MonoBehaviour
         var player = FindFirstObjectByType<PlayerManager>();
         if (player == null) return;
         player.movement.StopMovement();
-        player.combat.currentWeapon?.OnUnequip();
+        player.combat.StopWeapons();
         player.GetComponent<UltimateController>()?.CancelUltimate();
     }
 
@@ -183,7 +186,8 @@ public class GameManager : MonoBehaviour
     {
         if (RewardSaved) return true;
         if (string.IsNullOrEmpty(runId)) { CoinsEarned = 0; RewardSaved = true; return true; }
-        CoinsEarned = PlayerProfile.RewardAmount(KillCount, ElapsedTime, HasWon);
+        // Harder stages pay a flat victory bonus so the campaign curve is also an economy curve.
+        CoinsEarned = PlayerProfile.RewardAmount(KillCount, ElapsedTime, HasWon) + (HasWon ? StageDifficulty.VictoryGoldBonus : 0);
         var stage = GetComponent<StageRun>();
         bool saved = PlayerProfile.Reward(runId, CoinsEarned, out int awarded, out string error, stage != null ? stage.Stage.id : null, stage != null ? stage.stageIndex : -1, HasWon);
         RewardSaved = saved; RewardError = error;

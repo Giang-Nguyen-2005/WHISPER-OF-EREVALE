@@ -21,6 +21,7 @@ public class EnemyElementalState : MonoBehaviour
     private void Awake()
     {
         enemy = GetComponent<EnemyBase>();
+        if (enemy != null) enemy.RegisterElementalState(this);
         animator = GetComponentInChildren<Animator>();
         spriteRenderer = GetComponentInChildren<SpriteRenderer>();
         normalAnimatorSpeed = animator != null ? animator.speed : 1f;
@@ -99,7 +100,7 @@ public class EnemyElementalState : MonoBehaviour
         {
             nextBurnTick += 0.5f;
             tickingBurn = true;
-            enemy.TakeDamage(5);
+            enemy.TakeHit(burnOwner.BurnTick, DamageSource.Tick);
             tickingBurn = false;
         }
         if (Time.time >= burnUntil && nextBurnTick > burnUntil) burnOwner = null;

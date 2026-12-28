@@ -6,12 +6,16 @@ public class PlayerVisuals : MonoBehaviour
     [SerializeField] private Animator shadowAnimator;
 
     private PlayerManager player;
+    /// <summary>Flashes and dash trail; null until Start.</summary>
+    public PlayerSpriteFx Fx { get; private set; }
 
     void Start()
     {
         player = GetComponent<PlayerManager>();
         if (playerAnimator == null) playerAnimator = transform.Find("Visuals")?.GetComponent<Animator>();
         if (shadowAnimator == null) shadowAnimator = transform.Find("Shadow")?.GetComponent<Animator>();
+        Fx = gameObject.AddComponent<PlayerSpriteFx>();
+        Fx.Setup(playerAnimator != null ? playerAnimator.GetComponent<SpriteRenderer>() : null, player.movement);
     }
 
     void Update()
@@ -26,7 +30,7 @@ public class PlayerVisuals : MonoBehaviour
 
         playerAnimator.SetFloat("Speed", speed, 0.03f, Time.deltaTime);
 
-        float blendMultiplier = player.movement.isRunSkillActive ? 1f : 0.5f;
+        const float blendMultiplier = 0.5f; // Walk ring of the blend tree; the outer ring was the old sprint.
 
         playerAnimator.SetFloat("InputX", lookDir.x * blendMultiplier);
         playerAnimator.SetFloat("InputY", lookDir.y * blendMultiplier);
@@ -41,8 +45,10 @@ public class PlayerVisuals : MonoBehaviour
     public void TriggerDash() 
     { 
         playerAnimator.SetTrigger("Dash"); 
-        if(shadowAnimator != null) shadowAnimator.SetTrigger("Dash Shadow"); 
+        TriggerDashShadow();
     }
+    // The dash lance plays the thrust on the body, so only the shadow uses its dash clip.
+    public void TriggerDashShadow() { if (shadowAnimator != null) shadowAnimator.SetTrigger("Dash Shadow"); }
 
     public void TriggerAttack() => playerAnimator.SetTrigger("Attack");
     public void TriggerDeath() { playerAnimator.SetTrigger("Death"); if(shadowAnimator != null) shadowAnimator.SetTrigger("Death Shadow"); }
@@ -56,5 +62,7 @@ public class PlayerVisuals : MonoBehaviour
         playerAnimator.SetBool("Shoot", false);
         playerAnimator.SetBool("isReloading", false);
     }
+    // Leaves the long thrust clip at once, so the gun never fires from the spear pose.
+    public void ShowGunPose() => playerAnimator.Play("Idle_Gun", 0);
     public void UpdateWeaponAnimation(int id) => playerAnimator.SetInteger("WeaponType", id);
 }

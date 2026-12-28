@@ -24,10 +24,15 @@ public class PlayerHealth : MonoBehaviour, IDamageable
     private void PublishHealth() => PlayerEvents.OnHealthChanged?.Invoke(currentHealth, GetTotalMaxHealth());
     public int Heal(int amount)
     {
-        if (!GameManager.AllowsGameplay || isDead || amount <= 0) return 0;
+        return GameManager.AllowsGameplay ? Restore(amount) : 0;
+    }
+    /// <summary>Heals even while the game is held, which is when upgrade cards are applied.</summary>
+    public int Restore(int amount)
+    {
+        if (isDead || amount <= 0) return 0;
         int before = currentHealth;
         currentHealth = Mathf.Min(GetTotalMaxHealth(), currentHealth + amount);
-        if (currentHealth != before) PublishHealth();
+        if (currentHealth != before) { PublishHealth(); CombatJuiceSystem.ShowPlayer(transform.position, currentHealth - before, true); }
         return currentHealth - before;
     }
     public void UpdateMaxHealth(float value, StatModifier.StatOperation operation)
@@ -41,15 +46,21 @@ public class PlayerHealth : MonoBehaviour, IDamageable
     public void TakeDamage(int damage)
     {
         if (!GameManager.AllowsGameplay || isDead || isInvincible || damage <= 0) return;
+        // Checked before the Echo guard, so a dash never spends it.
+        if (player != null && player.movement != null && player.movement.IsInvulnerable) return;
         if (resonance != null && resonance.TryBlockDamage())
         {
+            AudioManager.Play(GameSound.GuardBlock);
             StartCoroutine(Invincibility());
             return;
         }
+        int before = currentHealth;
         currentHealth = Mathf.Max(0, currentHealth - damage);
+        PlayerEvents.OnDamageTaken?.Invoke(before - currentHealth);
+        CombatJuiceSystem.ShowPlayer(transform.position, before - currentHealth, false);
         PublishHealth();
         StartCoroutine(HitFlash());
-        AudioManager.Instance?.PlaySFX(AudioManager.Instance.hitSFX);
+        AudioManager.Play(GameSound.PlayerHurt);
         if (currentHealth == 0) Die();
         else StartCoroutine(Invincibility());
     }
@@ -64,15 +75,12 @@ public class PlayerHealth : MonoBehaviour, IDamageable
         SpriteRenderer sprite = player.anim.GetComponentInChildren<SpriteRenderer>();
         if (sprite == null) yield break;
         Transform visual = sprite.transform;
-        Color color = sprite.color;
         Vector3 scale = visual.localScale;
-        sprite.color = new Color(2f, 2f, 2f, 1f);
+        // White blinks instead of a red tint: red vanished inside the red attack warnings.
+        if (player.anim.Fx != null) player.anim.Fx.HurtFlash();
         visual.localScale = scale * 1.15f;
         yield return new WaitForSecondsRealtime(0.08f);
-        sprite.color = new Color(2.4f, 0.6f, 0.6f, 1f);
         visual.localScale = scale;
-        yield return new WaitForSecondsRealtime(0.075f);
-        sprite.color = color;
     }
     private void Die()
     {
@@ -80,6 +88,7 @@ public class PlayerHealth : MonoBehaviour, IDamageable
         isDead = true;
         player.movement.StopMovement();
         player.anim.TriggerDeath();
+        AudioManager.Play(GameSound.PlayerDeath);
         PlayerEvents.OnPlayerDeath?.Invoke();
         GameManager.Instance?.EndGame();
     }

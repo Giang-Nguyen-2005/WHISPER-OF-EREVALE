@@ -15,6 +15,15 @@ public class CampaignBoss : BossEnemy
     private int cycle, heavyCount, dashPass;
     private bool emitted, readyPhase2, dashHit, clearedForEnd;
     private Vector2 aim, attackOrigin, targetPoint;
+    // Warnings: the main one plus round zones (spires, meteors, pools). They fill until the moment of the hit.
+    private readonly List<CombatTelegraph> zones = new List<CombatTelegraph>();
+    private readonly List<CombatTelegraph> blasts = new List<CombatTelegraph>();
+    private readonly List<Vector2> blastPoints = new List<Vector2>();
+    private float warned, hitsAt, blastsAt, blastRadius;
+    private bool warningShown;
+    private const float NovaRadius = 2.6f, SpireRadius = 0.65f, MeteorRadius = 1.2f, DashRadius = 0.85f, BeamRange = 9f, BeamAngle = 35f, BeamRadius = 0.55f;
+    private float DashSpeed => readyPhase2 ? 10f : 8f;
+    private bool BeamNext => kind == Kind.Eclipse && readyPhase2 && heavyCount % 2 != 0;
     private readonly HashSet<HostileProjectile> projectiles = new HashSet<HostileProjectile>();
     private readonly HashSet<VongAmEffect> loops = new HashSet<VongAmEffect>();
     private readonly Dictionary<EnemyBase, int> minions = new Dictionary<EnemyBase, int>();
@@ -22,14 +31,19 @@ public class CampaignBoss : BossEnemy
     public bool CanResolve => isActiveAndEnabled && !IsDead && GameManager.AllowsGameplay;
     public override string DisplayName => title;
     public override bool UsePhase2Art => readyPhase2;
-    protected override bool IsExposed => state == Phase.Recovery;
+    public override bool IsExposed => state == Phase.Recovery;
+    public override bool IsTransforming => state == Phase.Transform;
+    public override bool AttackIncoming => warningShown && warned < hitsAt &&
+        (state == Phase.WindLight || state == Phase.WindHeavy || state == Phase.CastLight || state == Phase.CastHeavy);
+    public override float WarningProgress => Mathf.Clamp01(warned / Mathf.Max(0.01f, hitsAt));
     public override float VisualProgress => Mathf.Clamp01(age / Mathf.Max(0.01f, duration));
     public override Vector2 VisualDirection => state == Phase.Move && playerTransform != null ? (Vector2)(playerTransform.position - transform.position) : aim;
     public override string VisualState => IsDead ? "Death" : state == Phase.Arrival ? "Idle" : state == Phase.Move ? MoveClip :
         state == Phase.WindLight ? LightWindup : state == Phase.CastLight ? LightCast : state == Phase.WindHeavy ? HeavyWindup :
         state == Phase.CastHeavy ? HeavyCast : state == Phase.Transform ? "Phase2Transform" : "Recovery";
     public override string ActionLabel => state == Phase.Transform ? "TRANSFORMING" : IsExposed ? "EXPOSED" :
-        state == Phase.WindLight ? "PROJECTILES INCOMING" : state == Phase.WindHeavy ? "HEAVY ATTACK INCOMING" : state == Phase.Move ? "PURSUING" : "ATTACKING";
+        AttackIncoming ? (state == Phase.WindLight || state == Phase.CastLight ? "PROJECTILES INCOMING" : "HEAVY ATTACK INCOMING") :
+        state == Phase.Move ? "PURSUING" : "ATTACKING";
     private string MoveClip => kind == Kind.Blight ? "Skitter" : kind == Kind.Rime ? "March" : "Float";
     private string LightWindup => kind == Kind.Blight ? "SpitWindup" : kind == Kind.Rime ? "ThrowWindup" : "VolleyWindup";
     private string LightCast => kind == Kind.Blight ? "SpitCast" : kind == Kind.Rime ? "ThrowCast" : "VolleyCast";
@@ -47,12 +61,12 @@ public class CampaignBoss : BossEnemy
         if (!CanResolve)
         {
             if (!clearedForEnd && (IsDead || GameManager.Instance != null && (GameManager.Instance.State == RunState.Ending || GameManager.Instance.State == RunState.Ended)))
-            { clearedForEnd = true; warning.Hide(); ClearOwned(); if (!IsDead) StopAllCoroutines(); }
+            { clearedForEnd = true; ClearOwned(); if (!IsDead) StopAllCoroutines(); }
             return;
         }
         if (playerTransform == null || IsPushed || IsControlLocked) return;
         if (!readyPhase2 && IsEnraged && state != Phase.Transform)
-        { warning.Hide(); Enter(Phase.Transform, Clip("Phase2Transform").Duration); }
+        { StopWarning(); Enter(Phase.Transform, Clip("Phase2Transform").Duration); }
         age += Time.deltaTime;
         if (state == Phase.Move)
         {
@@ -60,15 +74,11 @@ public class CampaignBoss : BossEnemy
             if (nextAttack <= 0f) BeginAttack((cycle++ % 2) != 0);
             return;
         }
-        if (state == Phase.WindLight) warning.Lane(attackOrigin, aim, 8f, 0.8f, VisualProgress);
-        if (state == Phase.WindHeavy)
-        {
-            if (kind == Kind.Rime) warning.Circle(attackOrigin, 2.6f, VisualProgress, new Color(0.7f, 0.85f, 1f));
-            else warning.Lane(attackOrigin, aim, kind == Kind.Blight ? 4.5f : 9f, kind == Kind.Blight ? 1.5f : 0.7f, VisualProgress);
-        }
+        if (warningShown) { warned += Time.deltaTime; DrawWarning(); }
         if ((state == Phase.CastLight || state == Phase.CastHeavy) && !emitted && age + 0.000001f >= Clip(VisualState).ImpactTime)
         {
             emitted = true;
+            AudioManager.Play(GameSound.BossAttack);
             if (state == Phase.CastLight) LightAttack(); else HeavyAttack();
         }
         if (state == Phase.CastHeavy && kind == Kind.Blight && emitted && readyPhase2)
@@ -80,10 +90,11 @@ public class CampaignBoss : BossEnemy
         switch (state)
         {
             case Phase.Arrival: Enter(Phase.Move, 1f); break;
-            case Phase.WindLight: warning.Hide(); Enter(Phase.CastLight, Clip(LightCast).Duration); break;
+            case Phase.WindLight: Enter(Phase.CastLight, Clip(LightCast).Duration); break;
             case Phase.WindHeavy:
-                warning.Hide(); dashHit = false; trailTimer = 0f; Enter(Phase.CastHeavy, Clip(HeavyCast).Duration); break;
+                dashHit = false; trailTimer = 0f; Enter(Phase.CastHeavy, Clip(HeavyCast).Duration); break;
             case Phase.CastHeavy:
+                if (kind == Kind.Blight) StopWarning();
                 if (kind == Kind.Blight && readyPhase2 && dashPass == 0) { dashPass = 1; BeginAttack(true, true); break; }
                 if (kind == Kind.Blight && readyPhase2) Ring("ChitinSpine", 16, 5.5f, 5);
                 Enter(Phase.Recovery, readyPhase2 ? 0.9f : 1.2f); break;
@@ -98,8 +109,8 @@ public class CampaignBoss : BossEnemy
         if (ApplyPushMovement() || ApplyElementalMovement()) return;
         if (state == Phase.CastHeavy && kind == Kind.Blight && emitted)
         {
-            rb.linearVelocity = aim * (readyPhase2 ? 10f : 8f);
-            if (!dashHit && HitPlayer(rb.position + aim * Time.fixedDeltaTime * 8f, 0.85f, readyPhase2 ? 14 : 10)) dashHit = true;
+            rb.linearVelocity = aim * DashSpeed;
+            if (!dashHit && HitPlayer(rb.position + aim * Time.fixedDeltaTime * 8f, DashRadius, readyPhase2 ? 14 : 10)) dashHit = true;
         }
         else if (state == Phase.Move)
         {
@@ -108,7 +119,7 @@ public class CampaignBoss : BossEnemy
             float desired = kind == Kind.Blight ? 3f : 4.5f;
             if (delta.magnitude < desired - 1f) direction = -direction;
             else if (delta.magnitude < desired) direction = Vector2.Perpendicular(direction) * 0.55f;
-            float slow = GetComponent<EnemyElementalState>()?.MovementMultiplier ?? 1f;
+            float slow = ElementalSpeed;
             rb.linearVelocity = direction * data.baseSpeed * slow * (readyPhase2 ? 1.15f : 1f);
             anim.SetFloat("InputX", direction.x); anim.SetFloat("InputY", direction.y);
         }
@@ -121,6 +132,68 @@ public class CampaignBoss : BossEnemy
         aim = (targetPoint - attackOrigin).normalized; if (aim.sqrMagnitude == 0f) aim = Vector2.down;
         if (heavy && !secondDash) { heavyCount++; dashPass = 0; }
         Enter(heavy ? Phase.WindHeavy : Phase.WindLight, secondDash ? 0.3f : Clip(heavy ? HeavyWindup : LightWindup).Duration * (readyPhase2 ? 0.8f : 1f));
+        PlanWarning(heavy);
+    }
+    private void PlanWarning(bool heavy)
+    {
+        StopWarning();
+        warningShown = true; warned = 0f;
+        float emitAt = duration + Clip(heavy ? HeavyCast : LightCast).ImpactTime;
+        hitsAt = blastsAt = emitAt;
+        if (heavy && kind == Kind.Rime)
+        {
+            hitsAt += Delay("FrostNova"); blastsAt += Delay("GlacialSpire"); blastRadius = SpireRadius;
+            if (readyPhase2) for (int i = 0; i < 6; i++) blastPoints.Add(targetPoint + (Vector2)(Quaternion.Euler(0, 0, i * 60f) * Vector2.right) * 2.3f);
+        }
+        else if (heavy && kind == Kind.Eclipse && readyPhase2 && !BeamNext)
+        {
+            blastsAt += Delay("MeteorZone"); blastRadius = MeteorRadius;
+            for (int i = 0; i < 5; i++) blastPoints.Add(targetPoint + (i == 0 ? Vector2.zero : UnityEngine.Random.insideUnitCircle * 2.4f));
+        }
+        PixelFx.Play("WindupGlint", attackOrigin + Vector2.up * 0.8f);
+        AudioManager.Play(GameSound.BossWarning);
+        DrawWarning();
+    }
+    private float Delay(string name) => effects.Get(prefix + "_" + name).impactDelay;
+    private void DrawWarning()
+    {
+        bool heavy = state == Phase.WindHeavy || state == Phase.CastHeavy || state == Phase.Recovery;
+        float progress = warned / Mathf.Max(0.01f, hitsAt);
+        if (!heavy)
+        {
+            if (emitted) { StopWarning(); return; }
+            float spread = kind == Kind.Blight ? 18f : kind == Kind.Rime ? 20f : 16f;
+            warning.Show(GroundShape.Shots(attackOrigin, aim, 7f, readyPhase2 ? 5 : 3, spread), progress);
+        }
+        else if (kind == Kind.Rime) { if (progress < 1f || warning.Visible) warning.Circle(attackOrigin, NovaRadius, progress); }
+        else if (kind == Kind.Blight)
+        {
+            var dash = Clip(HeavyCast);
+            warning.Lane(attackOrigin, aim, DashSpeed * (dash.Duration - dash.ImpactTime), DashRadius, progress);
+        }
+        else if (BeamNext) warning.Show(GroundShape.Cone(attackOrigin, aim, BeamRange, BeamAngle, BeamRadius), progress, emitted ? 0.5f : 1f);
+        else if (!emitted)
+        {
+            // Two rings follow each other, the second between the rays of the first.
+            int rays = readyPhase2 ? 24 : 20; float step = 360f / rays;
+            warning.Show(GroundShape.Shots(attackOrigin, Quaternion.Euler(0, 0, (rays - 1) * 0.5f * step) * Vector2.right, 6f, rays, step), progress, 0.8f);
+        }
+        else warning.Hide();
+        while (blasts.Count < blastPoints.Count) blasts.Add(new CombatTelegraph(transform));
+        for (int i = 0; i < blastPoints.Count; i++) blasts[i].Circle(blastPoints[i], blastRadius, warned / Mathf.Max(0.01f, blastsAt));
+    }
+    private void LandBlasts()
+    {
+        if (blastPoints.Count == 0) return;
+        blastPoints.Clear();
+        foreach (var zone in blasts) zone.Land();
+        AudioManager.Play(GameSound.BossSlam);
+        if (kind == Kind.Eclipse) StopWarning();
+    }
+    private void StopWarning()
+    {
+        warningShown = false; warning?.Hide(); blastPoints.Clear();
+        foreach (var zone in blasts) zone.Hide();
     }
     private void LightAttack()
     {
@@ -143,12 +216,8 @@ public class CampaignBoss : BossEnemy
         if (kind == Kind.Rime)
         {
             Vector2 center = attackOrigin;
-            Impact("FrostNova", center, () => HitPlayer(center, 2.6f, readyPhase2 ? 15 : 11));
-            if (readyPhase2) for (int i = 0; i < 6; i++)
-            {
-                Vector2 position = targetPoint + (Vector2)(Quaternion.Euler(0, 0, i * 60f) * Vector2.right) * 2.3f;
-                Impact("GlacialSpire", position, () => { HitPlayer(position, 0.65f, 9); });
-            }
+            Impact("FrostNova", center, () => { AudioManager.Play(GameSound.BossSlam); HitPlayer(center, NovaRadius, readyPhase2 ? 15 : 11); warning.Land(); if (blastPoints.Count == 0) warningShown = false; });
+            foreach (Vector2 position in blastPoints) Impact("GlacialSpire", position, () => { HitPlayer(position, SpireRadius, 9); LandBlasts(); });
         }
         else if (!readyPhase2)
         {
@@ -158,11 +227,7 @@ public class CampaignBoss : BossEnemy
         else if ((heavyCount % 2) == 0)
         {
             Ring("SolarLance", 12, 5f, 9); StartCoroutine(After(0.3f, () => Ring("SolarLance", 12, 5f, 9, 15f)));
-            for (int i = 0; i < 5; i++)
-            {
-                Vector2 point = targetPoint + (i == 0 ? Vector2.zero : UnityEngine.Random.insideUnitCircle * 2.4f);
-                Impact("MeteorZone", point, () => HitPlayer(point, 1.2f, 12));
-            }
+            foreach (Vector2 point in blastPoints) Impact("MeteorZone", point, () => { HitPlayer(point, MeteorRadius, 12); LandBlasts(); });
         }
         else StartCoroutine(Beam());
     }
@@ -193,23 +258,28 @@ public class CampaignBoss : BossEnemy
     private IEnumerator Puddle(Vector2 point, string name)
     {
         var effect = Fx(name, point); if (effect != null) loops.Add(effect);
+        Vector2 ellipse = effects.Get(prefix + "_" + name).ellipse;
+        var zone = zones.Find(z => !z.Visible);
+        if (zone == null) zones.Add(zone = new CombatTelegraph(transform));
+        bool marked = ellipse.x > 0f && ellipse.y > 0f;
+        if (marked) zone.Show(GroundShape.Ellipse(point, ellipse), 0f, 0.6f);
         float elapsed = 0f, tick = 0f;
         while (elapsed < 4f)
         {
             if (CanResolve)
             {
                 elapsed += Time.deltaTime; tick += Time.deltaTime;
+                if (marked) zone.Show(GroundShape.Ellipse(point, ellipse), tick / 0.8f, 0.6f); // Refills before every tick of damage.
                 if (tick >= 0.8f)
                 {
-                    tick = 0f; Vector2 ellipse = effects.Get(prefix + "_" + name).ellipse;
-                    Vector2 delta = (Vector2)playerTransform.position - point;
+                    tick = 0f; Vector2 delta = (Vector2)playerTransform.position - point;
                     if (ellipse.x > 0f && ellipse.y > 0f && delta.x * delta.x / (ellipse.x * ellipse.x) + delta.y * delta.y / (ellipse.y * ellipse.y) <= 1f)
                         HitPlayer(playerTransform.position, 0.5f, 5);
                 }
             }
             yield return null;
         }
-        Release(effect);
+        zone.Hide(); Release(effect);
     }
     private IEnumerator Beam()
     {
@@ -221,7 +291,7 @@ public class CampaignBoss : BossEnemy
             if (CanResolve)
             {
                 elapsed += Time.deltaTime; tick += Time.deltaTime;
-                Vector2 direction = Quaternion.Euler(0, 0, Mathf.Lerp(-35f, 35f, elapsed / 1.5f)) * initial;
+                Vector2 direction = Quaternion.Euler(0, 0, Mathf.Lerp(-BeamAngle, BeamAngle, elapsed / 1.5f)) * initial;
                 if (effect != null) { effect.transform.right = direction; effect.transform.localScale = new Vector3(9f / effects.Get(prefix + "_EclipseBeam").boltLength, 1f, 1f); }
                 if (tick >= 0.35f)
                 {
@@ -232,7 +302,7 @@ public class CampaignBoss : BossEnemy
             }
             yield return null;
         }
-        Release(effect);
+        StopWarning(); Release(effect);
     }
     private void SpawnBrood()
     {
@@ -272,6 +342,8 @@ public class CampaignBoss : BossEnemy
     private void Release(VongAmEffect effect) { if (effect != null) { loops.Remove(effect); effect.Release(); } }
     private void ClearOwned()
     {
+        StopWarning();
+        foreach (var zone in zones) zone.Hide();
         foreach (var shot in new List<HostileProjectile>(projectiles)) if (shot != null) shot.gameObject.SetActive(false);
         projectiles.Clear();
         foreach (var fx in loops) if (fx != null) fx.Release(); loops.Clear();

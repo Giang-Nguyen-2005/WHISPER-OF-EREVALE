@@ -15,7 +15,8 @@ public class StageRun : MonoBehaviour
         if (spawner != null)
         {
             spawner.SetBossTag(Stage.bossTag);
-            spawner.SetBossSpawnOffset(stageIndex == 0 ? new Vector2(0f, 5.5f) : new Vector2(4.5f, 0.8f));
+            // Beside the player, so the whole boss is in view under the boss bar when it arrives.
+            spawner.SetBossSpawnOffset(new Vector2(4.5f, 0.8f));
         }
         if (Camera.main != null) Camera.main.backgroundColor = Stage.ambience;
     }

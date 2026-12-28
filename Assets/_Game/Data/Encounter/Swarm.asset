@@ -13,9 +13,10 @@ MonoBehaviour:
   m_Name: Swarm
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
   actorName: Swarm
-  maxHealth: 60
-  baseSpeed: 1.25
+  maxHealth: 50
+  baseSpeed: 1.6
   attackRange: 0.65
   attackCooldown: 1.6
   contactDamage: 5
+  healthScalesWithStage: 0
   shakeData: {fileID: 11400000, guid: 6c1202db9c715f94e984df0bbba91872, type: 2}

@@ -23,10 +23,10 @@ public class SmiteDamage : MonoBehaviour
             int finalDamage = damage;
             if (player != null && player.combat != null)
             {
-                finalDamage = Mathf.RoundToInt(damage + player.combat.bonusDamage);
+                finalDamage = player.combat.ScaleDamage(damage);
             }
 
-            hitTarget.TakeDamage(finalDamage);
+            if (hitTarget is EnemyBase enemy) enemy.TakeHit(finalDamage, DamageSource.Storm); else hitTarget.TakeDamage(finalDamage);
             
             GetComponent<Collider2D>().enabled = false;
         }

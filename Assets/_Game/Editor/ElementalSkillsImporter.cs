@@ -86,7 +86,7 @@ public static class ElementalSkillsImporter
                 upgrades.DeleteArrayElementAtIndex(i);
             }
         }
-        foreach (var upgrade in new[] { snow, gravity, chain })
+        foreach (var upgrade in new[] { snow, gravity })
         {
             bool found = false;
             for (int i = 0; i < upgrades.arraySize; i++) if (upgrades.GetArrayElementAtIndex(i).objectReferenceValue == upgrade) found = true;
@@ -230,9 +230,13 @@ public static class ElementalSkillsImporter
         modifier.skill = kind; EditorUtility.SetDirty(modifier);
         path = Data + "/" + file + "Upgrade.asset";
         var upgrade = AssetDatabase.LoadAssetAtPath<UpgradeData>(path);
-        if (upgrade == null) { upgrade = ScriptableObject.CreateInstance<UpgradeData>(); AssetDatabase.CreateAsset(upgrade, path); }
+        if (upgrade == null)
+        {
+            // Existing cards keep the short texts edited in their assets.
+            upgrade = ScriptableObject.CreateInstance<UpgradeData>(); upgrade.descriptionsPerLevel = descriptions; AssetDatabase.CreateAsset(upgrade, path);
+        }
         upgrade.upgradeID = id; upgrade.upgradeName = title; upgrade.modifier = modifier; upgrade.requiredUpgradeID = "";
-        upgrade.maxLevel = 5; upgrade.valuesPerLevel = new float[] { 1, 2, 3, 4, 5 }; upgrade.descriptionsPerLevel = descriptions;
+        upgrade.maxLevel = 5; upgrade.valuesPerLevel = new float[] { 1, 2, 3, 4, 5 }; upgrade.evolves = true;
         upgrade.icon = icon.prefab.GetComponent<SpriteRenderer>().sprite; EditorUtility.SetDirty(upgrade);
         return upgrade;
     }

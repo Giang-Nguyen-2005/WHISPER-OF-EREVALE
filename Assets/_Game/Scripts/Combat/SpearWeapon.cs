@@ -27,6 +27,7 @@ public class SpearWeapon : WeaponBase
         (player != null && player.combat.currentWeapon == this && player.combat.IsQuickThrustActive));
     public Vector2 ThrustDirection => thrustDirection;
     public float CooldownRemaining => Mathf.Max(0f, nextAttackTime - Time.time);
+    public bool IsHitPending => attackPending;
     public bool CanAttack => !attackPending && CooldownRemaining <= 0f;
     public float AttackDuration => useArcaneLance ? lanceDuration : attackCooldown;
 
@@ -34,6 +35,9 @@ public class SpearWeapon : WeaponBase
     private VongAmCombat resonance;
     private float nextAttackTime;
     private bool attackPending;
+    private const float DashPathWidth = 1.1f, DashPathPadding = 0.5f;
+    private bool dashThrust;
+    private Vector2 dashFrom;
     private readonly Collider2D[] hits = new Collider2D[128];
     private readonly HashSet<IDamageable> damaged = new HashSet<IDamageable>();
     private SpriteRenderer reachLine, reachTip;
@@ -60,8 +64,23 @@ public class SpearWeapon : WeaponBase
         if (!GameManager.AllowsGameplay || player == null || player.combat.currentWeapon != this || attackPending || Time.time < nextAttackTime) return;
         if (activeLance != null) { activeLance.Release(); activeLance = null; }
         nextAttackTime = Time.time + attackCooldown;
+        dashThrust = false;
+        StartThrust(player.movement.lastDirection.sqrMagnitude > 0f ? player.movement.lastDirection.normalized : Vector2.right);
+    }
+    /// <summary>Thrusts as part of a dash. The hit also covers the path from dashStart; the dash owns the cooldown.</summary>
+    public bool BeginDashThrust(Vector2 direction, Vector2 dashStart)
+    {
+        if (!GameManager.AllowsGameplay || player == null || player.combat.currentWeapon != this || direction.sqrMagnitude <= 0f) return false;
+        OnUnequip(); // Drops whatever is left of the previous thrust.
+        dashThrust = true;
+        dashFrom = dashStart;
+        StartThrust(direction.normalized);
+        return true;
+    }
+    private void StartThrust(Vector2 direction)
+    {
         attackPending = true;
-        thrustDirection = player.movement.lastDirection.sqrMagnitude > 0f ? player.movement.lastDirection.normalized : Vector2.right;
+        thrustDirection = direction;
         player.anim.TriggerAttack();
         if (useArcaneLance)
         {
@@ -88,13 +107,15 @@ public class SpearWeapon : WeaponBase
     }
     public override void OnUnequip()
     {
-        attackPending = false;
+        attackPending = dashThrust = false;
         if (fallbackImpact != null) { StopCoroutine(fallbackImpact); fallbackImpact = null; }
         if (activeLance != null) { activeLance.Release(); activeLance = null; }
         foreach (var effect in sideLances) if (effect != null) effect.Release();
         sideLances.Clear();
         HideCue();
     }
+    // Called once the dash hit has landed: the lance art plays out while the gun is already back.
+    public override void OnDashSwap() { }
     public override void OnAnimationAttackEvent()
     {
         // The imported lance event is the sole damage clock in the new scene.
@@ -112,6 +133,9 @@ public class SpearWeapon : WeaponBase
     private void ResolveHit()
     {
         if (!GameManager.AllowsGameplay || !attackPending || player == null || player.combat.currentWeapon != this) return;
+        // The lance clips can report the impact on their first frame. A dash thrust lands when the dash
+        // ends, so it covers the whole travelled path and the reach ahead of the final position.
+        if (dashThrust && player.movement.isDashing) return;
         attackPending = false;
         if (useAscension) { ResolveAscendedHit(); return; }
         Vector2 direction = useArcaneLance ? thrustDirection : player.movement.lastDirection.normalized;
@@ -120,8 +144,19 @@ public class SpearWeapon : WeaponBase
         var filter = new ContactFilter2D();
         filter.SetLayerMask(targetLayer);
         filter.useTriggers = true;
-        int count = Physics2D.OverlapBox(position, sizeSpearHitbox, angle, filter, hits);
         damaged.Clear();
+        if (dashThrust) HitColliders(OverlapDashPath(filter), direction);
+        HitColliders(Physics2D.OverlapBox(position, sizeSpearHitbox, angle, filter, hits), direction);
+        if (damaged.Count > 0) AudioManager.Play(GameSound.LanceHit);
+        dashThrust = false;
+        if (showReachCue) ShowCue(direction);
+    }
+    private void FixedUpdate()
+    {
+        if (dashThrust && attackPending && !player.movement.isDashing) ResolveHit();
+    }
+    private void HitColliders(int count, Vector2 direction)
+    {
         for (int i = 0; i < count; i++)
         {
             Collider2D collider = hits[i];
@@ -132,12 +167,25 @@ public class SpearWeapon : WeaponBase
             if (target == null || target.IsDead || !damaged.Add(target)) continue;
             // Consume before damage: the spear itself may kill the marked enemy.
             if (enemy != null) resonance?.TryDetonate(enemy);
-            if (enemy != null) enemy.GetComponent<EnemyElementalState>()?.ShatterWithSpear();
+            if (enemy != null && enemy.Elements != null) enemy.Elements.ShatterWithSpear();
             target.TakeDamage(damage);
             if (enemy != null && !enemy.IsDead && pushbackDistance > 0f)
-                enemy.ApplyPushback(direction, pushbackDistance, pushbackDuration);
+                enemy.ApplyPushback(PushDirection(enemy, direction), pushbackDistance, pushbackDuration);
         }
-        if (showReachCue) ShowCue(direction);
+    }
+    // Everything the player went through between the dash start and here.
+    private int OverlapDashPath(ContactFilter2D filter)
+    {
+        Vector2 end = player.transform.position, path = end - dashFrom;
+        if (path.sqrMagnitude < 0.0001f) return 0;
+        return Physics2D.OverlapBox((dashFrom + end) * 0.5f, new Vector2(path.magnitude + DashPathPadding, DashPathWidth),
+            Mathf.Atan2(path.y, path.x) * Mathf.Rad2Deg, filter, hits);
+    }
+    // An enemy left behind by the dash is pushed away from the player, not along the dash into their back.
+    private Vector2 PushDirection(EnemyBase enemy, Vector2 direction)
+    {
+        Vector2 away = enemy.transform.position - player.transform.position;
+        return dashThrust && Vector2.Dot(away, direction) < 0f ? away.normalized : direction;
     }
     private Vector2 CalculateHitBoxPosition()
     {
@@ -167,6 +215,7 @@ public class SpearWeapon : WeaponBase
         Vector2 sum = Vector2.zero;
         int enemiesHit = 0;
         var filter = new ContactFilter2D(); filter.SetLayerMask(targetLayer); filter.useTriggers = true;
+        if (dashThrust) HitEnemies(OverlapDashPath(filter), thrustDirection, ref sum, ref enemiesHit);
         int branches = castLevel >= 3 ? 3 : 1;
         for (int branch = 0; branch < branches; branch++)
         {
@@ -176,19 +225,25 @@ public class SpearWeapon : WeaponBase
             Vector2 center = (Vector2)player.transform.position + direction * (length * 0.5f);
             int count = Physics2D.OverlapBox(center, new Vector2(length, castLevel >= 4 ? 0.95f : 0.65f),
                 Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg, filter, hits);
-            for (int i = 0; i < count; i++)
-            {
-                Collider2D collider = hits[i]; hits[i] = null;
-                EnemyBase enemy = collider.GetComponentInParent<EnemyBase>();
-                if (enemy == null || enemy.IsDead || !damaged.Add(enemy)) continue;
-                sum += (Vector2)enemy.transform.position; enemiesHit++;
-                resonance?.TryDetonate(enemy);
-                enemy.GetComponent<EnemyElementalState>()?.ShatterWithSpear();
-                enemy.TakeDamage((castLevel == 0 ? 60 : 70 + 10 * castLevel) + player.combat.bonusDamage);
-                if (!enemy.IsDead) enemy.ApplyPushback(direction, pushbackDistance, pushbackDuration);
-            }
+            HitEnemies(count, direction, ref sum, ref enemiesHit);
         }
+        dashThrust = false;
+        if (enemiesHit > 0) AudioManager.Play(GameSound.LanceHit);
         if (castLevel >= 5 && enemiesHit > 0) player.GetComponent<SkillAscension>()?.OnSpearHit(sum / enemiesHit);
+    }
+    private void HitEnemies(int count, Vector2 direction, ref Vector2 sum, ref int enemiesHit)
+    {
+        for (int i = 0; i < count; i++)
+        {
+            Collider2D collider = hits[i]; hits[i] = null;
+            EnemyBase enemy = collider.GetComponentInParent<EnemyBase>();
+            if (enemy == null || enemy.IsDead || !damaged.Add(enemy)) continue;
+            sum += (Vector2)enemy.transform.position; enemiesHit++;
+            resonance?.TryDetonate(enemy);
+            if (enemy.Elements != null) enemy.Elements.ShatterWithSpear();
+            enemy.TakeDamage(player.combat.ScaleDamage(castLevel == 0 ? 60 : 70 + 10 * castLevel));
+            if (!enemy.IsDead) enemy.ApplyPushback(PushDirection(enemy, direction), pushbackDistance, pushbackDuration);
+        }
     }
 
     // A small native sprite cue makes the extended echo reach visible without stretching the character art.

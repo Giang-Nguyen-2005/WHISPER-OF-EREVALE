@@ -22,7 +22,9 @@ public class SkillAscension : MonoBehaviour
     public int SolarEnergy { get; private set; }
     public float SolarCooldown => Mathf.Max(0f, nextSolarTime - Time.time);
     private bool Active => isActiveAndEnabled && skills != null && skills.CombatActive;
-    private int Bonus => player.combat.bonusDamage;
+    private int Scale(int damage) => player.combat.ScaleDamage(damage);
+    // Ground ticks take the percentage, but not the camp's flat bonus five times over.
+    private int ScaleTick(int damage) => player.combat.ScaleDamage(damage, 0f);
 
     private void Awake() { skills = GetComponent<ElementalSkills>(); player = GetComponent<PlayerManager>(); }
     private void Start() { game = GameManager.Instance; if (game != null) game.StateChanged += OnState; }
@@ -41,7 +43,7 @@ public class SkillAscension : MonoBehaviour
         ReleaseLoop(charge); charge = null;
         Vector2 center = transform.position;
         Impact("SolarBurst", center, () => {
-            HitArea(center, Vector2.one * 4f, 80 + Bonus, true, null);
+            HitArea(center, Vector2.one * 4f, Scale(80), true, null);
             StartField("ScorchPatch", center, 2.5f, 8, false);
         });
     }
@@ -52,7 +54,7 @@ public class SkillAscension : MonoBehaviour
         SkyCharge = 0;
         // The ground layer is synchronized artwork; only Fall owns the hit event.
         skills.PlayEffect("SkyLanceGround", center);
-        Impact("SkyLanceFall", center, () => HitArea(center, new Vector2(2.2f, 1.4f), 140 + Bonus, false, null));
+        Impact("SkyLanceFall", center, () => HitArea(center, new Vector2(2.2f, 1.4f), Scale(140), false, null));
     }
 
     public void OnSnowCast(Vector2 center)
@@ -61,7 +63,7 @@ public class SkillAscension : MonoBehaviour
         BlizzardCharge = 0;
         Impact("BlizzardArrival", center, () => {
             var frozen = new HashSet<long>();
-            HitArea(center, Ellipse("BlizzardArrival"), 35 + Bonus, false, frozen);
+            HitArea(center, Ellipse("BlizzardArrival"), Scale(35), false, frozen);
             StartField("BlizzardField", center, 2.5f, 8, true, frozen);
         });
     }
@@ -113,7 +115,7 @@ public class SkillAscension : MonoBehaviour
                 while (elapsed >= nextTick && nextTick <= duration + 0.001f)
                 {
                     nextTick += 0.5f;
-                    HitArea(center, Ellipse(name), damage, !frost, frost ? frozen : null);
+                    HitArea(center, Ellipse(name), ScaleTick(damage), !frost, frost ? frozen : null, DamageSource.Tick);
                 }
             }
             yield return null;
@@ -135,7 +137,7 @@ public class SkillAscension : MonoBehaviour
                 if (elapsed >= 0.5f)
                 {
                     elapsed -= 0.5f;
-                    HitArea(center, new Vector2(2.5f, 1.5625f), 6, true, null);
+                    HitArea(center, new Vector2(2.5f, 1.5625f), ScaleTick(6), true, null, DamageSource.Tick);
                 }
             }
             yield return null;
@@ -149,10 +151,10 @@ public class SkillAscension : MonoBehaviour
         return spec != null && spec.ellipse.x > 0f && spec.ellipse.y > 0f ? spec.ellipse : Vector2.one;
     }
 
-    private void HitArea(Vector2 center, Vector2 ellipse, int damage, bool burn, HashSet<long> frozen)
+    private void HitArea(Vector2 center, Vector2 ellipse, int damage, bool burn, HashSet<long> frozen, DamageSource source = DamageSource.Evolved)
     {
         if (!Active) return;
-        var enemies = query.Find(center, Mathf.Max(ellipse.x, ellipse.y), skills.enemyLayer).ToArray();
+        using var lease = query.Snapshot(center, Mathf.Max(ellipse.x, ellipse.y), skills.enemyLayer, out var enemies);
         foreach (var enemy in enemies)
         {
             if (enemy == null || enemy.IsDead || !enemy.gameObject.activeInHierarchy) continue;
@@ -166,7 +168,7 @@ public class SkillAscension : MonoBehaviour
                 bool first = frozen.Add(life);
                 state.ApplyFrost(skills, first, 0.4f, 1f, 1f);
             }
-            enemy.TakeDamage(damage);
+            enemy.TakeHit(damage, source);
         }
     }
 

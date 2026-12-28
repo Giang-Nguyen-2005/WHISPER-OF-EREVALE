@@ -21,20 +21,24 @@ public static class EncounterImporter
         var game = UnityEngine.Object.FindFirstObjectByType<GameManager>();
         if (pool == null || player == null || spawner == null || game == null) throw new InvalidDataException("Incomplete demo scene.");
 
-        MakeRole(pool, "SlimeWater", "Encounter_Swarm", "Swarm", 60, 1.25f, 5, 0.65f, 1.6f, 0.85f, 10, 1f, Color.white);
-        MakeRole(pool, "SlimeWind", "Encounter_Runner", "Runner", 70, 2.45f, 5, 0.65f, 1.4f, 0.95f, 15, 1f, new Color(0.85f, 1f, 0.85f));
+        MakeRole(pool, "SlimeWater", "Encounter_Swarm", "Swarm", 50, 1.6f, 5, 0.65f, 1.6f, 0.85f, 10, 1f, Color.white);
+        MakeRole(pool, "SlimeWind", "Encounter_Runner", "Runner", 70, 2.9f, 5, 0.65f, 1.4f, 0.95f, 15, 1f, new Color(0.85f, 1f, 0.85f));
         MakeRole(pool, "SlimeMagma", "Encounter_Bulwark", "Bulwark", 240, 0.8f, 12, 0.8f, 2.2f, 1.45f, 25, 0.3f, new Color(0.85f, 0.75f, 0.7f));
         MakeRole(pool, "Vampire", "Encounter_Ranged", "Hexcaster", 90, 1.05f, 7, 5f, 2.4f, 1f, 20, 1f, Color.white);
         MakeRole(pool, "SlimeMagma", "Boss_MireWarden", "MireWarden", 2600, 1.2f, 12, 2f, 2f, 2.6f, 100, 0.15f, new Color(0.65f, 0.85f, 0.55f), true);
 
         string[] tags = { "Encounter_Swarm", "Encounter_Runner", "Encounter_Bulwark", "Encounter_Ranged" };
         spawner.ConfigureEncounter(player.transform, tags, new[] {
-            Stage("FIRST CONTACT", 0, 1.15f, 1, 12, Mix(tags[0], 100)),
-            Stage("QUICKENING", 30, 0.95f, 2, 22, Mix(tags[0], 65), Mix(tags[1], 35)),
-            Stage("CROSSFIRE", 60, 1.1f, 2, 28, Mix(tags[0], 45), Mix(tags[1], 30), Mix(tags[3], 25)),
-            Stage("BREAK THE LINE", 100, 1.15f, 3, 36, Mix(tags[0], 35), Mix(tags[1], 30), Mix(tags[2], 20), Mix(tags[3], 15)),
-            Stage("LAST PUSH", 140, 0.9f, 3, 42, Mix(tags[0], 35), Mix(tags[1], 30), Mix(tags[2], 20), Mix(tags[3], 15)),
+            Stage("FIRST CONTACT", 0, 0.4f, 1, 30, Mix(tags[0], 100)),
+            Stage("QUICKENING", 30, 0.6f, 2, 40, Mix(tags[0], 65), Mix(tags[1], 35)),
+            Stage("CROSSFIRE", 60, 0.95f, 2, 38, Mix(tags[0], 45), Mix(tags[1], 30), Mix(tags[3], 25)),
+            Stage("BREAK THE LINE", 100, 1, 3, 42, Mix(tags[0], 35), Mix(tags[1], 30), Mix(tags[2], 20), Mix(tags[3], 15)),
+            Stage("LAST PUSH", 140, 0.8f, 3, 48, Mix(tags[0], 35), Mix(tags[1], 30), Mix(tags[2], 20), Mix(tags[3], 15)),
             Stage("GATHER YOUR STRENGTH", 165, 3f, 0, 18)
+        }, new[] { // Surges
+            new EnemySpawner.Surge { startsAt = 30, count = 30, maxAlive = 60, mix = new[] { Mix(tags[0], 30), Mix(tags[1], 70) } },
+            new EnemySpawner.Surge { startsAt = 90, count = 26, maxAlive = 58, mix = new[] { Mix(tags[0], 50), Mix(tags[1], 50) } },
+            new EnemySpawner.Surge { startsAt = 150, count = 28, maxAlive = 60, mix = new[] { Mix(tags[0], 55), Mix(tags[1], 45) } }
         });
         foreach (var legacy in UnityEngine.Object.FindObjectsByType<WaveSpawner>(FindObjectsInactive.Include, FindObjectsSortMode.None))
             if (legacy.gameObject.scene == scene) { legacy.enabled = false; EditorUtility.SetDirty(legacy); }
@@ -46,15 +50,15 @@ public static class EncounterImporter
         run.ApplyModifiedPropertiesWithoutUndo();
         var xp = new SerializedObject(UnityEngine.Object.FindFirstObjectByType<ExperienceManager>());
         xp.FindProperty("useLinearThresholds").boolValue = true;
-        xp.FindProperty("experienceStep").intValue = 14;
-        xp.FindProperty("baseExperience").intValue = 30;
-        xp.FindProperty("experienceToNextLevel").intValue = 30;
+        xp.FindProperty("experienceStep").intValue = 105;
+        xp.FindProperty("baseExperience").intValue = 120;
+        xp.FindProperty("experienceToNextLevel").intValue = 120;
         xp.FindProperty("currentLevel").intValue = 1;
         xp.FindProperty("currentExperience").intValue = 0;
         xp.ApplyModifiedPropertiesWithoutUndo();
         EditorUtility.SetDirty(spawner); EditorUtility.SetDirty(pool);
         AssetDatabase.SaveAssets(); EditorSceneManager.MarkSceneDirty(scene); EditorSceneManager.SaveScene(scene);
-        Debug.Log("ENCOUNTER_CONFIGURED stages=6 roles=4 bossHP=2600 bossAt=180 victory=bossDeath xp=30+14_per_level");
+        Debug.Log("ENCOUNTER_CONFIGURED stages=6 roles=4 bossHP=2600 bossAt=180 victory=bossDeath xp=120+105_per_level");
     }
     public static void BatchConfigure()
     {
@@ -77,6 +81,7 @@ public static class EncounterImporter
         EditorUtility.CopySerialized(source, data);
         data.name = name; data.actorName = name; data.maxHealth = hp; data.baseSpeed = speed;
         data.contactDamage = damage; data.attackRange = range; data.attackCooldown = cooldown;
+        data.healthScalesWithStage = name != "Swarm";
         if (data is RangedEnemyData ranged) { ranged.stopDistance = 3.8f; ranged.bulletSpeed = 3.2f; ranged.bulletLifeTime = 5f; }
         EditorUtility.SetDirty(data);
         GameObject root = PrefabUtility.LoadPrefabContents(AssetDatabase.GetAssetPath(template));

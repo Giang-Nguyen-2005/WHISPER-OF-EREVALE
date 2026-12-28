@@ -2,10 +2,12 @@ using UnityEngine;
 
 public class GemMagnet : MonoBehaviour
 {
-    public float Radius { get; private set; } = 1f;
+    public const float BaseRadius = 2f, RadiusPerRank = 0.35f;
+    public static float RadiusForRank(int rank) => BaseRadius + Mathf.Clamp(rank, 0, 3) * RadiusPerRank;
+    public float Radius { get; private set; } = BaseRadius;
     private readonly Collider2D[] hits = new Collider2D[128];
     private float nextScan;
-    public void ApplyRank(int rank) => Radius = 1f + Mathf.Clamp(rank, 0, 3) * 0.35f;
+    public void ApplyRank(int rank) => Radius = RadiusForRank(rank);
     private void Update()
     {
         if (!GameManager.AllowsGameplay || Time.time < nextScan) return;
