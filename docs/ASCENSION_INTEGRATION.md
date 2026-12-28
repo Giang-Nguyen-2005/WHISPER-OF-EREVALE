@@ -26,7 +26,7 @@
 
 Hai mũi phụ dài 85% mũi giữa. Mỗi địch nhận damage trực tiếp một lần mỗi lần đâm, dù nằm trong nhiều mũi. Damage cộng thêm từ nâng cấp chung được cộng một lần vào mỗi hit. Đâm hụt không tích nội tại; đâm trúng nhiều địch vẫn chỉ tích một lần.
 
-Thiên Thương đánh vào tâm nhóm vừa trúng, gây **140 + bonusDamage**, trong ellipse bán kính **2,2 × 1,4**. Fall và Ground phát cùng lúc; chỉ Fall gây damage ở **f10/30**, Ground chỉ là hình ảnh. Nội tại tiếp tục sau khi người chơi đổi về súng.
+Thiên Thương đánh vào tâm nhóm vừa trúng, gây **(140 + bonusDamage) × (1 + % sát thương của thẻ Sức Mạnh)**, trong ellipse bán kính **2,2 × 1,4**. Fall và Ground phát cùng lúc; chỉ Fall gây damage ở **f10/30**, Ground chỉ là hình ảnh. Nội tại tiếp tục sau khi người chơi đổi về súng.
 
 Giáo thường chạm ở **f5/30**, dài **16 frame/30 FPS = 0,533 giây**. Cooldown vẫn 3 giây; tự trở về súng sau 0,533 giây. Animation nhân vật dùng override được retime cùng nhịp. Các clip gốc được giữ nguyên.
 
@@ -40,7 +40,7 @@ Giáo thường chạm ở **f5/30**, dài **16 frame/30 FPS = 0,533 giây**. Co
 | 4 | 6 / 120° | 24 | Ascended Wind; freeze 35%, kéo dài 1,2s |
 | 5 | 6 / 120° | 28 | Queen Idle/Cast; mỗi 3 lần phát gió gọi Blizzard |
 
-Blizzard Arrival gây **35 + bonusDamage** tại f6/30, sau đó Field tồn tại 2,5s, gây 8 damage mỗi 0,5s. Ellipse bán kính **3,5 × 2,25**, lấy từ JSON. Mỗi đời enemy chỉ bị đóng băng một lần bởi cùng trận bão; các tick sau làm chậm. Enemy mới bước vào vùng cũng được xử lý. Boss vẫn chịu giới hạn freeze/slow riêng. Nội tại giáo phá băng cấp 5 vẫn giữ.
+Blizzard Arrival gây **(35 + bonusDamage) × (1 + % sát thương của thẻ Sức Mạnh)** tại f6/30, sau đó Field tồn tại 2,5s, gây 8 damage mỗi 0,5s. Ellipse bán kính **3,5 × 2,25**, lấy từ JSON. Mỗi đời enemy chỉ bị đóng băng một lần bởi cùng trận bão; các tick sau làm chậm. Enemy mới bước vào vùng cũng được xử lý. Boss vẫn chịu giới hạn freeze/slow riêng. Nội tại giáo phá băng cấp 5 vẫn giữ.
 
 ## Lửa: Solar Ascension
 
@@ -52,14 +52,14 @@ Cấp 1–4 giữ cây hiện tại. Từ cấp 3, cầu lửa gây burn và khi
 - Cầu lửa chạm địch cấp 1 năng lượng, giới hạn một lần mỗi 0,2s cho toàn bộ cầu.
 - Địch đang cháy chết vẫn nổ như trước; thêm Ember Seed bay về trong 0,45s, cấp 3 năng lượng. Tối đa 16 seed đang bay.
 - Từ 8/12 năng lượng hiện Solar Charge. Đủ 12 và có địch trong bán kính 4 thì phát Solar Burst, cách nhau tối thiểu 8s.
-- Burst gây **80 + bonusDamage** ở f7/30, bán kính 4, rồi để đất cháy 2,5s: ellipse **2 × 1,25**, tick 8 damage/0,5s và burn.
+- Burst gây **(80 + bonusDamage) × (1 + % sát thương của thẻ Sức Mạnh)** ở f7/30, bán kính 4, rồi để đất cháy 2,5s: ellipse **2 × 1,25**, tick 8 damage/0,5s và burn.
 - Năng lượng giữ tối đa 12 trong lúc chờ cooldown hoặc chưa có địch gần. Không tiêu năng lượng khi không có mục tiêu.
 
 ## Luồng code để ôn
 
 1. `AscensionImporter.Configure`: slice PNG theo JSON → tạo clip/controller/prefab → nối thư viện/pool → thêm thẻ → retime giáo → lưu scene.
 2. `ElementalSkillModifier` → `ElementalSkills.SetLevel`: cập nhật nhánh Tuyết/Gravity hoặc chuyển cấp sang `SpearWeapon`.
-3. `SpearWeapon`: chụp cấp và hướng khi bấm chuột phải → phát các mũi → Animation Event của mũi giữa gọi hitbox → tích `SkillAscension.OnSpearHit`.
+3. `SpearWeapon`: chụp cấp và hướng khi bấm Space lướt giáo → phát các mũi → Animation Event của mũi giữa gọi hitbox → tích `SkillAscension.OnSpearHit`.
 4. `ElementalSkills`: chọn bộ gió/Idle/Cast theo cấp → emit đúng event → tại cấp 5 báo `OnSnowCast`.
 5. `SkillAscension`: giữ bộ đếm Thiên Thương/Bão tuyết/Solar, xử lý vùng tồn tại theo thời gian, seed và combo Gravity + Flame.
 6. `SolarOrbVisual`: thay phần hình của cầu lửa và dùng lại pool, không đổi trigger/damage cũ.

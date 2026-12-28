@@ -15,7 +15,7 @@ Tinh anh đuổi người chơi và phát một xung tròn đỏ bán kính 1,9.
 
 Tinh anh có kháng khống chế vừa phải: freeze tối đa 0,8s, slow tối đa 35%, lực hút 50%, đẩy lùi 35%. Vẫn dùng được các build giáo/Tuyết/Gravity hiện có.
 
-Hạ đúng giờ sẽ rơi rương tại chỗ. Đến trong phạm vi **1,6** và nhấn **E** để nhận; rương hết hạn sau **20 giây**, tối đa đến mốc 175s. Tương tác là lựa chọn có đánh đổi: quay lại lấy tiếp tế hoặc tiếp tục tránh địch. Tinh anh còn rơi gem thường 20/30 XP khi chết, độc lập với phần thưởng rương. HP không vượt trần; mana dùng quy tắc hiện có của Awakening (không nạp thêm khi đang Awakening).
+Hạ đúng giờ sẽ rơi rương tại chỗ. Đến trong phạm vi **1,6** là tự nhận; rương hết hạn sau **20 giây**, tối đa đến mốc 175s. Tương tác là lựa chọn có đánh đổi: quay lại lấy tiếp tế hoặc tiếp tục tránh địch. Tinh anh còn rơi gem thường 20/30 XP khi chết, độc lập với phần thưởng rương. HP không vượt trần; mana dùng quy tắc hiện có của Awakening (không nạp thêm khi đang Awakening).
 
 Hết thời gian săn, tinh anh rút lui và không rơi phần thưởng. Hết hạn rương thì mất tiếp tế. Cả hai trường hợp đều **không làm thua trận**, không trì hoãn boss và không thay đổi thời gian wave. Khi đến boss hoặc kết thúc lượt, mục tiêu, vùng báo và rương đang tồn tại được dọn sạch.
 
@@ -46,7 +46,7 @@ Chỉ biên dịch/cấu hình/build Unity; không chạy gameplay, PlayMode, au
 
 Build Windows thành công: **0 lỗi**, 1 cảnh báo cũ `CS0414` tại `WaveSpawner.isSpawning`. Preflight không thấy missing script trên scene hoặc prefab.
 
-Ưu tiên tự kiểm tra: hai mốc săn; né xung đỏ và đánh lúc EXPOSED; hạ đúng giờ rồi nhấn E nhận một lần; để quá giờ săn/rương; pause/chọn thẻ giữ đồng hồ; chết/restart/boss không còn mục tiêu cũ; kết quả đếm HUNTS và CACHES đúng.
+Ưu tiên tự kiểm tra: hai mốc săn; né xung đỏ và đánh lúc EXPOSED; hạ đúng giờ rồi đi tới rương, chỉ nhận một lần; để quá giờ săn/rương; pause/chọn thẻ giữ đồng hồ; chết/restart/boss không còn mục tiêu cũ; kết quả đếm HUNTS và CACHES đúng.
 
 Để thử nhanh, sau khi nhấn Play có thể đổi `hunts.startsAt` trên `GameManager > BountyDirector` thành 10 và 50 giây. Thoát Play để khôi phục mốc chuẩn; không cần sửa scene lưu trên đĩa.
 

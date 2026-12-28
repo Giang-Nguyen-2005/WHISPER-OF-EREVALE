@@ -2,7 +2,7 @@
 
 > Mốc v1 được giữ để tham khảo. Bản đang dùng là Spear Suite v2: tầm 3–6, impact f6/30, duration 20/30 và Thiên Thương impact f15. Xem [báo cáo mới](VISUAL_V2_REPLACEMENT.md).
 
-Ngày 30/11/2026. Scene dùng thử: `Assets/_Game/Scenes/SampleScene_GroundCleanA.unity`. Điều khiển hiện tại: giữ chuột trái bắn súng, nhấn chuột phải đâm giáo; xem [báo cáo điều khiển](MOUSE_COMBAT.md). Combo súng đặt dấu → giáo kích nổ → hộ thân vẫn hoạt động.
+Ngày 30/11/2026. Scene dùng thử: `Assets/_Game/Scenes/SampleScene_GroundCleanA.unity`. Điều khiển hiện tại: súng tự ngắm và tự bắn, Space lướt giáo; xem [báo cáo điều khiển](MOUSE_COMBAT.md). Combo súng đặt dấu → giáo kích nổ → hộ thân vẫn hoạt động.
 
 ## Khác biệt
 

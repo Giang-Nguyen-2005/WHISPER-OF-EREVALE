@@ -27,3 +27,5 @@ Tile survival mới: **Top-Down-Forest** và **single-dungeon-crawler** của **
 Unified Survival Biomes v2 được xuất từ `stylized-vfx-lab/public/erevale-biomes-v2`, giữ nguyên 78 file nguồn PNG/JSON tại `Assets/_Game/Art/SurvivalBiomesV2`, bỏ `_raw`. Manifest gốc được lưu kèm; `biomes_unity.json` chỉ chuyển dictionary props thành mảng để JsonUtility đọc. Đây là bản tích hợp môi trường Phần I; không dùng bộ 23 VFX Pack A+B. Các điều khoản/tác giả gói tile gốc nêu trên vẫn được giữ.
 
 Bộ UI thẻ nâng cấp v2: 14 PNG cùng manifest xuất từ `stylized-vfx-lab/public/erevale-ui-v2/upgrade-cards`, sao chép nguyên byte vào `Assets/_Game/Art/UI/UpgradeCardsV2`. Khung bốn độ hiếm, huy hiệu và hoa văn cạnh được giữ thành lớp riêng; chữ dùng font song ngữ Liberation Sans có sẵn trong project.
+
+Font **Erevale Pixel**, icon thẻ, khung UI, chữ số sát thương, tia lửa và chi tiết nền được vẽ bằng script trong `Tools/PixelFX` (xem `PIXEL_ART_V3.md`), không dùng hình hay font tải về. Font này thay Liberation Sans ở giao diện tiếng Việt.

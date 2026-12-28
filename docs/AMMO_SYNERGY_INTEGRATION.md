@@ -19,7 +19,7 @@ Ngày 02/12/2026. Đã nhập gói `stylized-vfx-lab/public/erevale-skills-v1/am
 
 ## Điều khiển và ba loại đạn
 
-**Q** luân phiên Ricochet → Pin → Return. Mỗi loại giữ số đạn riêng khi đổi; đổi đạn không nạp đầy băng. **F** nạp chủ động; giữ chuột trái vẫn tự nạp khi hết đạn. RMB giáo, E nhận rương và R Awakening giữ chức năng hiện tại. Không đổi loại đạn trong lúc quick thrust hoặc Awakening.
+Từ 22/12/2026 không còn phím Q: súng bắt đầu với Ricochet, thẻ **Đạn Ghim** hoặc **Đạn Hồi** đổi sang loại đó ở cả hai chế độ ngắm, và thẻ lấy sau cùng được dùng. F chỉ dùng khi ngắm chuột; chế độ tự ngắm tự nạp. Mỗi loại giữ số đạn riêng khi đổi; đổi đạn không nạp đầy băng. **F** nạp chủ động; giữ chuột trái vẫn tự nạp khi hết đạn. Space lướt giáo và R Awakening dùng được với mọi loại đạn. Không đổi loại đạn trong lúc quick thrust hoặc Awakening.
 
 | Loại | Băng | Hành vi |
 |---|---:|---|
@@ -60,7 +60,7 @@ Pool giới hạn 128 projectile hoạt động. Fallback timer giữ mốc kíc
 
 Build Windows thành công: **0 lỗi**, 1 cảnh báo cũ `CS0414` tại `WaveSpawner.isSpawning`; scene và prefab không có missing script. Preflight xác nhận đủ 44 effect, ba icon đạn và bốn icon cộng hưởng.
 
-Ưu tiên thử Q giữ đạn riêng, F kích kim sớm, Return khi player chạy ngang, Ricochet trên mục tiêu đóng băng, sét giữa hai nhóm kim, bắn vào giếng rồi Collapse, đạn địch đi vào/ra Steam, pause/nâng cấp và kết thúc lượt khi các hiệu ứng còn hoạt động.
+Ưu tiên thử thẻ đổi đạn, F kích kim sớm, Return khi player chạy ngang, Ricochet trên mục tiêu đóng băng, sét giữa hai nhóm kim, bắn vào giếng rồi Collapse, đạn địch đi vào/ra Steam, pause/nâng cấp và kết thúc lượt khi các hiệu ứng còn hoạt động.
 
 Source audit và hash cục bộ: `Logs/Lab-assets-audit.json`, `Logs/Ammo-source-assets.json`. Bản trước của scene/code được giữ trong `Logs/Ammo-before`. Log build: `Logs/Ammo-build-final.log`.
 

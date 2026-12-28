@@ -40,7 +40,7 @@ Chọn thẻ để xem mức hiện tại, mức kế, giá và số gold còn t
 | Arcane Spark | +5 mana đầu lượt | 25 / 50 / 90 |
 | Sharpened Arms | +2 bonus damage dùng chung | 30 / 65 / 110 |
 | Quick Reload | −8% thời gian nạp so với gốc | 25 / 55 / 95 |
-| Quickstep | −0,5s cooldown dash, không dưới 1s | 30 / 60 / 100 |
+| Quickstep | −0,5s hồi lướt giáo (gốc 2,5s), không dưới 1s | 30 / 60 / 100 |
 
 Icon bổ sung tận dụng icon đạn và MoveSpeed. Lều/quầy/cổng là sprite rect từ tileset_camp.png và TilesetHouse.png; atlas gốc không bị sửa. Avatar dùng art/controller adventurer; merchant dùng bản recolor làm placeholder có thể thay sau. Avatar được sắp lớp theo vị trí để đi trước/sau props; lều, quầy và cổng có collider.
 

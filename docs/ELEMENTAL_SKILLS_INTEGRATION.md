@@ -2,7 +2,7 @@
 
 > Đây là mốc trước tiến hóa. Bản 02/12 bổ sung Snow Queen/Blizzard, Solar Ascension, Echo Lance và vùng hút cháy; [thông số và luồng code mới](ASCENSION_INTEGRATION.md).
 
-Ngày 01/12/2026. Scene: `Assets/_Game/Scenes/SampleScene_GroundCleanA.unity`. Điều khiển vẫn là giữ chuột trái bắn súng, nhấn chuột phải đâm giáo. Skill tự động mở và nâng cấp qua thẻ trong lượt chơi.
+Ngày 01/12/2026. Scene: `Assets/_Game/Scenes/SampleScene_GroundCleanA.unity`. Điều khiển hiện tại: súng tự bắn, Space lướt giáo. Skill tự động mở và nâng cấp qua thẻ trong lượt chơi.
 
 ## Khác biệt chính
 

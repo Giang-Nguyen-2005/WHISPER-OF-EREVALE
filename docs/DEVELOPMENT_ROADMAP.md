@@ -4,7 +4,7 @@ Cập nhật campaign 03/12/2026: đã thêm trại đi lại, cổng chọn b�
 
 Cập nhật visual 02/12/2026: đã thay Spear Suite v2, năm effect Octopath v2 và Mire Warden bốn hướng; đồng bộ impact giáo/boss, giữ Death 0,8s trước kết quả thắng. Xem [báo cáo thay visual](VISUAL_V2_REPLACEMENT.md). Đợt này chỉ biên dịch/build, chưa chạy gameplay/test.
 
-Cập nhật đạn/cộng hưởng 02/12/2026: đã nối ba loại đạn, Q đổi băng, F nạp chủ động và bốn phản ứng Tuyết/Sét/Gravity/Lửa. Xem [báo cáo rà assets và tích hợp](AMMO_SYNERGY_INTEGRATION.md). Khế ước bên dưới vẫn là backlog, chưa triển khai.
+Cập nhật đạn/cộng hưởng 02/12/2026: đã nối ba loại đạn, đổi loại bằng thẻ nâng cấp, F nạp chủ động và bốn phản ứng Tuyết/Sét/Gravity/Lửa. Xem [báo cáo rà assets và tích hợp](AMMO_SYNERGY_INTEGRATION.md). Khế ước bên dưới vẫn là backlog, chưa triển khai.
 
 Cập nhật sảnh/shop 01/12/2026: đã triển khai sảnh, 3 nâng cấp lâu dài, thưởng theo lượt, save/backup, volume/fullscreen và credits bằng UI có sẵn. Người dùng tự thử luồng đầy đủ; chỉ biên dịch/build ở đợt này. Xem [báo cáo sảnh/shop/save](LOBBY_SHOP_SAVE.md). Bước tiếp theo là chỉnh theo kết quả chơi tay và đóng video/README bản CV.
 

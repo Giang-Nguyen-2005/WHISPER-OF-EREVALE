@@ -1,4 +1,32 @@
-# Điều khiển súng và giáo bằng chuột
+# Điều khiển súng và giáo
+
+## Hiện tại (22/12/2026): lướt giáo
+
+Trong màn chỉ còn **WASD, Space, R**. Chuột phải và phím Z không còn tác dụng.
+
+| Thông số | Giá trị | Nơi chỉnh |
+|---|---|---|
+| Quãng lướt | 13,9 đơn vị/giây × 0,18 giây ≈ 2,5 đơn vị | `Data/Demo/PlayerData.asset` |
+| Không mất máu | Cả lúc lướt và thêm 0,1 giây | `PlayerMovement.dashGrace` |
+| Hồi chung cho lướt và đâm | 2,5 giây; Quickstep giảm 0,5 giây mỗi bậc, không dưới 1 giây | `PlayerMovement.dashLanceCooldown` |
+| Súng tạm dừng khi đâm | 0,667 giây | `SpearWeapon.lanceDuration` |
+
+- Có bấm hướng thì lướt theo hướng đi; đứng yên thì theo hướng ngắm.
+- Khi lướt, collider người chơi bỏ qua layer quái (`Collider2D.excludeLayers`) nhưng vẫn chạm tường. Mặt nạ cũ được trả lại khi lướt xong, bị ngắt, chết hoặc component tắt.
+- Đòn chạm khi lướt xong (khoảng 0,18 giây sau khi bấm), vẫn trong lúc không mất máu.
+- Vùng trúng gồm quãng đường đã lướt (rộng 1,1) và tầm đâm phía trước. Mỗi quái trúng một lần mỗi lượt lướt. Quái ở phía sau bị đẩy ra xa người chơi.
+- Đòn chặn lúc lướt không tiêu Khiên Vọng Âm.
+- Khi Awakening, Space vẫn lướt và không mất máu nhưng không đâm.
+
+Luồng code: `InputHandler` → `PlayerMovement.TryDash()` → `PlayerCombat.TryDashThrust()` → `SpearWeapon.BeginDashThrust()` → event chạm đòn của VFX → `VongAmCombat.TryDetonate()`. Quãng lướt đếm theo bước vật lý nên không đổi theo FPS hay khi pause. Test: `DashLanceTests`.
+
+**Tự ngắm là mặc định.** `PlayerProfile.manualAim = false`, kể cả save cũ chưa có trường này. Cài đặt đổi sang ngắm chuột: giữ chuột trái để bắn, F nạp đạn.
+
+---
+
+## Lịch sử: bản điều khiển bằng chuột phải
+
+Phần dưới mô tả bản trước. `HandleMouseCombat()` vẫn giữ nhánh đâm đứng yên cho test hồi quy, nhưng không còn phím nào gọi tới.
 
 > Cập nhật visual v2: đòn giáo dài 20/30 = 0,667 giây, tự về súng sau mốc này; impact f6 và cooldown vẫn 3 giây. Xem [bản thay visual mới](VISUAL_V2_REPLACEMENT.md).
 
