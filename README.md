@@ -2,14 +2,16 @@
 
 A 2D top-down survival game for Windows, made with **Unity 6 (6000.3.10f1) and C#**. Survive three minutes of growing waves, build a set of skills from level-up cards, then beat the stage's boss. Four stages, English and Vietnamese.
 
-![A fight in Frozen Bastion](docs/screenshots/fight.jpg)
+![Flame orbs circle the player, lightning strikes and a group of enemies explodes in Frozen Bastion](docs/media/fight.gif)
 
 | | |
 | --- | --- |
 | ![Main menu over the camp](docs/screenshots/menu.jpg) | ![Choosing a stage](docs/screenshots/stages.jpg) |
-| ![Level-up cards](docs/screenshots/cards.jpg) | ![An evolved skill explodes](docs/screenshots/orbit.jpg) |
+| ![Picking a legendary card that evolves Flame Orbit, then the new orbs in action](docs/media/cards.gif) | ![An evolved skill explodes](docs/screenshots/orbit.jpg) |
 
 **The core choice:** bullets put a mark on enemies that survive them. Dashing through a marked enemy sets off a blast and can give a guard that blocks one hit. The dash is also the only dodge, so attacking with it means waiting before the next escape.
+
+![The player dashes through a line of enemies with the lance while bullets close in](docs/media/dash.gif)
 
 ## Tóm tắt
 
@@ -78,6 +80,7 @@ This is a learning and portfolio project. Its git history starts in December 202
 - Free Slime Mobs and Vampire sprite packs
 - Top-Down-Forest and Single Dungeon Crawler by Luis Zuno (@ansimuz)
 - Pixel Winter Tileset Lite by Willosuna
+- Free Desert Top-Down Tileset by Franco Giachetti, [LudicArts.com](http://ludicarts.com), under [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) (in the project folder, not used in the game)
 - Tiny RPG Dragon Regalia GUI by Gabriel "tiopalada" Lima
 - Sprout Lands UI by Cup Nooble
 - Lightning effects by Frostwindz and TotallyNotPixels
@@ -85,3 +88,5 @@ This is a learning and portfolio project. Its git history starts in December 202
 - Thaleah Pixel Font, Liberation Sans, TextMesh Pro
 
 These packs keep their own licences. Several do not allow the files to be shared on their own, and Sprout Lands is for non-commercial projects only. Sources known so far are in [ASSET_CREDITS](docs/ASSET_CREDITS.md).
+
+For that reason the recoloured character, slime, vampire and biome sprites are not in this repository. A fresh clone uses the older colours, so it looks different from the pictures above.
